@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#clamFacts archive</title>
+<style>
+  /* ---------- Platform themes (light + dark each) ---------- */
+  body[data-theme=mastodon] {
+    --font: "Roboto", "Noto Sans", system-ui, sans-serif;
+    --bg: #eff3f5; --surface: #ffffff; --surface-2: #f7f9fb; --ink: #282c37; --muted: #606984;
+    --line: #dfe5ec; --accent: #6364ff; --accent-ink: #ffffff; --link: #563acc; --mark: #e2e0ff;
+    --fav: #ca8f04; --boost: #6364ff; --avatar-radius: 8px; --radius: 8px; --col: 600px;
+  }
+  body[data-theme=bluesky] {
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --bg: #ffffff; --surface: #ffffff; --surface-2: #f1f3f5; --ink: #0b0f14; --muted: #6f869f;
+    --line: #d4dbe2; --accent: #1083fe; --accent-ink: #ffffff; --link: #1083fe; --mark: #d6e9ff;
+    --fav: #ec4899; --boost: #13b37a; --avatar-radius: 50%; --radius: 0; --col: 600px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body[data-theme=mastodon] {
+      --bg: #191b22; --surface: #282c37; --surface-2: #313543; --ink: #ffffff; --muted: #9baec8;
+      --line: #393f4f; --accent: #6364ff; --link: #8c8dff; --mark: #3e3a8c; --fav: #ca8f04;
+    }
+    body[data-theme=bluesky] {
+      --bg: #161e27; --surface: #161e27; --surface-2: #1e2936; --ink: #f1f3f5; --muted: #aebbc9;
+      --line: #2e4052; --accent: #208bfe; --link: #208bfe; --mark: #1c3d63;
+    }
+  }
+
+  /* ---------- Layout ---------- */
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--font);
+         transition: background .2s, color .2s; }
+  a { color: var(--link); }
+  .wrap { max-width: var(--col); margin: 0 auto; }
+  header.top { padding: 24px 16px 0; }
+  .profile { display: flex; gap: 12px; align-items: center; }
+  .profile img { width: 52px; height: 52px; border-radius: var(--avatar-radius); object-fit: cover; background: var(--line); }
+  .profile h1 { margin: 0; font-size: 22px; line-height: 1.2; }
+  .profile .sub { color: var(--muted); font-size: 14px; }
+  .profile .sub a { color: var(--muted); }
+
+  .tabs { display: flex; margin-top: 18px; border-bottom: 1px solid var(--line); }
+  .tabs[hidden] { display: none; }
+  .tabs button { flex: 1; background: none; border: none; font: inherit; font-weight: 600; color: var(--muted);
+                 padding: 12px 8px; cursor: pointer; position: relative; }
+  .tabs button:hover { color: var(--ink); background: var(--surface-2); }
+  .tabs button[aria-selected=true] { color: var(--ink); }
+  .tabs button[aria-selected=true]::after { content: ""; position: absolute; left: 50%; bottom: -1px; transform: translateX(-50%);
+                                            width: 56px; height: 3px; border-radius: 3px; background: var(--accent); }
+  .tabs .n { font-weight: 400; font-size: 13px; margin-left: 6px; }
+
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .controls .wrap { padding: 10px 16px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  input[type=search], select, .btn {
+    font: inherit; font-size: 14px; color: var(--ink); background: var(--surface-2);
+    border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+  body[data-theme=bluesky] input[type=search] { border-radius: 999px; padding-left: 14px; }
+  input[type=search] { flex: 1 1 220px; min-width: 0; }
+  input[type=search]:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .btn { cursor: pointer; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  body[data-theme=bluesky] .btn.primary { border-radius: 999px; padding: 7px 14px; }
+  label.chk { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+  #count { font-size: 13px; color: var(--muted); width: 100%; }
+
+  main.wrap { padding: 12px 0 60px; }
+  body[data-theme=mastodon] main.wrap { padding: 12px 12px 60px; }
+
+  /* ---------- Posts: shared ---------- */
+  article { display: flex; gap: 12px; padding: 14px 16px; background: var(--surface); }
+  .gutter { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; }
+  .avatar { width: 46px; height: 46px; border-radius: var(--avatar-radius); object-fit: cover; background: var(--line); }
+  .body { flex: 1; min-width: 0; }
+  .head { display: flex; gap: 6px; align-items: baseline; font-size: 15px; margin-bottom: 2px; }
+  .head .name { font-weight: 700; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head .handle, .head time { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head time a { color: inherit; text-decoration: none; }
+  .head time a:hover { text-decoration: underline; }
+  .content { overflow-wrap: anywhere; }
+  .content p { margin: 0 0 0.6em; }
+  .content p:last-child { margin-bottom: 0; }
+  .content a { color: var(--link); text-decoration: none; }
+  .content a:hover { text-decoration: underline; }
+  .content .invisible { display: none; }
+  .content .ellipsis::after { content: "…"; }
+  .content blockquote { margin: 10px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+                        color: var(--muted); font-size: 14px; }
+  .content .card { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+                   font-size: 14px; color: var(--muted); }
+  .content .card strong { color: var(--ink); }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
+  details.cw summary { cursor: pointer; font-weight: 600; }
+
+  .media { display: grid; gap: 4px; margin-top: 10px; grid-template-columns: repeat(2, 1fr); border-radius: 8px; overflow: hidden; }
+  body[data-theme=bluesky] .media { border-radius: 12px; }
+  .media img, .media video { width: 100%; height: 190px; object-fit: cover; background: var(--line); cursor: zoom-in; display: block; }
+  .media.single { grid-template-columns: 1fr; }
+  .media.single img, .media.single video { height: auto; max-height: 520px; object-fit: contain; background: var(--surface-2); }
+  .media a.video { position: relative; display: block; }
+  .media a.video img { cursor: pointer; }
+  .media a.video::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center;
+                          font-size: 40px; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+
+  .actions { display: flex; gap: 28px; margin-top: 10px; color: var(--muted); font-size: 13px; }
+  .actions span { display: inline-flex; gap: 6px; align-items: center; }
+  .actions svg { width: 17px; height: 17px; }
+
+  /* ---------- Mastodon: a column of posts with dividers ---------- */
+  body[data-theme=mastodon] #list { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  body[data-theme=mastodon] article + article { border-top: 1px solid var(--line); }
+  body[data-theme=mastodon] .head time { margin-left: auto; font-size: 14px; }
+  body[data-theme=mastodon] .head .name { font-size: 15px; }
+  .boosted { font-size: 13px; color: var(--muted); }
+
+  /* ---------- Bluesky: one long numbered thread ---------- */
+  body[data-theme=bluesky] article { padding: 12px 16px 12px 8px; }
+  body[data-theme=bluesky] .gutter { width: 64px; position: relative; }
+  body[data-theme=bluesky] .gutter::before { content: ""; position: absolute; left: 50%; width: 2px; margin-left: -1px;
+                                             top: -12px; bottom: -13px; background: var(--line); }
+  body[data-theme=bluesky] #list article:first-child .gutter::before { top: 12px; }
+  body[data-theme=bluesky] #list article:last-child .gutter::before { bottom: calc(100% - 24px); }
+  body[data-theme=bluesky] #list article:only-child .gutter::before { display: none; }
+  .num { position: relative; z-index: 1; min-width: 44px; padding: 4px 8px; border-radius: 999px; text-align: center;
+         font-weight: 800; font-size: 14px; font-variant-numeric: tabular-nums; letter-spacing: -0.01em;
+         background: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 4px var(--surface); }
+  .num small { font-weight: 600; opacity: .75; font-size: 11px; margin-right: 1px; }
+  .num.inferred { background: var(--surface); color: var(--accent); border: 2px dashed var(--accent); padding: 2px 6px; }
+  .num.none { min-width: 0; width: 14px; height: 14px; padding: 0; background: var(--line); }
+  .num.start { background: var(--ink); color: var(--surface); font-size: 12px; }
+  .head .mini { width: 20px; height: 20px; border-radius: 50%; align-self: center; object-fit: cover; }
+  body[data-theme=bluesky] .head .handle::after { content: " ·"; }
+
+  /* ---------- Clam debt panel (Bluesky tab) ---------- */
+  body[data-theme=bluesky] { --s-facts: #257de0; --s-likes: #f47230; }
+  @media (prefers-color-scheme: dark) { body[data-theme=bluesky] { --s-facts: #338ced; --s-likes: #e76624; } }
+  #pledge, #intro { margin: 16px 16px 12px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  #pledge[hidden], #intro[hidden] { display: none; }
+  #intro .note { margin: 0; font-size: 16px; line-height: 1.5; }
+  #pledge .note { margin: 0 0 12px; font-size: 16px; line-height: 1.5; }
+  #pledge .note strong { font-variant-numeric: tabular-nums; }
+  .viz { position: relative; }
+  .viz svg { display: block; width: 100%; overflow: visible; font: 12px var(--font); }
+  .viz .grid line { stroke: var(--line); stroke-width: 1; }
+  .viz .axis text { fill: var(--muted); font-variant-numeric: tabular-nums; }
+  .viz .today line { stroke: var(--muted); stroke-width: 1; }
+  .viz .today text, .viz .edge { fill: var(--muted); font-size: 11px; }
+  .viz .ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .viz .proj { stroke-dasharray: 5 5; opacity: .75; }
+  .viz .facts { stroke: var(--s-facts); } .viz .likes { stroke: var(--s-likes); }
+  .viz .dot { stroke: var(--surface); stroke-width: 2; }
+  .viz .dot.facts { fill: var(--s-facts); } .viz .dot.likes { fill: var(--s-likes); }
+  .viz .lbl { fill: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .viz .cross { stroke: var(--muted); stroke-width: 1; }
+  .viz .tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--ink);
+              border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 13px; line-height: 1.5;
+              box-shadow: 0 4px 16px rgba(0,0,0,.15); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .viz .tip[hidden] { display: none; }
+  .viz .tip .k { display: inline-block; width: 10px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 16px; height: 0; border-top: 2px solid; display: inline-block; }
+  .legend i.dash { border-top-style: dashed; border-color: var(--muted); }
+  #pledge .foot { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+  #pledge details { margin-top: 8px; font-size: 13px; }
+  #pledge summary { cursor: pointer; color: var(--muted); }
+  #pledge table { border-collapse: collapse; margin-top: 8px; width: 100%; font-variant-numeric: tabular-nums; }
+  #pledge th, #pledge td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  #pledge th:first-child, #pledge td:first-child { text-align: left; }
+  #pledge th { color: var(--muted); font-weight: 600; }
+
+  #more { display: block; margin: 16px auto; }
+  #more[hidden] { display: none; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; background: var(--surface); }
+  dialog { border: none; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
+  dialog::backdrop { background: rgba(0,0,0,.85); }
+  dialog img { max-width: 95vw; max-height: 85vh; display: block; margin: auto; border-radius: 6px; }
+  dialog p { color: #eee; font-size: 14px; max-width: 70ch; margin: 10px auto 0; text-align: center; }
+  @media (max-width: 520px) {
+    body[data-theme=bluesky] .gutter { width: 52px; }
+    .num { min-width: 40px; font-size: 13px; padding: 3px 6px; }
+    .actions { gap: 20px; }
+    .head .handle { display: none; }  /* shown once at the top of the page */
+    body[data-theme=bluesky] .head .name::after { content: " ·"; font-weight: 400; color: var(--muted); }
+  }
+</style>
+</head>
+<body data-theme="mastodon">
+<header class="top wrap">
+  <div class="profile">
+    <img id="avatar" alt="" hidden>
+    <div>
+      <h1 id="title">#clamFacts</h1>
+      <div class="sub" id="sub">Loading…</div>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" hidden></nav>
+</header>
+<div class="wrap">
+  <section id="intro" hidden aria-label="About">
+    <p class="note">Since 2018, I have been sharing #clamFacts on the Mastodon server <a href="https://scicomm.xyz/about" target="_blank" rel="noopener">scicomm.xyz</a>.
+      It is the <a href="https://dantheclamman.blog/2022/12/02/why-i-like-scicomm-on-mastodon/" target="_blank" rel="noopener">favored home for my science clammunication</a>.
+      I have posted a fact every <strong id="everyDays">…</strong> days on average.</p>
+  </section>
+  <section id="pledge" hidden aria-label="Clam debt">
+    <p class="note"></p>
+    <div class="viz"></div>
+    <div class="legend">
+      <span><i style="border-color:var(--s-likes)"></i>Likes owed (1 like = 1 fact)</span>
+      <span><i style="border-color:var(--s-facts)"></i>Facts shared</span>
+      <span><i class="dash"></i>Projection at the current rate</span>
+    </div>
+    <p class="foot"></p>
+    <details><summary>Show as table</summary>
+      <table><thead><tr><th>End of</th><th>Likes owed</th><th>Facts shared</th><th>Still owed</th></tr></thead><tbody></tbody></table>
+    </details>
+  </section>
+</div>
+<div class="controls"><div class="wrap">
+  <input type="search" id="q" placeholder="Search, or #123 for a fact number…" autocomplete="off">
+  <select id="year" autocomplete="off"><option value="">All years</option></select>
+  <select id="sort" autocomplete="off"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+  <label class="chk"><input type="checkbox" id="hasMedia" autocomplete="off"> With images</label>
+  <button class="btn primary" id="random" title="Show a random post (shortcut: r)">🎲 Random fact</button>
+  <div id="count"></div>
+</div></div>
+<main class="wrap">
+  <div id="list"></div>
+</main>
+<button class="btn" id="more" hidden>Show more</button>
+<dialog id="lightbox"><img alt=""><p></p></dialog>
+
+<script>
+const PAGE = 30;
+const SOURCES = { mastodon: "data/posts.json", bluesky: "data/bluesky.json" };
+const SOURCE_NAMES = { mastodon: "Mastodon", bluesky: "Bluesky" };
+const DEFAULT_SORT = { mastodon: "new", bluesky: "old" };  // the thread reads best from the start
+const DATA = {};
+let CUR = "mastodon", ALL = [], view = [], shown = 0, META = {};
+const $ = s => document.querySelector(s);
+
+const ICONS = {
+  reply: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>',
+  boost: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V9a2 2 0 0 1 2-2h13M16 4l3 3-3 3M20 13v2a2 2 0 0 1-2 2H5M8 20l-3-3 3-3"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg>',
+};
+
+// Allowlist sanitizer: post HTML comes from the servers, so keep only basic formatting.
+const ALLOWED = new Set(["P","BR","A","SPAN","STRONG","EM","B","I","U","S","DEL","CODE","PRE","BLOCKQUOTE","UL","OL","LI"]);
+function sanitize(html) {
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  (function walk(node) {
+    for (const el of [...node.children]) {
+      if (!ALLOWED.has(el.tagName)) { el.replaceWith(...(["SCRIPT","STYLE","IFRAME"].includes(el.tagName) ? [] : el.childNodes)); continue; }
+      const href = el.tagName === "A" ? el.getAttribute("href") : null;
+      const cls = el.getAttribute("class");
+      for (const a of [...el.attributes]) el.removeAttribute(a.name);
+      if (href && /^https?:/i.test(href)) { el.setAttribute("href", href); el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener noreferrer"); }
+      if (["invisible", "ellipsis", "card"].includes(cls)) el.className = cls;
+      walk(el);
+    }
+  })(doc.body);
+  return doc.body.innerHTML;
+}
+
+function textOf(html) { const d = document.createElement("div"); d.innerHTML = html; return d.textContent; }
+function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function highlight(root, terms) {
+  terms = terms.filter(t => !/^#\d+$/.test(t));
+  if (!terms.length || !root) return;
+  const re = new RegExp("(" + terms.map(escapeRe).join("|") + ")", "gi");
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+  for (const n of nodes) {
+    if (!re.test(n.data)) continue; re.lastIndex = 0;
+    const frag = document.createDocumentFragment();
+    n.data.split(re).forEach((part, i) => {
+      if (i % 2) frag.append(el("mark", null, part)); else if (part) frag.append(part);
+    });
+    n.replaceWith(frag);
+  }
+}
+
+const fmtDate = iso => new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+const fmtFull = iso => new Date(iso).toLocaleString(undefined, { dateStyle: "full", timeStyle: "short" });
+const avatarSrc = () => META.avatar_local ? "data/" + META.avatar_local : (META.avatar || "");
+const mediaSrc = m => m.local ? "data/" + m.local : m.url;
+const handle = () => META.platform === "bluesky" ? "@" + META.user : `@${META.user}@${META.server}`;
+
+function render(p, terms) {
+  const a = el("article"); a.id = "p" + p.id;
+  const bsky = META.platform === "bluesky";
+
+  // Left gutter: avatar (Mastodon) or the fact number on the thread line (Bluesky)
+  const g = el("div", "gutter");
+  if (bsky) {
+    let n;
+    if (p.number) {
+      n = el("div", "num" + (p.number_inferred ? " inferred" : ""));
+      n.innerHTML = `<small>#</small>${p.number}`;
+      n.title = p.number_inferred ? `Fact #${p.number} (number not written in the post; inferred from its place in the thread)` : `Fact #${p.number}`;
+    } else if (!p.in_reply_to_id) {
+      n = el("div", "num start", "Start"); n.title = "The post that started the thread";
+    } else {
+      n = el("div", "num none"); n.title = "Not a numbered fact";
+    }
+    g.append(n);
+  } else {
+    const av = el("img", "avatar"); av.src = avatarSrc(); av.alt = ""; av.loading = "lazy"; g.append(av);
+  }
+  a.append(g);
+
+  const b = el("div", "body");
+  const head = el("div", "head");
+  if (bsky) { const mini = el("img", "mini"); mini.src = avatarSrc(); mini.alt = ""; mini.loading = "lazy"; head.append(mini); }
+  head.append(el("span", "name", META.display_name || META.user), el("span", "handle", handle()));
+  const time = el("time"); time.dateTime = p.created_at; time.title = fmtFull(p.created_at) + " · open on " + SOURCE_NAMES[CUR];
+  const link = el("a", null, fmtDate(p.created_at)); link.href = p.url; link.target = "_blank"; link.rel = "noopener";
+  time.append(link); head.append(time);
+  b.append(head);
+
+  const body = el("div", "content"); body.innerHTML = sanitize(p.content);
+  if (p.spoiler_text) {
+    const d = el("details", "cw"); d.append(el("summary", null, p.spoiler_text), body);
+    if (terms.length) d.open = true; b.append(d);
+  } else b.append(body);
+
+  if (p.media.length) {
+    const grid = el("div", "media" + (p.media.length === 1 ? " single" : ""));
+    for (const m of p.media) {
+      let node;
+      if (m.type === "video" && !m.local && /\.m3u8/.test(m.url || "")) {
+        node = el("a", "video"); node.href = p.url; node.target = "_blank"; node.rel = "noopener";
+        node.title = "Play on " + SOURCE_NAMES[CUR];
+        const im = el("img"); im.loading = "lazy"; im.src = m.poster_local ? "data/" + m.poster_local : m.preview; im.alt = m.description;
+        node.append(im);
+      } else if (m.type === "video" || m.type === "gifv") {
+        node = el("video"); node.src = mediaSrc(m); node.controls = m.type === "video";
+        if (m.type === "gifv") { node.autoplay = node.loop = node.muted = true; node.playsInline = true; }
+        node.setAttribute("aria-label", m.description);
+      } else {
+        node = el("img"); node.loading = "lazy"; node.src = mediaSrc(m); node.alt = m.description; node.title = m.description;
+        node.onclick = () => openLightbox(node.src, m.description);
+        if (m.local) node.onerror = () => { node.onerror = null; node.src = m.url; };
+      }
+      grid.append(node);
+    }
+    b.append(grid);
+  }
+
+  const acts = el("div", "actions");
+  const stat = (cls, icon, n, label) => {
+    const s = el("span", cls); s.title = `${n} ${label}`;
+    s.innerHTML = icon; s.append(String(n)); return s;
+  };
+  acts.append(stat("reply", ICONS.reply, p.replies, "replies"),
+              stat("boost", ICONS.boost, p.boosts, bsky ? "reposts" : "boosts"),
+              stat("fav", bsky ? ICONS.heart : ICONS.star, p.favs, bsky ? "likes" : "favourites"));
+  b.append(acts);
+  a.append(b);
+  highlight(body, terms);
+  return a;
+}
+
+function openLightbox(src, alt) {
+  const d = $("#lightbox"); d.querySelector("img").src = src; d.querySelector("img").alt = alt;
+  d.querySelector("p").textContent = alt; d.showModal();
+}
+$("#lightbox").onclick = () => $("#lightbox").close();
+
+function terms() { return $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean); }
+
+function matches(p, t) {
+  return t.every(w => {
+    const num = w.match(/^#(\d+)$/);
+    return num ? p.number === +num[1] : p._text.includes(w);
+  });
+}
+
+function apply() {
+  const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked;
+  view = ALL.filter(p => (!y || p.created_at.startsWith(y)) && (!withMedia || p.media.length) && matches(p, t));
+  if ($("#sort").value === "old") view.reverse();
+  $("#list").replaceChildren(); shown = 0; more();
+  $("#count").textContent = `${view.length} of ${ALL.length} posts`;
+  const params = new URLSearchParams();
+  if ($("#q").value.trim()) params.set("q", $("#q").value.trim());
+  if (y) params.set("year", y);
+  if (CUR !== "mastodon") params.set("src", CUR);
+  history.replaceState(null, "", params.toString() ? "?" + params : location.pathname);
+}
+
+function more() {
+  const t = terms(), list = $("#list");
+  for (const p of view.slice(shown, shown + PAGE)) list.append(render(p, t));
+  shown = Math.min(shown + PAGE, view.length);
+  $("#more").hidden = shown >= view.length;
+  if (!view.length) list.replaceChildren(el("p", "empty", "No posts match."));
+}
+
+function random() {
+  const pool = view.length ? view : ALL; if (!pool.length) return;
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  $("#list").replaceChildren(render(p, []));
+  $("#more").hidden = false; $("#more").textContent = "Back to all posts";
+  $("#more").onclick = () => { $("#more").textContent = "Show more"; $("#more").onclick = more; apply(); };
+  window.scrollTo({ top: 0 });
+}
+
+// ---------- Clam debt: one fact per like of the first post ----------
+const RATE_WINDOW_DAYS = 60;   // "current rate" = average pace over this many recent days
+const DAY = 86400000;
+const midnight = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+const parseDay = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+const fmtN = n => Math.round(n).toLocaleString();
+const fmtLong = d => d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
+let DEBT = null;
+
+function debtModel() {
+  const P = META.pledge;
+  const start = midnight(new Date(P.created_at)), today = midnight(new Date());
+  const n = Math.max(1, Math.round((today - start) / DAY) + 1);
+  const idx = d => Math.min(n - 1, Math.max(0, Math.round((d - start) / DAY)));
+  const likes = new Array(n).fill(0), facts = new Array(n).fill(0);
+  const dated = Object.values(P.likes_daily || {}).reduce((a, b) => a + b, 0);
+  const undated = Math.max(0, P.likes - dated);
+  likes[0] += undated;                                // likes with no date: count them on day one
+  for (const [k, v] of Object.entries(P.likes_daily || {})) likes[idx(parseDay(k))] += v;
+  for (const p of ALL) if (p.number) { const i = idx(midnight(new Date(p.created_at))); facts[i] = Math.max(facts[i], p.number); }
+  for (let i = 1; i < n; i++) { likes[i] += likes[i - 1]; facts[i] = Math.max(facts[i], facts[i - 1]); }
+  const w = Math.min(RATE_WINDOW_DAYS, n - 1) || 1;
+  const likeRate = (likes[n - 1] - likes[Math.max(0, n - 1 - w)]) / w;
+  const factRate = (facts[n - 1] - facts[Math.max(0, n - 1 - w)]) / w;
+  const owed = likes[n - 1], shared = facts[n - 1], debt = owed - shared;
+  const payDays = debt <= 0 ? 0 : factRate > likeRate ? Math.ceil(debt / (factRate - likeRate)) : null;
+  return { P, start, today, n, likes, facts, likeRate, factRate, w, owed, shared, debt, payDays, undated,
+           payDate: payDays == null ? null : addDays(today, payDays) };
+}
+
+function renderIntro() {
+  const box = $("#intro");
+  box.hidden = META.platform !== "mastodon" || !ALL.length;
+  if (box.hidden) return;
+  const first = Math.min(...ALL.map(p => +new Date(p.created_at)));
+  const days = (Date.now() - first) / DAY;              // first post to today
+  $("#everyDays").textContent = (days / ALL.length).toLocaleString(undefined, { maximumFractionDigits: 1 });
+  $("#everyDays").title = `${ALL.length} posts over ${Math.round(days).toLocaleString()} days`;
+}
+
+function renderPledge() {
+  const box = $("#pledge");
+  if (META.platform !== "bluesky" || !META.pledge) { box.hidden = true; return; }
+  box.hidden = false;
+  const D = DEBT = debtModel();
+  const postUrl = `${META.profile_url}/post/${D.P.post_id}`;
+  const synced = midnight(new Date(META.synced_at));
+  const asOf = +synced === +D.today ? "today" : fmtLong(synced);
+  let end;
+  if (D.debt <= 0) end = `My clam debt is paid in full! 🎉`;
+  else if (D.payDate) end = `At the current rate, I will pay my clam debt by <strong>${fmtLong(D.payDate)}</strong>.`;
+  else end = `At the current rate, I will <strong>never</strong> pay my clam debt: lately, likes are arriving faster than facts.`;
+  $("#pledge .note").innerHTML =
+    `On ${fmtLong(D.start)}, I pledged to share one clam fact per like of <a href="${postUrl}" target="_blank" rel="noopener">a post</a>. ` +
+    `As of ${asOf}, I owe <strong>${fmtN(D.owed)}</strong> facts. I have shared <strong>${fmtN(D.shared)}</strong>. ${end}`;
+  const per = r => r.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  $("#pledge .foot").textContent =
+    `Dashed lines project the last ${D.w} days' pace: ${per(D.factRate)} facts and ${per(D.likeRate)} new likes a day.` +
+    (D.undated ? ` ${fmtN(D.undated)} likes have no date (their accounts were deleted or hide likes) and are counted on day one.` : "");
+  drawDebtChart(D);
+  debtTable(D);
+}
+
+function niceStep(max, target = 4) {
+  const raw = max / target, mag = 10 ** Math.floor(Math.log10(raw));
+  return [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => raw <= s);
+}
+
+function drawDebtChart(D) {
+  const wrap = $("#pledge .viz"), W = Math.max(280, wrap.clientWidth), H = 240;
+  const m = { l: 40, r: 12, t: 14, b: 26 };
+  const horizon = D.payDays == null ? 365 : Math.min(D.payDays, 365);
+  const clipped = D.payDays != null && D.payDays > 365;
+  const total = D.n - 1 + horizon;
+  const valAt = i => i < D.n ? { likes: D.likes[i], facts: D.facts[i], proj: false }
+    : { likes: D.owed + D.likeRate * (i - D.n + 1), facts: D.shared + D.factRate * (i - D.n + 1), proj: true };
+  const yMaxRaw = Math.max(valAt(total).likes, valAt(total).facts, D.owed);
+  const step = niceStep(yMaxRaw), yMax = Math.ceil(yMaxRaw / step) * step;
+  const x = i => m.l + (i / Math.max(1, total)) * (W - m.l - m.r);
+  const y = v => m.t + (1 - v / yMax) * (H - m.t - m.b);
+  const path = (key, from, to) => {
+    let d = ""; for (let i = from; i <= to; i++) d += (d ? "L" : "M") + x(i).toFixed(1) + "," + y(valAt(i)[key]).toFixed(1);
+    return d;
+  };
+  let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Line chart of likes owed and facts shared since the pledge">`;
+  svg += `<g class="grid axis">`;
+  for (let v = 0; v <= yMax; v += step)
+    svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${fmtN(v)}</text>`;
+  // month ticks
+  const months = []; for (let d = new Date(D.start.getFullYear(), D.start.getMonth() + 1, 1); (d - D.start) / DAY <= total; d = new Date(d.getFullYear(), d.getMonth() + 1, 1)) months.push(d);
+  const every = [1, 2, 3, 4, 6, 12].find(k => months.length / k <= Math.max(3, Math.floor((W - m.l) / 80))) || 12;
+  months.filter((_, i) => i % every === 0).forEach(d => {
+    const i = Math.round((d - D.start) / DAY);
+    svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${d.toLocaleDateString(undefined, { month: "short", year: "numeric" })}</text>`;
+  });
+  svg += `</g>`;
+  const t = D.n - 1;
+  svg += `<g class="today"><line x1="${x(t)}" x2="${x(t)}" y1="${m.t}" y2="${H - m.b}"/><text x="${x(t) + 4}" y="${m.t + 8}">Today</text></g>`;
+  svg += `<path class="ln likes" d="${path("likes", 0, t)}"/><path class="ln facts" d="${path("facts", 0, t)}"/>`;
+  svg += `<path class="ln likes proj" d="${path("likes", t, total)}"/><path class="ln facts proj" d="${path("facts", t, total)}"/>`;
+  if (D.payDays != null && !clipped && D.debt > 0)
+    svg += `<text class="edge" x="${W - m.r}" y="${y(valAt(total).facts) - 10}" text-anchor="end">paid off</text>`;
+  if (clipped) svg += `<text class="edge" x="${W - m.r}" y="${H - m.b - 6}" text-anchor="end">paid off ${D.payDate.toLocaleDateString(undefined, { month: "short", year: "numeric" })} →</text>`;
+  if (D.payDays == null) svg += `<text class="edge" x="${W - m.r}" y="${H - m.b - 6}" text-anchor="end">gap keeps growing →</text>`;
+  // direct labels at today's values: likes above its line, facts below its line
+  svg += `<circle class="dot likes" cx="${x(t)}" cy="${y(D.owed)}" r="4.5"/><circle class="dot facts" cx="${x(t)}" cy="${y(D.shared)}" r="4.5"/>`;
+  svg += `<text class="lbl" x="${x(t) - 8}" y="${y(D.owed) - 9}" text-anchor="end">${fmtN(D.owed)} likes owed</text>`;
+  svg += `<text class="lbl" x="${x(t) - 8}" y="${y(D.shared) + 18}" text-anchor="end">${fmtN(D.shared)} facts shared</text>`;
+  svg += `<g class="hover" visibility="hidden"><line class="cross" y1="${m.t}" y2="${H - m.b}"/><circle class="dot likes" r="4.5"/><circle class="dot facts" r="4.5"/></g>`;
+  svg += `<rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
+  wrap.innerHTML = svg + `<div class="tip" hidden></div>`;
+
+  const hit = wrap.querySelector(".hit"), hov = wrap.querySelector(".hover"), tip = wrap.querySelector(".tip");
+  const move = e => {
+    const r = wrap.querySelector("svg").getBoundingClientRect();
+    const px = (e.clientX - r.left) * (W / r.width);
+    const i = Math.min(total, Math.max(0, Math.round((px - m.l) / (W - m.l - m.r) * total)));
+    const v = valAt(i), cx = x(i);
+    hov.setAttribute("visibility", "visible");
+    hov.querySelector("line").setAttribute("x1", cx); hov.querySelector("line").setAttribute("x2", cx);
+    hov.querySelector(".likes").setAttribute("cx", cx); hov.querySelector(".likes").setAttribute("cy", y(v.likes));
+    hov.querySelector(".facts").setAttribute("cx", cx); hov.querySelector(".facts").setAttribute("cy", y(v.facts));
+    tip.hidden = false;
+    tip.innerHTML = `<strong>${fmtLong(addDays(D.start, i))}</strong>${v.proj ? " · projected" : ""}<br>` +
+      `<span class="k" style="background:var(--s-likes)"></span>Likes owed: ${fmtN(v.likes)}<br>` +
+      `<span class="k" style="background:var(--s-facts)"></span>Facts shared: ${fmtN(v.facts)}<br>` +
+      `Still owed: ${fmtN(Math.max(0, v.likes - v.facts))}`;
+    const tx = cx * (r.width / W), tw = tip.offsetWidth;
+    tip.style.left = (tx + 12 + tw > r.width ? tx - tw - 12 : tx + 12) + "px";
+    tip.style.top = "8px";
+  };
+  hit.addEventListener("pointermove", move);
+  hit.addEventListener("pointerdown", move);
+  hit.addEventListener("pointerleave", () => { hov.setAttribute("visibility", "hidden"); tip.hidden = true; });
+}
+
+function debtTable(D) {
+  const rows = [];
+  for (let i = 0; i < D.n; i++) {
+    const d = addDays(D.start, i), next = addDays(D.start, i + 1);
+    if (i === D.n - 1 || next.getDate() === 1) rows.push([i === D.n - 1 ? "Today" : d.toLocaleDateString(undefined, { month: "short", year: "numeric" }), D.likes[i], D.facts[i]]);
+  }
+  $("#pledge tbody").innerHTML = rows.map(([lbl, l, f]) =>
+    `<tr><td>${lbl}</td><td>${fmtN(l)}</td><td>${fmtN(f)}</td><td>${fmtN(Math.max(0, l - f))}</td></tr>`).join("");
+}
+
+let resizeT;
+window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => { if (DEBT && !$("#pledge").hidden) drawDebtChart(DEBT); }, 150); });
+
+let deb;
+$("#q").oninput = () => { clearTimeout(deb); deb = setTimeout(apply, 150); };
+$("#year").onchange = $("#sort").onchange = $("#hasMedia").onchange = apply;
+$("#more").onclick = more;
+$("#random").onclick = random;
+document.addEventListener("keydown", e => {
+  if (e.key === "r" && !["INPUT", "SELECT"].includes(document.activeElement.tagName)) random();
+  if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); }
+});
+new IntersectionObserver(es => { if (es[0].isIntersecting && !$("#more").hidden && $("#more").onclick === more) more(); })
+  .observe($("#more"));
+
+function prep(d) {
+  for (const p of d.posts)
+    p._text = (textOf(p.content) + " " + p.spoiler_text + " " + p.media.map(m => m.description).join(" ")).toLowerCase();
+  return d;
+}
+
+function show(src, keepFilters) {
+  CUR = src; META = DATA[src].meta; ALL = DATA[src].posts;
+  $("#sort").value = DEFAULT_SORT[src] || "new";
+  if (!keepFilters) $("#hasMedia").checked = false;  // Firefox restores form state on reload
+  document.body.dataset.theme = src;
+  for (const b of document.querySelectorAll("#tabs button")) b.setAttribute("aria-selected", b.dataset.src === src);
+  const av = $("#avatar"); av.hidden = !avatarSrc(); av.src = avatarSrc();
+  $("#title").textContent = META.display_name || META.user;
+  const ysel = $("#year"), prevYear = keepFilters ? ysel.value : "";
+  ysel.replaceChildren(new Option("All years", ""));
+  const years = [...new Set(ALL.map(p => p.created_at.slice(0, 4)))].sort().reverse();
+  for (const y of years) ysel.append(new Option(`${y} (${ALL.filter(p => p.created_at.startsWith(y)).length})`, y));
+  ysel.value = years.includes(prevYear) ? prevYear : "";
+  const sub = $("#sub"); sub.replaceChildren();
+  const prof = el("a", null, handle()); prof.href = META.profile_url || "#"; prof.target = "_blank"; prof.rel = "noopener";
+  if (META.platform === "bluesky") {
+    const top = Math.max(0, ...ALL.map(p => p.number || 0));
+    const th = el("a", null, `#${META.tag} thread`); th.href = META.thread_url; th.target = "_blank"; th.rel = "noopener";
+    sub.append(prof, ` · ${top} facts in one `, th);
+  } else {
+    sub.append(prof, ` · ${ALL.length} #${META.tag} posts`);
+  }
+  sub.append(` · synced ${fmtDate(META.synced_at)}`);
+  $("#more").textContent = "Show more"; $("#more").onclick = more;
+  apply();
+  renderPledge();
+  renderIntro();
+}
+
+(async () => {
+  const loaded = await Promise.all(Object.entries(SOURCES).map(([k, url]) =>
+    fetch(url, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => [k, d])));
+  for (const [k, d] of loaded) if (d) DATA[k] = prep(d);
+  const keys = Object.keys(DATA);
+  if (!keys.length) {
+    $("#sub").textContent = "Couldn't load any data. Run sync.py first, and serve this folder over HTTP (python3 -m http.server).";
+    return;
+  }
+  document.title = `#${DATA[keys[0]].meta.tag} archive`;
+  if (keys.length > 1) {
+    $("#tabs").hidden = false;
+    for (const k of keys) {
+      const b = el("button"); b.setAttribute("role", "tab"); b.dataset.src = k;
+      b.append(SOURCE_NAMES[k], el("span", "n", String(DATA[k].posts.length)));
+      b.onclick = () => show(k, true);
+      $("#tabs").append(b);
+    }
+  }
+  const params = new URLSearchParams(location.search);
+  $("#q").value = params.get("q") || "";
+  show(keys.includes(params.get("src")) ? params.get("src") : keys[0], false);
+  if (params.get("year")) { $("#year").value = params.get("year"); apply(); }
+})();
+</script>
+</body>
+</html>
