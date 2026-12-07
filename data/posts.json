@@ -3,13 +3,13 @@
   "display_name": "Dr. Dan Killam",
   "avatar": "https://media.scicomm.xyz/accounts/avatars/000/027/249/original/984fbc6a2a69bdc6.jpg",
   "profile_url": "https://scicomm.xyz/@dantheclamman",
+  "avatar_local": "media/avatar_mastodon.jpg",
   "platform": "mastodon",
   "server": "scicomm.xyz",
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-06T19:09:31Z",
-  "avatar_local": "media/avatar_mastodon.jpg"
+  "synced_at": "2026-12-07T14:17:01Z"
  },
  "posts": [
   {
@@ -25,7 +25,7 @@
     "clamfacts"
    ],
    "replies": 3,
-   "boosts": 9,
+   "boosts": 10,
    "favs": 20,
    "media": []
   },
@@ -42,7 +42,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 14,
+   "boosts": 15,
    "favs": 29,
    "media": []
   },

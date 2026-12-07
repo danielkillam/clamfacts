@@ -11,7 +11,7 @@
    "likes_daily": {
     "2025-07-22": 39,
     "2025-07-23": 45,
-    "2025-07-24": 335,
+    "2025-07-24": 334,
     "2025-07-25": 21,
     "2025-07-26": 2,
     "2025-07-27": 1,
@@ -114,9 +114,42 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-06T19:23:40Z"
+  "synced_at": "2026-12-07T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n3zzocgzns2b",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n3zzocgzns2b",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3zzocgzns2b",
+   "created_at": "2026-12-07T00:00:05.946Z",
+   "edited_at": null,
+   "content": "<p>Trigonulina ornata is a carnivorous clam that lives off the coast of Brazil, vacuuming up ostracods as food. It glues debris to its shell as camouflage! <a href=\"https://link.springer.com/article/10.1007/s12526-019-01017-y\">link.springer.com/article/10.1...</a> (393)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n3x6aznz3c2b",
+   "tags": [],
+   "replies": 0,
+   "boosts": 1,
+   "favs": 8,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigiazliomqpbjtrmc6s7yi4glq3ab36lhc55a3whjxopv74bo3cdq",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigiazliomqpbjtrmc6s7yi4glq3ab36lhc55a3whjxopv74bo3cdq",
+     "description": "a picture of an ~5 mm long T. ornata clam, which has a strongly ridged, white shell, with little bits of sandy debris attached all over the shell",
+     "local": "media/3n3zzocgzns2b_0.bin"
+    },
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicmdyzohamav6crhqvoktzrzwb2jf6szniydka7sjxzko3gc5abpm",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicmdyzohamav6crhqvoktzrzwb2jf6szniydka7sjxzko3gc5abpm",
+     "description": "a drawing of the life position of T. ornata, showing how it would be partially buried in sand, feeling for prey with little tentacles. An ostracod floats above, about to be vacuumed in!",
+     "local": "media/3n3zzocgzns2b_1.bin"
+    }
+   ],
+   "number": 393,
+   "number_inferred": false
+  },
   {
    "id": "3n3x6aznz3c2b",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n3x6aznz3c2b",
@@ -128,9 +161,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n3uk3t2xk22b",
    "tags": [],
-   "replies": 0,
+   "replies": 1,
    "boosts": 1,
-   "favs": 4,
+   "favs": 10,
    "media": [],
    "number": 392,
    "number_inferred": false
