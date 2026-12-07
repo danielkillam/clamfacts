@@ -163,13 +163,13 @@
   .legend span { display: inline-flex; align-items: center; gap: 6px; }
   .legend i { width: 16px; height: 0; border-top: 2px solid; display: inline-block; }
   .legend i.dash { border-top-style: dashed; border-color: var(--muted); }
-  #pledge .foot { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
-  #pledge details { margin-top: 8px; font-size: 13px; }
-  #pledge summary { cursor: pointer; color: var(--muted); }
-  #pledge table { border-collapse: collapse; margin-top: 8px; width: 100%; font-variant-numeric: tabular-nums; }
-  #pledge th, #pledge td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--line); }
-  #pledge th:first-child, #pledge td:first-child { text-align: left; }
-  #pledge th { color: var(--muted); font-weight: 600; }
+  .payoff { font: inherit; font-weight: 700; color: var(--link); background: none; border: none; padding: 0; cursor: pointer;
+            text-decoration: underline dotted; text-underline-offset: 3px; }
+  .payoff:hover { text-decoration-style: solid; }
+  .legend .back { margin-left: auto; font-size: 13px; padding: 3px 10px; }
+  .legend .back[hidden] { display: none; }
+  .viz .edge.go { fill: var(--link); cursor: pointer; }
+  .viz .dot.paid { fill: var(--ink); }
 
   #more { display: block; margin: 16px auto; }
   #more[hidden] { display: none; }
@@ -211,11 +211,8 @@
       <span><i style="border-color:var(--s-likes)"></i>Likes owed (1 like = 1 fact)</span>
       <span><i style="border-color:var(--s-facts)"></i>Facts shared</span>
       <span><i class="dash"></i>Projection at the current rate</span>
+      <button type="button" class="btn back" hidden>← Back to today</button>
     </div>
-    <p class="foot"></p>
-    <details><summary>Show as table</summary>
-      <table><thead><tr><th>End of</th><th>Likes owed</th><th>Facts shared</th><th>Still owed</th></tr></thead><tbody></tbody></table>
-    </details>
   </section>
 </div>
 <div class="controls"><div class="wrap">
@@ -420,7 +417,7 @@ const parseDay = s => { const [y, m, d] = s.split("-").map(Number); return new D
 const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
 const fmtN = n => Math.round(n).toLocaleString();
 const fmtLong = d => d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
-let DEBT = null;
+let DEBT = null, SHOW_PAYOFF = false;   // SHOW_PAYOFF: stretch the chart out to the payoff date
 
 function debtModel() {
   const P = META.pledge;
@@ -463,17 +460,21 @@ function renderPledge() {
   const asOf = +synced === +D.today ? "today" : fmtLong(synced);
   let end;
   if (D.debt <= 0) end = `My clam debt is paid in full! 🎉`;
-  else if (D.payDate) end = `At the current rate, I will pay my clam debt by <strong>${fmtLong(D.payDate)}</strong>.`;
+  else if (D.payDate) end = `At the current rate, I will pay my clam debt by <button type="button" class="payoff" title="Show this date on the chart">${fmtLong(D.payDate)}</button>.`;
   else end = `At the current rate, I will <strong>never</strong> pay my clam debt: lately, likes are arriving faster than facts.`;
   $("#pledge .note").innerHTML =
     `On ${fmtLong(D.start)}, I pledged to share one clam fact per like of <a href="${postUrl}" target="_blank" rel="noopener">a post</a>. ` +
     `As of ${asOf}, I owe <strong>${fmtN(D.owed)}</strong> facts. I have shared <strong>${fmtN(D.shared)}</strong>. ${end}`;
-  const per = r => r.toLocaleString(undefined, { maximumFractionDigits: 2 });
-  $("#pledge .foot").textContent =
-    `Dashed lines project the last ${D.w} days' pace: ${per(D.factRate)} facts and ${per(D.likeRate)} new likes a day.` +
-    (D.undated ? ` ${fmtN(D.undated)} likes have no date (their accounts were deleted or hide likes) and are counted on day one.` : "");
+  const pay = $("#pledge .payoff");
+  if (pay) pay.onclick = () => setPayoffView(!SHOW_PAYOFF);
   drawDebtChart(D);
-  debtTable(D);
+}
+
+function setPayoffView(on) {
+  SHOW_PAYOFF = on && DEBT && DEBT.payDays != null && DEBT.debt > 0;
+  const pay = $("#pledge .payoff");
+  if (pay) { pay.setAttribute("aria-pressed", SHOW_PAYOFF); pay.title = SHOW_PAYOFF ? "Back to today on the chart" : "Show this date on the chart"; }
+  drawDebtChart(DEBT);
 }
 
 function niceStep(max, target = 4) {
@@ -484,8 +485,9 @@ function niceStep(max, target = 4) {
 function drawDebtChart(D) {
   const wrap = $("#pledge .viz"), W = Math.max(280, wrap.clientWidth), H = 240;
   const m = { l: 40, r: 12, t: 14, b: 26 };
-  const horizon = D.payDays == null ? 365 : Math.min(D.payDays, 365);
-  const clipped = D.payDays != null && D.payDays > 365;
+  const full = SHOW_PAYOFF && D.payDays != null;
+  const horizon = D.payDays == null ? 365 : full ? D.payDays : Math.min(D.payDays, 365);
+  const clipped = !full && D.payDays != null && D.payDays > 365;
   const total = D.n - 1 + horizon;
   const valAt = i => i < D.n ? { likes: D.likes[i], facts: D.facts[i], proj: false }
     : { likes: D.owed + D.likeRate * (i - D.n + 1), facts: D.shared + D.factRate * (i - D.n + 1), proj: true };
@@ -503,7 +505,7 @@ function drawDebtChart(D) {
     svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${fmtN(v)}</text>`;
   // month ticks
   const months = []; for (let d = new Date(D.start.getFullYear(), D.start.getMonth() + 1, 1); (d - D.start) / DAY <= total; d = new Date(d.getFullYear(), d.getMonth() + 1, 1)) months.push(d);
-  const every = [1, 2, 3, 4, 6, 12].find(k => months.length / k <= Math.max(3, Math.floor((W - m.l) / 80))) || 12;
+  const every = [1, 2, 3, 4, 6, 12, 24, 36, 60].find(k => months.length / k <= Math.max(3, Math.floor((W - m.l) / 80))) || 60;
   months.filter((_, i) => i % every === 0).forEach(d => {
     const i = Math.round((d - D.start) / DAY);
     svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${d.toLocaleDateString(undefined, { month: "short", year: "numeric" })}</text>`;
@@ -513,17 +515,25 @@ function drawDebtChart(D) {
   svg += `<g class="today"><line x1="${x(t)}" x2="${x(t)}" y1="${m.t}" y2="${H - m.b}"/><text x="${x(t) + 4}" y="${m.t + 8}">Today</text></g>`;
   svg += `<path class="ln likes" d="${path("likes", 0, t)}"/><path class="ln facts" d="${path("facts", 0, t)}"/>`;
   svg += `<path class="ln likes proj" d="${path("likes", t, total)}"/><path class="ln facts proj" d="${path("facts", t, total)}"/>`;
-  if (D.payDays != null && !clipped && D.debt > 0)
-    svg += `<text class="edge" x="${W - m.r}" y="${y(valAt(total).facts) - 10}" text-anchor="end">paid off</text>`;
-  if (clipped) svg += `<text class="edge" x="${W - m.r}" y="${H - m.b - 6}" text-anchor="end">paid off ${D.payDate.toLocaleDateString(undefined, { month: "short", year: "numeric" })} →</text>`;
+  if (D.payDays != null && !clipped && D.debt > 0) {
+    const pv = valAt(total).facts;
+    svg += `<circle class="dot paid" cx="${x(total)}" cy="${y(pv)}" r="4.5"/>`;
+    svg += `<text class="lbl" x="${x(total) - 8}" y="${y(pv) - 10}" text-anchor="end">Paid off ${fmtLong(D.payDate)}</text>`;
+  }
+  if (clipped) svg += `<text class="edge go" x="${W - m.r}" y="${H - m.b - 6}" text-anchor="end" role="button" tabindex="0">paid off ${D.payDate.toLocaleDateString(undefined, { month: "short", year: "numeric" })} →</text>`;
   if (D.payDays == null) svg += `<text class="edge" x="${W - m.r}" y="${H - m.b - 6}" text-anchor="end">gap keeps growing →</text>`;
   // direct labels at today's values: likes above its line, facts below its line
   svg += `<circle class="dot likes" cx="${x(t)}" cy="${y(D.owed)}" r="4.5"/><circle class="dot facts" cx="${x(t)}" cy="${y(D.shared)}" r="4.5"/>`;
-  svg += `<text class="lbl" x="${x(t) - 8}" y="${y(D.owed) - 9}" text-anchor="end">${fmtN(D.owed)} likes owed</text>`;
-  svg += `<text class="lbl" x="${x(t) - 8}" y="${y(D.shared) + 18}" text-anchor="end">${fmtN(D.shared)} facts shared</text>`;
+  // labels sit left of Today, or right of it when Today is near the left edge (zoomed out to the payoff date)
+  const left = x(t) - m.l > 130, lx = left ? x(t) - 8 : x(t) + 8, la = left ? "end" : "start";
+  svg += `<text class="lbl" x="${lx}" y="${y(D.owed) - (left ? 9 : 22)}" text-anchor="${la}">${fmtN(D.owed)} likes owed</text>`;
+  svg += `<text class="lbl" x="${lx}" y="${y(D.shared) + 18}" text-anchor="${la}">${fmtN(D.shared)} facts shared</text>`;
   svg += `<g class="hover" visibility="hidden"><line class="cross" y1="${m.t}" y2="${H - m.b}"/><circle class="dot likes" r="4.5"/><circle class="dot facts" r="4.5"/></g>`;
   svg += `<rect class="hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
   wrap.innerHTML = svg + `<div class="tip" hidden></div>`;
+  const back = $("#pledge .back"); back.hidden = !full; back.onclick = () => setPayoffView(false);
+  const go = wrap.querySelector(".edge.go");
+  if (go) { go.onclick = () => setPayoffView(true); go.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setPayoffView(true); } }; }
 
   const hit = wrap.querySelector(".hit"), hov = wrap.querySelector(".hover"), tip = wrap.querySelector(".tip");
   const move = e => {
@@ -547,16 +557,6 @@ function drawDebtChart(D) {
   hit.addEventListener("pointermove", move);
   hit.addEventListener("pointerdown", move);
   hit.addEventListener("pointerleave", () => { hov.setAttribute("visibility", "hidden"); tip.hidden = true; });
-}
-
-function debtTable(D) {
-  const rows = [];
-  for (let i = 0; i < D.n; i++) {
-    const d = addDays(D.start, i), next = addDays(D.start, i + 1);
-    if (i === D.n - 1 || next.getDate() === 1) rows.push([i === D.n - 1 ? "Today" : d.toLocaleDateString(undefined, { month: "short", year: "numeric" }), D.likes[i], D.facts[i]]);
-  }
-  $("#pledge tbody").innerHTML = rows.map(([lbl, l, f]) =>
-    `<tr><td>${lbl}</td><td>${fmtN(l)}</td><td>${fmtN(f)}</td><td>${fmtN(Math.max(0, l - f))}</td></tr>`).join("");
 }
 
 let resizeT;
