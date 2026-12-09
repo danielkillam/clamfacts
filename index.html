@@ -63,6 +63,7 @@
   .btn { cursor: pointer; }
   .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
   body[data-theme=bluesky] .btn.primary { border-radius: 999px; padding: 7px 14px; }
+  label.chk[hidden] { display: none; }
   label.chk { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
   #count { font-size: 13px; color: var(--muted); width: 100%; }
 
@@ -220,6 +221,7 @@
   <select id="year" autocomplete="off"><option value="">All years</option></select>
   <select id="sort" autocomplete="off"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
   <label class="chk"><input type="checkbox" id="hasMedia" autocomplete="off"> With images</label>
+  <label class="chk" id="repliesOpt"><input type="checkbox" id="showReplies" autocomplete="off"> Show replies</label>
   <button class="btn primary" id="random" title="Show a random post (shortcut: r)">🎲 Random fact</button>
   <div id="count"></div>
 </div></div>
@@ -379,9 +381,13 @@ function matches(p, t) {
   });
 }
 
+// A reply to someone else (a reply that continues my own thread is not one, as on Mastodon's Posts tab)
+const isReply = p => !!p.in_reply_to_id && META.platform !== "bluesky" &&
+  (p.in_reply_to_account_id ? p.in_reply_to_account_id !== META.account_id : /^\s*<p>\s*<span class="h-card"/.test(p.content));
+
 function apply() {
-  const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked;
-  view = ALL.filter(p => (!y || p.created_at.startsWith(y)) && (!withMedia || p.media.length) && matches(p, t));
+  const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked, replies = $("#showReplies").checked;
+  view = ALL.filter(p => (!y || p.created_at.startsWith(y)) && (!withMedia || p.media.length) && (replies || !isReply(p)) && matches(p, t));
   if ($("#sort").value === "old") view.reverse();
   $("#list").replaceChildren(); shown = 0; more();
   $("#count").textContent = `${view.length} of ${ALL.length} posts`;
@@ -444,10 +450,11 @@ function renderIntro() {
   const box = $("#intro");
   box.hidden = META.platform !== "mastodon" || !ALL.length;
   if (box.hidden) return;
-  const first = Math.min(...ALL.map(p => +new Date(p.created_at)));
+  const facts = ALL.filter(p => !isReply(p));            // replies to other people aren't facts
+  const first = Math.min(...facts.map(p => +new Date(p.created_at)));
   const days = (Date.now() - first) / DAY;              // first post to today
-  $("#everyDays").textContent = (days / ALL.length).toLocaleString(undefined, { maximumFractionDigits: 1 });
-  $("#everyDays").title = `${ALL.length} posts over ${Math.round(days).toLocaleString()} days`;
+  $("#everyDays").textContent = (days / facts.length).toLocaleString(undefined, { maximumFractionDigits: 1 });
+  $("#everyDays").title = `${facts.length} posts over ${Math.round(days).toLocaleString()} days`;
 }
 
 function renderPledge() {
@@ -564,7 +571,7 @@ window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTi
 
 let deb;
 $("#q").oninput = () => { clearTimeout(deb); deb = setTimeout(apply, 150); };
-$("#year").onchange = $("#sort").onchange = $("#hasMedia").onchange = apply;
+$("#year").onchange = $("#sort").onchange = $("#hasMedia").onchange = $("#showReplies").onchange = apply;
 $("#more").onclick = more;
 $("#random").onclick = random;
 document.addEventListener("keydown", e => {
@@ -583,8 +590,9 @@ function prep(d) {
 function show(src, keepFilters) {
   CUR = src; META = DATA[src].meta; ALL = DATA[src].posts;
   $("#sort").value = DEFAULT_SORT[src] || "new";
-  if (!keepFilters) $("#hasMedia").checked = false;  // Firefox restores form state on reload
+  if (!keepFilters) $("#hasMedia").checked = $("#showReplies").checked = false;  // Firefox restores form state on reload
   document.body.dataset.theme = src;
+  $("#repliesOpt").hidden = !ALL.some(isReply);
   for (const b of document.querySelectorAll("#tabs button")) b.setAttribute("aria-selected", b.dataset.src === src);
   const av = $("#avatar"); av.hidden = !avatarSrc(); av.src = avatarSrc();
   $("#title").textContent = META.display_name || META.user;
