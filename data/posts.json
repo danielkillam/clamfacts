@@ -9,7 +9,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-08T14:17:02Z"
+  "synced_at": "2026-12-09T14:17:01Z"
  },
  "posts": [
   {
@@ -50,8 +50,8 @@
     "clamfacts"
    ],
    "replies": 2,
-   "boosts": 12,
-   "favs": 20,
+   "boosts": 13,
+   "favs": 24,
    "media": [
     {
      "type": "image",
@@ -75,8 +75,8 @@
     "clamfacts"
    ],
    "replies": 13,
-   "boosts": 48,
-   "favs": 82,
+   "boosts": 52,
+   "favs": 88,
    "media": [
     {
      "type": "image",
@@ -510,7 +510,7 @@
     "clamfacts"
    ],
    "replies": 6,
-   "boosts": 84,
+   "boosts": 83,
    "favs": 115,
    "media": [
     {
@@ -952,8 +952,8 @@
    "tags": [
     "clamfacts"
    ],
-   "replies": 2,
-   "boosts": 21,
+   "replies": 1,
+   "boosts": 20,
    "favs": 46,
    "media": []
   },

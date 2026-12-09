@@ -115,9 +115,35 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-08T14:17:02Z"
+  "synced_at": "2026-12-09T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n46cnvosc22b",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n46cnvosc22b",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n46cnvosc22b",
+   "created_at": "2026-12-08T16:51:35.201Z",
+   "edited_at": null,
+   "content": "<p>Every summer when the moon is between full and last quarter, the European date mussel spawns. Zuljevic et al. 2018 reported \"the seawater becomes grey-brown and transparency falls to less than 0.5m. Spawning locations have a smell of the bivalve.\" (393)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n44fcwkss22b",
+   "tags": [],
+   "replies": 0,
+   "boosts": 1,
+   "favs": 5,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiffvi22om6mtgblnoakutswqduinr6mpkt7kyrorctf465h536iau",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiffvi22om6mtgblnoakutswqduinr6mpkt7kyrorctf465h536iau",
+     "description": "A photo showing water thick with a fog of gametes from the European date mussel",
+     "local": "media/3n46cnvosc22b_0.bin"
+    }
+   ],
+   "number": 393,
+   "number_inferred": false
+  },
   {
    "id": "3n44fcwkss22b",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n44fcwkss22b",
@@ -129,9 +155,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n3uk3t2xk22b",
    "tags": [],
-   "replies": 1,
-   "boosts": 1,
-   "favs": 5,
+   "replies": 2,
+   "boosts": 2,
+   "favs": 9,
    "media": [
     {
      "type": "image",
@@ -298,7 +324,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 5,
-   "favs": 23,
+   "favs": 24,
    "media": [],
    "number": 386,
    "number_inferred": false
