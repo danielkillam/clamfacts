@@ -382,8 +382,11 @@ function matches(p, t) {
 }
 
 // A reply to someone else (a reply that continues my own thread is not one, as on Mastodon's Posts tab)
-const isReply = p => !!p.in_reply_to_id && META.platform !== "bluesky" &&
-  (p.in_reply_to_account_id ? p.in_reply_to_account_id !== META.account_id : /^\s*<p>\s*<span class="h-card"/.test(p.content));
+const isReply = (p, meta = META) => !!p.in_reply_to_id && meta.platform !== "bluesky" &&
+  (p.in_reply_to_account_id ? p.in_reply_to_account_id !== meta.account_id : /^\s*<p>\s*<span class="h-card"/.test(p.content));
+// The number on each tab: facts, not every post (Bluesky: numbered facts; Mastodon: leaves out replies to others)
+const tabCount = k => DATA[k].meta.platform === "bluesky" ? DATA[k].posts.filter(p => p.number).length
+                                                          : DATA[k].posts.filter(p => !isReply(p, DATA[k].meta)).length;
 
 function apply() {
   const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked, replies = $("#showReplies").checked;
@@ -609,7 +612,7 @@ function show(src, keepFilters) {
     const th = el("a", null, `#${META.tag} thread`); th.href = META.thread_url; th.target = "_blank"; th.rel = "noopener";
     sub.append(prof, ` · ${top} facts in one `, th);
   } else {
-    sub.append(prof, ` · ${ALL.length} #${META.tag} posts`);
+    sub.append(prof, ` · ${tabCount(CUR)} #${META.tag} posts`);
   }
   sub.append(` · synced ${fmtDate(META.synced_at)}`);
   $("#more").textContent = "Show more"; $("#more").onclick = more;
@@ -632,7 +635,7 @@ function show(src, keepFilters) {
     $("#tabs").hidden = false;
     for (const k of keys) {
       const b = el("button"); b.setAttribute("role", "tab"); b.dataset.src = k;
-      b.append(SOURCE_NAMES[k], el("span", "n", String(DATA[k].posts.length)));
+      b.append(SOURCE_NAMES[k], el("span", "n", String(tabCount(k))));
       b.onclick = () => show(k, true);
       $("#tabs").append(b);
     }
