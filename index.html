@@ -384,9 +384,8 @@ function matches(p, t) {
 // A reply to someone else (a reply that continues my own thread is not one, as on Mastodon's Posts tab)
 const isReply = (p, meta = META) => !!p.in_reply_to_id && meta.platform !== "bluesky" &&
   (p.in_reply_to_account_id ? p.in_reply_to_account_id !== meta.account_id : /^\s*<p>\s*<span class="h-card"/.test(p.content));
-// The number on each tab: facts, not every post (Bluesky: numbered facts; Mastodon: leaves out replies to others)
-const tabCount = k => DATA[k].meta.platform === "bluesky" ? DATA[k].posts.filter(p => p.number).length
-                                                          : DATA[k].posts.filter(p => !isReply(p, DATA[k].meta)).length;
+// The number on each tab: Bluesky counts numbered facts; Mastodon counts every post, replies included
+const tabCount = k => DATA[k].meta.platform === "bluesky" ? DATA[k].posts.filter(p => p.number).length : DATA[k].posts.length;
 
 function apply() {
   const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked, replies = $("#showReplies").checked;
