@@ -10,7 +10,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-09T22:06:22Z"
+  "synced_at": "2026-12-10T01:13:59Z"
  },
  "posts": [
   {
@@ -29,6 +29,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -55,6 +56,7 @@
    "replies": 2,
    "boosts": 13,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -81,6 +83,7 @@
    "replies": 13,
    "boosts": 52,
    "favs": 88,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -107,6 +110,14 @@
    "replies": 3,
    "boosts": 10,
    "favs": 20,
+   "card": {
+    "url": "https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y",
+    "title": "Jack Nicholson Tells Mike Nichols That... \"Even Oysters Have Enemies\"",
+    "description": "",
+    "provider": "YouTube",
+    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/258/634/original/0f773d7439e1cc49.jpg",
+    "image_local": "media/117735664260722893_card.jpg"
+   },
    "media": []
   },
   {
@@ -125,6 +136,14 @@
    "replies": 1,
    "boosts": 16,
    "favs": 30,
+   "card": {
+    "url": "https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo",
+    "title": "Divariscintilla yoyo",
+    "description": "Divariscintilla yoyo is a species of mollusks with 3 observations",
+    "provider": "iNaturalist",
+    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/251/370/original/092a59a787df34fa.jpg",
+    "image_local": "media/117729751441859781_card.jpg"
+   },
    "media": []
   },
   {
@@ -143,6 +162,14 @@
    "replies": 3,
    "boosts": 52,
    "favs": 60,
+   "card": {
+    "url": "https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt",
+    "title": "Mantis Shrimp Destroys Clam",
+    "description": "",
+    "provider": "YouTube",
+    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/251/028/original/d2abf81ddbe3320d.jpg",
+    "image_local": "media/117729557118609792_card.jpg"
+   },
    "media": []
   },
   {
@@ -161,6 +188,14 @@
    "replies": 5,
    "boosts": 36,
    "favs": 46,
+   "card": {
+    "url": "https://zookeys.pensoft.net/article/204489/",
+    "title": "Life in a sea urchin esophagus: a new endosymbiotic bivalve (Galeommatida, Galeommatoidea) from abyssal depths off southern Australia",
+    "description": "During a large deep-sea survey off the southern coast of Australia, an unusual galeommatid bivalve was discovered living in the esophagus of the abyssal irregular urchin Carnarechinus clypeatus (Agassiz, 1879). We have determined that the bivalve, found from approximately 4000–5000 m depth, is a new species in the poorly documented genus Vaticinaria Dall, 1901. We reinstate the genus Vaticinaria and compare it with other genera that have been associated with it in the literature. We herein describe Vaticinaria gulicola sp. nov., as well as document its anatomy and unusual commensal relationship with its host. We further place the new species in a reconstructed phylogenetic tree of Galeommatoidea.",
+    "provider": "ZooKeys",
+    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/037/875/original/075ebb6d1a7b2a9a.png",
+    "image_local": "media/117712763413145578_card.png"
+   },
    "media": []
   },
   {
@@ -179,6 +214,7 @@
    "replies": 1,
    "boosts": 14,
    "favs": 35,
+   "card": null,
    "media": []
   },
   {
@@ -197,6 +233,7 @@
    "replies": 0,
    "boosts": 15,
    "favs": 22,
+   "card": null,
    "media": []
   },
   {
@@ -216,6 +253,7 @@
    "replies": 2,
    "boosts": 8,
    "favs": 29,
+   "card": null,
    "media": []
   },
   {
@@ -234,6 +272,13 @@
    "replies": 0,
    "boosts": 24,
    "favs": 54,
+   "card": {
+    "url": "https://nanwakolas.com/news/happy-as-a-clam-at-well-any-tide/",
+    "title": "HAPPY AS A CLAM AT…. WELL, ANY TIDE - Nanwakolas",
+    "description": "“I’m very traditional with my clams. I like them boiled with lots of garlic butter,” jokes Wei Wai Kum archaeologist Christine Roberts. “Yes, garlic butter",
+    "provider": "Nanwakolas Council",
+    "image": null
+   },
    "media": []
   },
   {
@@ -252,6 +297,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 5,
+   "card": null,
    "media": []
   },
   {
@@ -270,6 +316,7 @@
    "replies": 3,
    "boosts": 13,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -303,6 +350,7 @@
    "replies": 1,
    "boosts": 15,
    "favs": 32,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -329,6 +377,7 @@
    "replies": 3,
    "boosts": 29,
    "favs": 37,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -362,6 +411,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 8,
+   "card": null,
    "media": []
   },
   {
@@ -380,6 +430,7 @@
    "replies": 0,
    "boosts": 8,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -413,6 +464,7 @@
    "replies": 10,
    "boosts": 51,
    "favs": 80,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -439,6 +491,13 @@
    "replies": 1,
    "boosts": 34,
    "favs": 62,
+   "card": {
+    "url": "https://www.inaturalist.org/observations/63144992",
+    "title": "Kelp Scallop (Leptopecten latiauratus)",
+    "description": "Kelp Scallop from San Diego County, CA, USA on October 18, 2020 at 08:50 AM by Siena McKim.  La Jolla Kelp Forest ~5ft. ",
+    "provider": "iNaturalist",
+    "image": null
+   },
    "media": []
   },
   {
@@ -457,6 +516,13 @@
    "replies": 2,
    "boosts": 13,
    "favs": 36,
+   "card": {
+    "url": "https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW",
+    "title": "Bivalve Veliger, captioned",
+    "description": "",
+    "provider": "YouTube",
+    "image": null
+   },
    "media": []
   },
   {
@@ -475,6 +541,7 @@
    "replies": 0,
    "boosts": 13,
    "favs": 15,
+   "card": null,
    "media": []
   },
   {
@@ -493,6 +560,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 6,
+   "card": null,
    "media": []
   },
   {
@@ -511,6 +579,7 @@
    "replies": 6,
    "boosts": 51,
    "favs": 84,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -537,6 +606,7 @@
    "replies": 6,
    "boosts": 83,
    "favs": 115,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -570,6 +640,7 @@
    "replies": 0,
    "boosts": 17,
    "favs": 31,
+   "card": null,
    "media": []
   },
   {
@@ -588,6 +659,7 @@
    "replies": 0,
    "boosts": 3,
    "favs": 9,
+   "card": null,
    "media": []
   },
   {
@@ -606,6 +678,7 @@
    "replies": 2,
    "boosts": 28,
    "favs": 58,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -639,6 +712,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -657,6 +731,7 @@
    "replies": 1,
    "boosts": 10,
    "favs": 19,
+   "card": null,
    "media": []
   },
   {
@@ -675,6 +750,7 @@
    "replies": 0,
    "boosts": 81,
    "favs": 168,
+   "card": null,
    "media": []
   },
   {
@@ -693,6 +769,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 5,
+   "card": null,
    "media": []
   },
   {
@@ -711,6 +788,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 34,
+   "card": null,
    "media": []
   },
   {
@@ -729,6 +807,13 @@
    "replies": 1,
    "boosts": 10,
    "favs": 26,
+   "card": {
+    "url": "https://en.wikipedia.org/wiki/Seashell_resonance?wprov=sfla1",
+    "title": "Seashell resonance - Wikipedia",
+    "description": "",
+    "provider": "en.wikipedia.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -747,6 +832,13 @@
    "replies": 0,
    "boosts": 0,
    "favs": 1,
+   "card": {
+    "url": "https://www.nature.com/articles/162851b0",
+    "title": "Distribution of Shell Porphyrins in Mollusca - Nature",
+    "description": "RED fluorescence due to porphyrins in molluscan shells has been known for some years (Furreg and Querner, 1929 ; Fischer, 1930, 1934, 1937 ; Waldenstrom, 1937; Tixier, 1945) ; but its exact distribution has not been described. In an investigation of the phylogenetic relationships of shell pigments, I have examined some three thousand species from many gastropod and pelecypod genera by ultra-violet fluoroscopy. Detailed findings in this investigation, together with data on the chemistry of shell porphyrins and other acid-soluble pigments, will appear in due course in the Biochemical Journal.",
+    "provider": "Nature",
+    "image": null
+   },
    "media": []
   },
   {
@@ -765,6 +857,13 @@
    "replies": 5,
    "boosts": 18,
    "favs": 25,
+   "card": {
+    "url": "https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/",
+    "title": "An American blue crab took over Italian lagoons. Now fishers are looking for new careers",
+    "description": "he crustacean — a prized seafood in Maryland, elsewhere along the US eastern seaboard and the Gulf of Mexico — had overrun the Po Delta, devouring the cultural staple that once provided a livelihood for generations of clammers.",
+    "provider": "CTVNews",
+    "image": null
+   },
    "media": []
   },
   {
@@ -783,6 +882,13 @@
    "replies": 1,
    "boosts": 97,
    "favs": 155,
+   "card": {
+    "url": "https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana",
+    "title": "Devil Clam (Tridacna mbalavuana)",
+    "description": "Tridacna mbalavuana, the tevoro clam, is a species of bivalve in the family Tridacnidae. It is found in Fiji and Tonga. It is currently listed on the IUCN Red List of Threatened Species (Source: Wikipedia, '', http://en.wikipedia.org/wiki/Tridacna_mbalavuana, CC BY-SA 3.0 . Photo: (c) James W. Fatherree, some rights reserved (CC BY-NC), uploaded by James W. Fatherree)",
+    "provider": "iNaturalist",
+    "image": null
+   },
    "media": []
   },
   {
@@ -801,6 +907,7 @@
    "replies": 1,
    "boosts": 16,
    "favs": 43,
+   "card": null,
    "media": []
   },
   {
@@ -819,6 +926,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -837,6 +945,7 @@
    "replies": 3,
    "boosts": 25,
    "favs": 47,
+   "card": null,
    "media": []
   },
   {
@@ -855,6 +964,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -881,6 +991,7 @@
    "replies": 1,
    "boosts": 21,
    "favs": 34,
+   "card": null,
    "media": []
   },
   {
@@ -899,6 +1010,7 @@
    "replies": 2,
    "boosts": 46,
    "favs": 78,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -925,6 +1037,13 @@
    "replies": 3,
    "boosts": 9,
    "favs": 32,
+   "card": {
+    "url": "https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja",
+    "title": "Letter from  John Adams to  Abigail Smith,  4 May 1764",
+    "description": "",
+    "provider": "masshist.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -943,6 +1062,7 @@
    "replies": 1,
    "boosts": 14,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -976,6 +1096,7 @@
    "replies": 1,
    "boosts": 32,
    "favs": 66,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1002,6 +1123,7 @@
    "replies": 1,
    "boosts": 20,
    "favs": 46,
+   "card": null,
    "media": []
   },
   {
@@ -1020,6 +1142,7 @@
    "replies": 2,
    "boosts": 5,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1053,6 +1176,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 37,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1079,6 +1203,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 6,
+   "card": null,
    "media": []
   },
   {
@@ -1097,6 +1222,13 @@
    "replies": 1,
    "boosts": 1,
    "favs": 7,
+   "card": {
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0079337",
+    "title": "Oyster Larvae Settle in Response to Habitat-Associated Underwater Sounds",
+    "description": "Following a planktonic dispersal period of days to months, the larvae of benthic marine organisms must locate suitable seafloor habitat in which to settle and metamorphose. For animals that are sessile or sedentary as adults, settlement onto substrates that are adequate for survival and reproduction is particularly critical, yet represents a challenge since patchily distributed settlement sites may be difficult to find along a coast or within an estuary. Recent studies have demonstrated that the underwater soundscape, the distinct sounds that emanate from habitats and contain information about their biological and physical characteristics, may serve as broad-scale environmental cue for marine larvae to find satisfactory settlement sites. Here, we contrast the acoustic characteristics of oyster reef and off-reef soft bottoms, and investigate the effect of habitat-associated estuarine sound on the settlement patterns of an economically and ecologically important reef-building bivalve, the Eastern oyster (Crassostrea virginica). Subtidal oyster reefs in coastal North Carolina, USA show distinct acoustic signatures compared to adjacent off-reef soft bottom habitats, characterized by consistently higher levels of sound in the 1.5–20 kHz range. Manipulative laboratory playback experiments found increased settlement in larval oyster cultures exposed to oyster reef sound compared to unstructured soft bottom sound or no sound treatments. In field experiments, ambient reef sound produced higher levels of oyster settlement in larval cultures than did off-reef sound treatments. The results suggest that oyster larvae have the ability to respond to sounds indicative of optimal settlement sites, and this is the first evidence that habitat-related differences in estuarine sounds influence the settlement of a mollusk. Habitat-specific sound characteristics may represent an important settlement and habitat selection cue for estuarine invertebrates and could play a role in driving settlement and recruitment patterns in marine communities.",
+    "provider": "journals.plos.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1115,6 +1247,7 @@
    "replies": 7,
    "boosts": 107,
    "favs": 173,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1148,6 +1281,7 @@
    "replies": 7,
    "boosts": 19,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1188,6 +1322,7 @@
    "replies": 2,
    "boosts": 8,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1221,6 +1356,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 34,
+   "card": null,
    "media": []
   },
   {
@@ -1239,6 +1375,13 @@
    "replies": 1,
    "boosts": 2,
    "favs": 7,
+   "card": {
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/abs/in-situ-swimming-characteristics-of-the-sea-scallop-placopecten-magellanicus-on-german-bank-gulf-of-maine/BFDBF8CA247E09EEA9F9A776BBEA5757",
+    "title": "In situ swimming characteristics of the sea scallop, Placopecten magellanicus, on German Bank, Gulf of Maine | Journal of the Marine Biological Association of the United Kingdom | Cambridge Core",
+    "description": "In situ swimming characteristics of the sea scallop, Placopecten magellanicus, on German Bank, Gulf of Maine - Volume 94 Issue 5",
+    "provider": "Cambridge Core",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1257,6 +1400,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1283,6 +1427,7 @@
    "replies": 16,
    "boosts": 47,
    "favs": 106,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1309,6 +1454,7 @@
    "replies": 2,
    "boosts": 22,
    "favs": 35,
+   "card": null,
    "media": []
   },
   {
@@ -1327,6 +1473,13 @@
    "replies": 2,
    "boosts": 7,
    "favs": 21,
+   "card": {
+    "url": "https://www.inaturalist.org/observations/348461217",
+    "title": "Lasaea rubra",
+    "description": "Lasaea rubra from Newry, Mourne and Down, UK on April 15, 2000 by Roy Anderson",
+    "provider": "iNaturalist",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1345,6 +1498,7 @@
    "replies": 1,
    "boosts": 18,
    "favs": 34,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1371,6 +1525,7 @@
    "replies": 0,
    "boosts": 5,
    "favs": 19,
+   "card": null,
    "media": []
   },
   {
@@ -1389,6 +1544,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 17,
+   "card": null,
    "media": []
   },
   {
@@ -1407,6 +1563,7 @@
    "replies": 9,
    "boosts": 112,
    "favs": 174,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1433,6 +1590,13 @@
    "replies": 2,
    "boosts": 16,
    "favs": 41,
+   "card": {
+    "url": "https://www.colorado.edu/today/2026/04/10/moon-clam-vies-mollusk-year-thanks-cu-researcher",
+    "title": "Moon clam vies for Mollusk of the Year, thanks to CU researcher",
+    "description": "A bizarre, perpetually-open clam from Australia is running for Mollusk of the Year, offering scientists a chance to study how unusual animal forms evolve.",
+    "provider": "CU Boulder Today",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1451,6 +1615,7 @@
    "replies": 11,
    "boosts": 63,
    "favs": 86,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1477,6 +1642,7 @@
    "replies": 0,
    "boosts": 10,
    "favs": 24,
+   "card": null,
    "media": []
   },
   {
@@ -1495,6 +1661,7 @@
    "replies": 3,
    "boosts": 5,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -1521,6 +1688,13 @@
    "replies": 1,
    "boosts": 37,
    "favs": 54,
+   "card": {
+    "url": "https://news.mongabay.com/2026/03/traditional-protection-proves-more-successful-for-clams-in-american-samoa/",
+    "title": "Traditional protection proves more successful for clams in American Samoa",
+    "description": "For coastal Indigenous communities in American Samoa, giant clams are deeply rooted in fa‘a Sāmoa (the Samoan way of life) and local food systems. According to the findings of a study published in PeerJ, it is village-based protections like fa‘asao (fishery closures) that have helped conserve giant clams lying in the islands’ shallow water coral […]",
+    "provider": "Conservation news",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1539,6 +1713,13 @@
    "replies": 6,
    "boosts": 188,
    "favs": 266,
+   "card": {
+    "url": "https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html",
+    "title": "Playing sea soundscapes can summon thousands of baby oysters, and help regrow oyster reefs",
+    "description": "Imagine you're in a food court and spoilt for choice. How will you choose where to eat? It might be the look of the food, the smell, or even the chatter of satisfied customers.",
+    "provider": "Phys.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1557,6 +1738,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 16,
+   "card": null,
    "media": []
   },
   {
@@ -1575,6 +1757,7 @@
    "replies": 2,
    "boosts": 15,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1601,6 +1784,7 @@
    "replies": 2,
    "boosts": 26,
    "favs": 43,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1634,6 +1818,7 @@
    "replies": 6,
    "boosts": 134,
    "favs": 233,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1660,6 +1845,7 @@
    "replies": 2,
    "boosts": 18,
    "favs": 48,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1686,6 +1872,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -1704,6 +1891,13 @@
    "replies": 1,
    "boosts": 4,
    "favs": 17,
+   "card": {
+    "url": "https://www.whitestoneoysters.com/blogs/an-oyster-life/mentioning-merroir-the-flavor-of-oysters",
+    "title": "Mentioning Merroir: The Flavor of Oysters",
+    "description": "The flavor of an oyster is determined by several factors like region, water, and farming method. Knowing how these things affect an oyster’s flavor can help you detect the subtle nuances between oysters and become an oyster pro. \nFirst, you have to learn an important term, merroir. Merroir is derived from the same concept as wine’s terroir. Basically, the flavor profile of a wine, like that of an oyster is derived from the factors that go into its growth. While wines may be affected by soil, sun, and microclimate, oysters are affected by water quality, algae, current and tide, and mineral content of the sea floor.\nThe word merroir comes in part from the French word for sea, mer. In essence, merroir was adopted from terroir to describe oysters.\nNothing affects the flavor of an oyster more than its habitat. That's why we raise our oysters at the surface of the water where the food density is highest and the water quality is purest. Our prime location and unique growing method produce a plump oyster with a well-balanced flavor profile that can be enjoyed all year long!\nWe strive to grow a world-class oyster in terms of half-shell presentation, consistency, meat quality, and flavor.  On the outside, our oyster has a deep cup and a thick polished shell.  Inside, a plump oyster fills the shell.  Never any grit, mud, or sand.  Our oyster's more subtle flavors will change with the seasons, but our farm is strategically located to blend salty and sweet as only the Chesapeake can. Its firm meat makes it a very approachable oyster and its layered flavors excite even the most seasoned ostreaphiles.  \nDue to how our oysters are raised, in the buffeting top water waves of the Chesapeake Bay- they acquire a special flavor profile; sweet mushroom with vegetal notes at the forefront that delivers a salty miso finish.\nThe Crassostrea Virginica oyster is native to Virginia, meaning it better absorbs the micronutrients of the Chesapeake Bay. This, combined with a topwater cage results in their unique flavor profile. Nutrients at the top of the water column are “cleaner” and since that’s what’s available for the oysters to filter, they get less of the sea-water type flavor you may find from an oyster grown in deeper in water. This methodology also affects shell presentation and appearance- our oysters really have to hold on to their cages resulting in plump meat and smaller, polished shells. \nWant to practice your merroir technique? Saddle up to the oyster bar and ask these questions, where are the oysters from and how are they grown, then, slurp! Keep that information in mind as you taste and over time you’ll figure out what aspect of merroir you prefer.",
+    "provider": "White Stone Oyster Company",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1722,6 +1916,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1748,6 +1943,13 @@
    "replies": 2,
    "boosts": 0,
    "favs": 3,
+   "card": {
+    "url": "https://en.wikipedia.org/wiki/Tramp_species",
+    "title": "Tramp species - Wikipedia",
+    "description": "",
+    "provider": "en.wikipedia.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -1766,6 +1968,7 @@
    "replies": 1,
    "boosts": 19,
    "favs": 40,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1792,6 +1995,7 @@
    "replies": 3,
    "boosts": 11,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1818,6 +2022,7 @@
    "replies": 3,
    "boosts": 48,
    "favs": 88,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1844,6 +2049,7 @@
    "replies": 4,
    "boosts": 19,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1877,6 +2083,7 @@
    "replies": 0,
    "boosts": 16,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1910,6 +2117,7 @@
    "replies": 4,
    "boosts": 21,
    "favs": 36,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1936,6 +2144,7 @@
    "replies": 0,
    "boosts": 11,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -1962,6 +2171,7 @@
    "replies": 0,
    "boosts": 8,
    "favs": 18,
+   "card": null,
    "media": []
   },
   {
@@ -1980,6 +2190,7 @@
    "replies": 1,
    "boosts": 29,
    "favs": 47,
+   "card": null,
    "media": []
   },
   {
@@ -1998,6 +2209,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2024,6 +2236,7 @@
    "replies": 4,
    "boosts": 10,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2050,6 +2263,7 @@
    "replies": 2,
    "boosts": 38,
    "favs": 44,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2076,6 +2290,7 @@
    "replies": 11,
    "boosts": 72,
    "favs": 114,
+   "card": null,
    "media": []
   },
   {
@@ -2094,6 +2309,7 @@
    "replies": 2,
    "boosts": 22,
    "favs": 50,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2127,6 +2343,7 @@
    "replies": 10,
    "boosts": 302,
    "favs": 414,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2160,6 +2377,7 @@
    "replies": 2,
    "boosts": 7,
    "favs": 16,
+   "card": null,
    "media": []
   },
   {
@@ -2178,6 +2396,7 @@
    "replies": 2,
    "boosts": 24,
    "favs": 41,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2212,6 +2431,7 @@
    "replies": 12,
    "boosts": 41,
    "favs": 62,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2238,6 +2458,7 @@
    "replies": 2,
    "boosts": 24,
    "favs": 39,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2264,6 +2485,7 @@
    "replies": 2,
    "boosts": 11,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2304,6 +2526,7 @@
    "replies": 5,
    "boosts": 36,
    "favs": 53,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2330,6 +2553,7 @@
    "replies": 7,
    "boosts": 31,
    "favs": 65,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2356,6 +2580,7 @@
    "replies": 2,
    "boosts": 34,
    "favs": 91,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2382,6 +2607,7 @@
    "replies": 5,
    "boosts": 111,
    "favs": 184,
+   "card": null,
    "media": []
   },
   {
@@ -2400,6 +2626,7 @@
    "replies": 0,
    "boosts": 12,
    "favs": 21,
+   "card": null,
    "media": []
   },
   {
@@ -2418,6 +2645,7 @@
    "replies": 4,
    "boosts": 18,
    "favs": 44,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2444,6 +2672,7 @@
    "replies": 2,
    "boosts": 9,
    "favs": 21,
+   "card": null,
    "media": []
   },
   {
@@ -2462,6 +2691,7 @@
    "replies": 21,
    "boosts": 166,
    "favs": 328,
+   "card": null,
    "media": []
   },
   {
@@ -2480,6 +2710,7 @@
    "replies": 3,
    "boosts": 5,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2513,6 +2744,7 @@
    "replies": 6,
    "boosts": 39,
    "favs": 84,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2539,6 +2771,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2565,6 +2798,7 @@
    "replies": 4,
    "boosts": 37,
    "favs": 68,
+   "card": null,
    "media": []
   },
   {
@@ -2583,6 +2817,7 @@
    "replies": 2,
    "boosts": 16,
    "favs": 35,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2609,6 +2844,7 @@
    "replies": 2,
    "boosts": 18,
    "favs": 41,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2635,6 +2871,7 @@
    "replies": 2,
    "boosts": 59,
    "favs": 139,
+   "card": null,
    "media": []
   },
   {
@@ -2653,6 +2890,7 @@
    "replies": 9,
    "boosts": 134,
    "favs": 171,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2686,6 +2924,7 @@
    "replies": 3,
    "boosts": 54,
    "favs": 95,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2726,6 +2965,7 @@
    "replies": 1,
    "boosts": 28,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2752,6 +2992,13 @@
    "replies": 0,
    "boosts": 4,
    "favs": 10,
+   "card": {
+    "url": "https://en.wikipedia.org/wiki/Fordilla",
+    "title": "Fordilla - Wikipedia",
+    "description": "",
+    "provider": "en.wikipedia.org",
+    "image": null
+   },
    "media": []
   },
   {
@@ -2770,6 +3017,7 @@
    "replies": 0,
    "boosts": 9,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2796,6 +3044,7 @@
    "replies": 0,
    "boosts": 6,
    "favs": 17,
+   "card": null,
    "media": []
   },
   {
@@ -2814,6 +3063,13 @@
    "replies": 2,
    "boosts": 12,
    "favs": 37,
+   "card": {
+    "url": "https://theconversation.com/mussel-power-how-an-offshore-shellfish-farm-is-boosting-marine-life-251192",
+    "title": "Mussel power: how an offshore shellfish farm is boosting marine life",
+    "description": "Researchers have found that one offshore mussel farm is boosting marine biodiversity and regenerating the seabed.",
+    "provider": "The Conversation",
+    "image": null
+   },
    "media": [
     {
      "type": "image",
@@ -2840,6 +3096,7 @@
    "replies": 0,
    "boosts": 27,
    "favs": 55,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2873,6 +3130,7 @@
    "replies": 1,
    "boosts": 29,
    "favs": 35,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2906,6 +3164,7 @@
    "replies": 12,
    "boosts": 12,
    "favs": 54,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2939,6 +3198,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 6,
+   "card": null,
    "media": []
   },
   {
@@ -2957,6 +3217,7 @@
    "replies": 2,
    "boosts": 37,
    "favs": 51,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3004,6 +3265,13 @@
    "replies": 2,
    "boosts": 35,
    "favs": 72,
+   "card": {
+    "url": "https://www.oriannesociety.org/faces-of-the-forest/woodland-clams-are-a-thing/?v=f69b47f43ce4",
+    "title": "Woodland clams are a thing! - The Orianne Society",
+    "description": "Views:1,582 viewsHow on earth did thousands of clams end up in a vernal pool that shares no connection…",
+    "provider": "The Orianne Society",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3022,6 +3290,13 @@
    "replies": 0,
    "boosts": 3,
    "favs": 6,
+   "card": {
+    "url": "https://www.nature.com/articles/hdy20123",
+    "title": "Androgenesis: a review through the study of the selfish shellfish Corbicula spp. - Heredity",
+    "description": "Among the asexual reproductive modes, androgenesis is probably one of the most astonishing and least studied mechanisms. In this ‘paternal monopolization’, the maternal nuclear genome fails to participate in zygote development and offspring are paternal nuclear clones. Obligate androgenesis is known in only a few organisms, including multiple species of clam in the genus Corbicula. Corbicula is a good system to review the evolutionary consequences of this ‘all-male asexuality’ because the cytological mechanisms of androgenetic reproduction have been described. In Corbicula, sperm are unreduced and, after fertilization, the maternal nuclear chromosomes are extruded as two polar bodies. Hermaphroditic lineages of Corbicula have a worldwide distribution and seem to reproduce through androgenesis, whereas their sexual relatives have restricted ranges. The invasive success of these androgenetic Corbicula lineages may be linked to their asexual mode of reproduction. We review the phenomenon of androgenesis, focusing on evolutionary perspectives, using the genus Corbicula as an exemplar system.",
+    "provider": "Nature",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3040,6 +3315,7 @@
    "replies": 3,
    "boosts": 39,
    "favs": 74,
+   "card": null,
    "media": []
   },
   {
@@ -3058,6 +3334,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 5,
+   "card": null,
    "media": []
   },
   {
@@ -3076,6 +3353,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 11,
+   "card": null,
    "media": []
   },
   {
@@ -3094,6 +3372,13 @@
    "replies": 1,
    "boosts": 33,
    "favs": 66,
+   "card": {
+    "url": "https://www.inaturalist.org/observations/39296276",
+    "title": "Gaimardia trapesina",
+    "description": "Gaimardia trapesina from South Atlantic Ocean, Falkland Islands, FK on August 24, 2018 at 11:31 AM by boldenowml",
+    "provider": "iNaturalist",
+    "image": null
+   },
    "media": [
     {
      "type": "image",
@@ -3120,6 +3405,13 @@
    "replies": 1,
    "boosts": 16,
    "favs": 35,
+   "card": {
+    "url": "https://journal.wildlife.ca.gov/2024/11/04/the-importance-of-oyster-shells-in-the-breeding-success-of-western-snowy-plover/",
+    "title": "The importance of oyster shells in the breeding success of western snowy plover ",
+    "description": "FULL RESEARCH ARTICLE  David L. Riensche*1 and Meredith Elliot2  1 East Bay Regional Park District, 2950 Peralta Oaks Court, Oakland, CA 94605, USA  Point Blue Conservation Science, 3820 …",
+    "provider": "California Fish and Wildlife Scientific Journal",
+    "image": null
+   },
    "media": [
     {
      "type": "image",
@@ -3146,6 +3438,13 @@
    "replies": 4,
    "boosts": 2,
    "favs": 16,
+   "card": {
+    "url": "https://newschoolbeer.com/home/2022/3/oyster-stouts-schucking",
+    "title": "The shucking long life, and unexpected appeal of Oyster Stout — New School Beer + Cider",
+    "description": "Oyster Stout is one of the stranger beer styles to have stood the test of time for hundreds of years.",
+    "provider": "New School Beer + Cider",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3164,6 +3463,7 @@
    "replies": 3,
    "boosts": 180,
    "favs": 282,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3190,6 +3490,7 @@
    "replies": 1,
    "boosts": 41,
    "favs": 39,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3230,6 +3531,7 @@
    "replies": 1,
    "boosts": 59,
    "favs": 114,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3256,6 +3558,13 @@
    "replies": 0,
    "boosts": 0,
    "favs": 2,
+   "card": {
+    "url": "https://www.washingtonpost.com/climate-environment/2024/12/24/amoc-collapse-system-climate/",
+    "title": "The oldest animal ever found could reveal whether a crucial ocean current will collapse",
+    "description": "Clam shells could help scientists understand the Atlantic Ocean’s sensitive circulation system — and predict whether that crucial system might catastrophically collapse.",
+    "provider": "The Washington Post",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3274,6 +3583,13 @@
    "replies": 1,
    "boosts": 4,
    "favs": 16,
+   "card": {
+    "url": "https://dantheclamman.blog/2018/06/10/oh-the-seasons-they-grow-research-blog/",
+    "title": "Oh, the seasons they grow! [research blog]",
+    "description": "My latest clamuscript is published in Palaios, coauthored with my advisor Matthew Clapham! It’s the first chapter of my PhD thesis, and it’s titled “Identifying the Ticks of Bival…",
+    "provider": "Clamsplaining",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3292,6 +3608,13 @@
    "replies": 2,
    "boosts": 9,
    "favs": 16,
+   "card": {
+    "url": "https://www.theguardian.com/world/2025/jan/28/spanish-fishers-in-galicia-report-catastrophic-collapse-in-shellfish-stocks",
+    "title": "Spanish fishers in Galicia report ‘catastrophic’ collapse in shellfish stocks",
+    "description": "Climate crisis and pollution reported as possible reasons for dramatic fall in numbers of cockles, clams and mussels",
+    "provider": "The Guardian",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3310,6 +3633,7 @@
    "replies": 2,
    "boosts": 34,
    "favs": 56,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3350,6 +3674,13 @@
    "replies": 0,
    "boosts": 20,
    "favs": 31,
+   "card": {
+    "url": "https://www.theguardian.com/science/2025/jan/21/australia-sydney-rock-oyster-blood-drug-resistant-superbug-bacteria-antibiotics",
+    "title": "Australian oysters’ blood could hold key to fighting drug-resistant superbugs, researchers find",
+    "description": "Protein found in Sydney rock oysters’ haemolymph can kill bacteria and boost some antibiotics’ effectiveness, scientists discover",
+    "provider": "The Guardian",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3368,6 +3699,7 @@
    "replies": 4,
    "boosts": 28,
    "favs": 83,
+   "card": null,
    "media": []
   },
   {
@@ -3386,6 +3718,13 @@
    "replies": 1,
    "boosts": 26,
    "favs": 40,
+   "card": {
+    "url": "https://richmondside.org/2025/01/13/oyster-restoration-richmond-east-bay/",
+    "title": "Richmond volunteers are helping to bring hard-working oysters back to the bay",
+    "description": "Counting mollusks attached to reefs after sunset is just one way community members are helping restore a healthy coastal ecosystem on Richmond's shoreline. Volunteers are helping to restore oysters to the bay because they protect ecosystems, create habitats for other marine life and filter pollutants.",
+    "provider": "Richmondside",
+    "image": null
+   },
    "media": [
     {
      "type": "image",
@@ -3419,6 +3758,13 @@
    "replies": 7,
    "boosts": 230,
    "favs": 155,
+   "card": {
+    "url": "https://insideclimatenews.org/news/02012025/elevated-levels-of-radium-found-in-western-pennsylvanias-freshwater-mussels/",
+    "title": "Elevated Levels of Radium Found in Western Pennsylvania’s Freshwater Mussels  - Inside Climate News",
+    "description": "Sixty-two years ago, Rachel Carson’s “Silent Spring” connected disappearing populations of bald eagles to the presence of the pesticide DDT in the birds’ food chain. Because bald eagles are apex predators, their dose of the toxic chemical was magnified and became fatal to their ability to reproduce.   Now, a study from scientists at Penn State […]",
+    "provider": "Inside Climate News",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3437,6 +3783,13 @@
    "replies": 1,
    "boosts": 13,
    "favs": 21,
+   "card": {
+    "url": "https://abcnews.go.com/US/raw-oysters-linked-norovirus-outbreak-leaves-80-sickened/story?id=116966527",
+    "title": "Raw oysters linked to norovirus outbreak leaves at least 80 sickened in Los Angeles",
+    "description": "The oysters that were served at the event have since been recalled.",
+    "provider": "ABC News",
+    "image": null
+   },
    "media": []
   },
   {
@@ -3455,6 +3808,7 @@
    "replies": 1,
    "boosts": 17,
    "favs": 37,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3488,6 +3842,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3514,6 +3869,7 @@
    "replies": 12,
    "boosts": 55,
    "favs": 109,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3540,6 +3896,7 @@
    "replies": 2,
    "boosts": 10,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3566,6 +3923,7 @@
    "replies": 5,
    "boosts": 8,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3594,6 +3952,7 @@
    "replies": 0,
    "boosts": 3,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -3612,6 +3971,7 @@
    "replies": 6,
    "boosts": 33,
    "favs": 60,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3638,6 +3998,7 @@
    "replies": 2,
    "boosts": 85,
    "favs": 131,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3678,6 +4039,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 26,
+   "card": null,
    "media": []
   },
   {
@@ -3696,6 +4058,7 @@
    "replies": 2,
    "boosts": 39,
    "favs": 71,
+   "card": null,
    "media": []
   },
   {
@@ -3714,6 +4077,7 @@
    "replies": 7,
    "boosts": 86,
    "favs": 152,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3740,6 +4104,7 @@
    "replies": 1,
    "boosts": 17,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3766,6 +4131,7 @@
    "replies": 1,
    "boosts": 10,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3792,6 +4158,7 @@
    "replies": 11,
    "boosts": 235,
    "favs": 325,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3818,6 +4185,7 @@
    "replies": 4,
    "boosts": 28,
    "favs": 52,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3851,6 +4219,7 @@
    "replies": 2,
    "boosts": 6,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3877,6 +4246,7 @@
    "replies": 0,
    "boosts": 10,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3903,6 +4273,7 @@
    "replies": 3,
    "boosts": 16,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3929,6 +4300,7 @@
    "replies": 1,
    "boosts": 30,
    "favs": 48,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3962,6 +4334,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3988,6 +4361,7 @@
    "replies": 3,
    "boosts": 13,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4014,6 +4388,7 @@
    "replies": 2,
    "boosts": 5,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4040,6 +4415,7 @@
    "replies": 1,
    "boosts": 14,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4073,6 +4449,7 @@
    "replies": 2,
    "boosts": 17,
    "favs": 24,
+   "card": null,
    "media": []
   },
   {
@@ -4091,6 +4468,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4124,6 +4502,7 @@
    "replies": 5,
    "boosts": 22,
    "favs": 44,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4157,6 +4536,7 @@
    "replies": 2,
    "boosts": 13,
    "favs": 17,
+   "card": null,
    "media": []
   },
   {
@@ -4175,6 +4555,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4201,6 +4582,7 @@
    "replies": 4,
    "boosts": 35,
    "favs": 77,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4227,6 +4609,7 @@
    "replies": 2,
    "boosts": 14,
    "favs": 57,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4274,6 +4657,7 @@
    "replies": 0,
    "boosts": 27,
    "favs": 52,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4307,6 +4691,7 @@
    "replies": 1,
    "boosts": 20,
    "favs": 36,
+   "card": null,
    "media": []
   },
   {
@@ -4325,6 +4710,7 @@
    "replies": 6,
    "boosts": 49,
    "favs": 89,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4358,6 +4744,7 @@
    "replies": 3,
    "boosts": 31,
    "favs": 73,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4391,6 +4778,7 @@
    "replies": 0,
    "boosts": 6,
    "favs": 16,
+   "card": null,
    "media": []
   },
   {
@@ -4409,6 +4797,7 @@
    "replies": 2,
    "boosts": 9,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4435,6 +4824,7 @@
    "replies": 3,
    "boosts": 34,
    "favs": 37,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4461,6 +4851,7 @@
    "replies": 1,
    "boosts": 57,
    "favs": 108,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4487,6 +4878,7 @@
    "replies": 0,
    "boosts": 33,
    "favs": 48,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4513,6 +4905,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": []
   },
   {
@@ -4531,6 +4924,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 11,
+   "card": null,
    "media": []
   },
   {
@@ -4549,6 +4943,7 @@
    "replies": 1,
    "boosts": 10,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -4575,6 +4970,7 @@
    "replies": 1,
    "boosts": 12,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4601,6 +4997,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4627,6 +5024,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4653,6 +5051,7 @@
    "replies": 4,
    "boosts": 49,
    "favs": 82,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4679,6 +5078,7 @@
    "replies": 3,
    "boosts": 49,
    "favs": 80,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4705,6 +5105,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -4723,6 +5124,7 @@
    "replies": 1,
    "boosts": 10,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4749,6 +5151,7 @@
    "replies": 8,
    "boosts": 32,
    "favs": 76,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4782,6 +5185,7 @@
    "replies": 2,
    "boosts": 23,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4815,6 +5219,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 28,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4855,6 +5260,7 @@
    "replies": 1,
    "boosts": 17,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4881,6 +5287,7 @@
    "replies": 7,
    "boosts": 38,
    "favs": 65,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4914,6 +5321,7 @@
    "replies": 3,
    "boosts": 31,
    "favs": 43,
+   "card": null,
    "media": []
   },
   {
@@ -4932,6 +5340,7 @@
    "replies": 0,
    "boosts": 5,
    "favs": 17,
+   "card": null,
    "media": []
   },
   {
@@ -4950,6 +5359,7 @@
    "replies": 2,
    "boosts": 15,
    "favs": 39,
+   "card": null,
    "media": []
   },
   {
@@ -4969,6 +5379,7 @@
    "replies": 0,
    "boosts": 4,
    "favs": 22,
+   "card": null,
    "media": []
   },
   {
@@ -4987,6 +5398,7 @@
    "replies": 5,
    "boosts": 11,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5013,6 +5425,7 @@
    "replies": 2,
    "boosts": 37,
    "favs": 68,
+   "card": null,
    "media": []
   },
   {
@@ -5031,6 +5444,7 @@
    "replies": 7,
    "boosts": 53,
    "favs": 79,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5057,6 +5471,7 @@
    "replies": 1,
    "boosts": 15,
    "favs": 30,
+   "card": null,
    "media": []
   },
   {
@@ -5076,6 +5491,7 @@
    "replies": 1,
    "boosts": 25,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5102,6 +5518,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -5120,6 +5537,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -5138,6 +5556,7 @@
    "replies": 2,
    "boosts": 30,
    "favs": 38,
+   "card": null,
    "media": []
   },
   {
@@ -5156,6 +5575,7 @@
    "replies": 12,
    "boosts": 165,
    "favs": 279,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5191,6 +5611,7 @@
    "replies": 0,
    "boosts": 5,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5217,6 +5638,7 @@
    "replies": 3,
    "boosts": 20,
    "favs": 44,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5243,6 +5665,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 24,
+   "card": null,
    "media": []
   },
   {
@@ -5261,6 +5684,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5288,6 +5712,7 @@
    "replies": 0,
    "boosts": 24,
    "favs": 51,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5315,6 +5740,7 @@
    "replies": 1,
    "boosts": 18,
    "favs": 27,
+   "card": null,
    "media": []
   },
   {
@@ -5334,6 +5760,7 @@
    "replies": 0,
    "boosts": 7,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5361,6 +5788,7 @@
    "replies": 0,
    "boosts": 20,
    "favs": 29,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5394,6 +5822,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -5413,6 +5842,7 @@
    "replies": 4,
    "boosts": 25,
    "favs": 45,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5439,6 +5869,7 @@
    "replies": 3,
    "boosts": 17,
    "favs": 39,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5465,6 +5896,7 @@
    "replies": 2,
    "boosts": 10,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5499,6 +5931,7 @@
    "replies": 6,
    "boosts": 50,
    "favs": 78,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5525,6 +5958,7 @@
    "replies": 0,
    "boosts": 8,
    "favs": 20,
+   "card": null,
    "media": []
   },
   {
@@ -5543,6 +5977,7 @@
    "replies": 5,
    "boosts": 17,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5569,6 +6004,7 @@
    "replies": 0,
    "boosts": 6,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5596,6 +6032,7 @@
    "replies": 0,
    "boosts": 9,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5623,6 +6060,7 @@
    "replies": 0,
    "boosts": 18,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5649,6 +6087,7 @@
    "replies": 3,
    "boosts": 15,
    "favs": 32,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5675,6 +6114,7 @@
    "replies": 1,
    "boosts": 13,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5708,6 +6148,7 @@
    "replies": 3,
    "boosts": 14,
    "favs": 37,
+   "card": null,
    "media": []
   },
   {
@@ -5727,6 +6168,7 @@
    "replies": 3,
    "boosts": 17,
    "favs": 50,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5760,6 +6202,7 @@
    "replies": 0,
    "boosts": 17,
    "favs": 46,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5786,6 +6229,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -5804,6 +6248,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -5822,6 +6267,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5848,6 +6294,7 @@
    "replies": 0,
    "boosts": 10,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5874,6 +6321,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5900,6 +6348,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 14,
+   "card": null,
    "media": []
   },
   {
@@ -5918,6 +6367,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 24,
+   "card": null,
    "media": []
   },
   {
@@ -5936,6 +6386,7 @@
    "replies": 2,
    "boosts": 20,
    "favs": 31,
+   "card": null,
    "media": []
   },
   {
@@ -5954,6 +6405,7 @@
    "replies": 7,
    "boosts": 34,
    "favs": 72,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5981,6 +6433,7 @@
    "replies": 2,
    "boosts": 18,
    "favs": 25,
+   "card": null,
    "media": []
   },
   {
@@ -5999,6 +6452,7 @@
    "replies": 6,
    "boosts": 73,
    "favs": 126,
+   "card": null,
    "media": []
   },
   {
@@ -6017,6 +6471,7 @@
    "replies": 0,
    "boosts": 31,
    "favs": 25,
+   "card": null,
    "media": []
   },
   {
@@ -6035,6 +6490,7 @@
    "replies": 2,
    "boosts": 18,
    "favs": 35,
+   "card": null,
    "media": []
   },
   {
@@ -6053,6 +6509,7 @@
    "replies": 5,
    "boosts": 23,
    "favs": 91,
+   "card": null,
    "media": []
   },
   {
@@ -6071,6 +6528,7 @@
    "replies": 0,
    "boosts": 8,
    "favs": 18,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6097,6 +6555,7 @@
    "replies": 1,
    "boosts": 16,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6123,6 +6582,7 @@
    "replies": 2,
    "boosts": 11,
    "favs": 16,
+   "card": null,
    "media": []
   },
   {
@@ -6141,6 +6601,7 @@
    "replies": 1,
    "boosts": 12,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6174,6 +6635,7 @@
    "replies": 6,
    "boosts": 46,
    "favs": 65,
+   "card": null,
    "media": []
   },
   {
@@ -6192,6 +6654,7 @@
    "replies": 1,
    "boosts": 12,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6218,6 +6681,7 @@
    "replies": 1,
    "boosts": 15,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6244,6 +6708,7 @@
    "replies": 0,
    "boosts": 13,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6270,6 +6735,7 @@
    "replies": 3,
    "boosts": 16,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -6296,6 +6762,7 @@
    "replies": 2,
    "boosts": 9,
    "favs": 15,
+   "card": null,
    "media": []
   },
   {
@@ -6314,6 +6781,7 @@
    "replies": 4,
    "boosts": 67,
    "favs": 67,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6340,6 +6808,7 @@
    "replies": 1,
    "boosts": 20,
    "favs": 20,
+   "card": null,
    "media": []
   },
   {
@@ -6358,6 +6827,7 @@
    "replies": 1,
    "boosts": 41,
    "favs": 61,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6384,6 +6854,7 @@
    "replies": 3,
    "boosts": 4,
    "favs": 9,
+   "card": null,
    "media": []
   },
   {
@@ -6402,6 +6873,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -6420,6 +6892,7 @@
    "replies": 0,
    "boosts": 22,
    "favs": 39,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6453,6 +6926,7 @@
    "replies": 0,
    "boosts": 25,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6479,6 +6953,7 @@
    "replies": 1,
    "boosts": 31,
    "favs": 31,
+   "card": null,
    "media": []
   },
   {
@@ -6497,6 +6972,7 @@
    "replies": 0,
    "boosts": 27,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6523,6 +6999,7 @@
    "replies": 0,
    "boosts": 7,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6556,6 +7033,7 @@
    "replies": 4,
    "boosts": 15,
    "favs": 19,
+   "card": null,
    "media": []
   },
   {
@@ -6574,6 +7052,7 @@
    "replies": 4,
    "boosts": 39,
    "favs": 46,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6600,6 +7079,7 @@
    "replies": 3,
    "boosts": 15,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6633,6 +7113,7 @@
    "replies": 2,
    "boosts": 3,
    "favs": 21,
+   "card": null,
    "media": []
   },
   {
@@ -6651,6 +7132,7 @@
    "replies": 1,
    "boosts": 52,
    "favs": 94,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6684,6 +7166,7 @@
    "replies": 2,
    "boosts": 16,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6710,6 +7193,7 @@
    "replies": 1,
    "boosts": 16,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6736,6 +7220,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 4,
+   "card": null,
    "media": []
   },
   {
@@ -6754,6 +7239,7 @@
    "replies": 2,
    "boosts": 90,
    "favs": 127,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6794,6 +7280,7 @@
    "replies": 3,
    "boosts": 26,
    "favs": 53,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6820,6 +7307,7 @@
    "replies": 0,
    "boosts": 26,
    "favs": 40,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6846,6 +7334,7 @@
    "replies": 1,
    "boosts": 18,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6872,6 +7361,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6898,6 +7388,7 @@
    "replies": 2,
    "boosts": 7,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6924,6 +7415,7 @@
    "replies": 4,
    "boosts": 12,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6965,6 +7457,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 11,
+   "card": null,
    "media": []
   },
   {
@@ -6983,6 +7476,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 0,
+   "card": null,
    "media": []
   },
   {
@@ -7001,6 +7495,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -7020,6 +7515,7 @@
    "replies": 6,
    "boosts": 14,
    "favs": 36,
+   "card": null,
    "media": []
   },
   {
@@ -7038,6 +7534,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 4,
+   "card": null,
    "media": []
   },
   {
@@ -7056,6 +7553,7 @@
    "replies": 0,
    "boosts": 7,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7096,6 +7594,7 @@
    "replies": 2,
    "boosts": 3,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -7114,6 +7613,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7140,6 +7640,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 33,
+   "card": null,
    "media": []
   },
   {
@@ -7158,6 +7659,7 @@
    "replies": 0,
    "boosts": 5,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7184,6 +7686,7 @@
    "replies": 9,
    "boosts": 25,
    "favs": 41,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7210,6 +7713,7 @@
    "replies": 0,
    "boosts": 4,
    "favs": 12,
+   "card": null,
    "media": []
   },
   {
@@ -7228,6 +7732,7 @@
    "replies": 5,
    "boosts": 50,
    "favs": 110,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7254,6 +7759,7 @@
    "replies": 0,
    "boosts": 18,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7280,6 +7786,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7306,6 +7813,7 @@
    "replies": 0,
    "boosts": 4,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7332,6 +7840,7 @@
    "replies": 2,
    "boosts": 17,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7358,6 +7867,7 @@
    "replies": 5,
    "boosts": 50,
    "favs": 55,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7384,6 +7894,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7410,6 +7921,7 @@
    "replies": 1,
    "boosts": 12,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7436,6 +7948,7 @@
    "replies": 0,
    "boosts": 5,
    "favs": 5,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -7462,6 +7975,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -7480,6 +7994,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 12,
+   "card": null,
    "media": []
   },
   {
@@ -7498,6 +8013,7 @@
    "replies": 3,
    "boosts": 14,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7524,6 +8040,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -7542,6 +8059,7 @@
    "replies": 2,
    "boosts": 20,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7568,6 +8086,7 @@
    "replies": 3,
    "boosts": 48,
    "favs": 64,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7594,6 +8113,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -7612,6 +8132,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7652,6 +8173,7 @@
    "replies": 2,
    "boosts": 11,
    "favs": 24,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7678,6 +8200,7 @@
    "replies": 2,
    "boosts": 15,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7725,6 +8248,7 @@
    "replies": 0,
    "boosts": 9,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7758,6 +8282,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7791,6 +8316,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 0,
+   "card": null,
    "media": []
   },
   {
@@ -7809,6 +8335,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -7827,6 +8354,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 2,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7853,6 +8381,7 @@
    "replies": 3,
    "boosts": 3,
    "favs": 26,
+   "card": null,
    "media": []
   },
   {
@@ -7871,6 +8400,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 2,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7897,6 +8427,7 @@
    "replies": 5,
    "boosts": 44,
    "favs": 76,
+   "card": null,
    "media": []
   },
   {
@@ -7915,6 +8446,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7941,6 +8473,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -7981,6 +8514,7 @@
    "replies": 0,
    "boosts": 15,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8014,6 +8548,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8040,6 +8575,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8066,6 +8602,7 @@
    "replies": 3,
    "boosts": 12,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8092,6 +8629,7 @@
    "replies": 0,
    "boosts": 11,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8118,6 +8656,7 @@
    "replies": 3,
    "boosts": 26,
    "favs": 35,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -8144,6 +8683,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 5,
+   "card": null,
    "media": []
   },
   {
@@ -8162,6 +8702,7 @@
    "replies": 3,
    "boosts": 14,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8189,6 +8730,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": []
   },
   {
@@ -8207,6 +8749,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8233,6 +8776,7 @@
    "replies": 5,
    "boosts": 6,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8259,6 +8803,7 @@
    "replies": 1,
    "boosts": 18,
    "favs": 18,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8292,6 +8837,7 @@
    "replies": 2,
    "boosts": 5,
    "favs": 8,
+   "card": null,
    "media": []
   },
   {
@@ -8311,6 +8857,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 3,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8337,6 +8884,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 3,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8363,6 +8911,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 6,
+   "card": null,
    "media": []
   },
   {
@@ -8381,6 +8930,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8407,6 +8957,7 @@
    "replies": 0,
    "boosts": 3,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -8425,6 +8976,7 @@
    "replies": 0,
    "boosts": 4,
    "favs": 5,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8452,6 +9004,7 @@
    "replies": 0,
    "boosts": 10,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8478,6 +9031,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 2,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8504,6 +9058,7 @@
    "replies": 2,
    "boosts": 7,
    "favs": 3,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8537,6 +9092,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 0,
+   "card": null,
    "media": []
   },
   {
@@ -8556,6 +9112,7 @@
    "replies": 0,
    "boosts": 3,
    "favs": 5,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8589,6 +9146,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -8608,6 +9166,7 @@
    "replies": 3,
    "boosts": 31,
    "favs": 38,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8634,6 +9193,7 @@
    "replies": 5,
    "boosts": 7,
    "favs": 5,
+   "card": null,
    "media": []
   },
   {
@@ -8652,6 +9212,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8685,6 +9246,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 2,
+   "card": null,
    "media": []
   },
   {
@@ -8703,6 +9265,7 @@
    "replies": 2,
    "boosts": 3,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8729,6 +9292,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 2,
+   "card": null,
    "media": []
   },
   {
@@ -8747,6 +9311,7 @@
    "replies": 1,
    "boosts": 15,
    "favs": 13,
+   "card": null,
    "media": []
   },
   {
@@ -8765,6 +9330,7 @@
    "replies": 0,
    "boosts": 3,
    "favs": 2,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8791,6 +9357,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -8809,6 +9376,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -8835,6 +9403,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -8853,6 +9422,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -8871,6 +9441,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 0,
+   "card": null,
    "media": []
   },
   {
@@ -8889,6 +9460,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "gifv",
@@ -8915,6 +9487,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 1,
+   "card": null,
    "media": []
   },
   {
@@ -8933,6 +9506,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 2,
+   "card": null,
    "media": []
   },
   {
@@ -8951,6 +9525,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 3,
+   "card": null,
    "media": []
   },
   {
@@ -8969,6 +9544,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 0,
+   "card": null,
    "media": []
   },
   {
@@ -8987,6 +9563,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 2,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -9013,6 +9590,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -9039,6 +9617,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 2,
+   "card": null,
    "media": []
   },
   {
@@ -9058,6 +9637,7 @@
    "replies": 5,
    "boosts": 1,
    "favs": 7,
+   "card": null,
    "media": []
   },
   {
@@ -9076,6 +9656,7 @@
    "replies": 0,
    "boosts": 2,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -9102,6 +9683,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -9135,6 +9717,7 @@
    "replies": 3,
    "boosts": 35,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -9161,6 +9744,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",

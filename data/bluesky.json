@@ -11,7 +11,7 @@
    "likes_daily": {
     "2025-07-22": 39,
     "2025-07-23": 45,
-    "2025-07-24": 334,
+    "2025-07-24": 335,
     "2025-07-25": 21,
     "2025-07-26": 2,
     "2025-07-27": 1,
@@ -115,7 +115,7 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-09T14:17:01Z"
+  "synced_at": "2026-12-10T01:13:59Z"
  },
  "posts": [
   {
@@ -132,6 +132,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 5,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -158,6 +159,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -184,6 +186,7 @@
    "replies": 0,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -209,7 +212,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3x6aznz3c2b",
    "created_at": "2026-12-05T20:44:10.025Z",
    "edited_at": null,
-   "content": "<p>Jack Nicholson is apparently known for dropping the idiom \"Even oysters have enemies\" randomly into conversation. This is true. Everything wants to eat oysters. Drilling snails. Crabs peeling at their shells. Oystercatchers chiseling them open. Etc etc (392) <a href=\"https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y\">youtu.be/T4HDA-Xecuk?...</a></p><p class=\"card\"><a href=\"https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y\"><strong>Jack Nicholson Tells Mike Nichols That... &quot;Even Oysters Have Enemies&quot;</strong></a><br>YouTube video by American Film Institute</p>",
+   "content": "<p>Jack Nicholson is apparently known for dropping the idiom \"Even oysters have enemies\" randomly into conversation. This is true. Everything wants to eat oysters. Drilling snails. Crabs peeling at their shells. Oystercatchers chiseling them open. Etc etc (392) <a href=\"https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y\">youtu.be/T4HDA-Xecuk?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n3uk3t2xk22b",
@@ -217,6 +220,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": {
+    "url": "https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y",
+    "title": "Jack Nicholson Tells Mike Nichols That... \"Even Oysters Have Enemies\"",
+    "description": "YouTube video by American Film Institute",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreibesfit4o5rgzpfx66yj4zewogm35rl5f2y3vuanric4pppk3hayu",
+    "image_local": "media/3n3x6aznz3c2b_card.jpg"
+   },
    "media": [],
    "number": 392,
    "number_inferred": false
@@ -227,7 +238,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3uk3t2xk22b",
    "created_at": "2026-12-04T19:38:01.024Z",
    "edited_at": null,
-   "content": "<p>A mantis shrimp burrow seems like the last place to look for a clam, but yoyo clams have live commensally in mantis shrimp burrows! They look like snails through convergent evolution. They're named for their foot they use to yank themselves away from danger (391) <a href=\"https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo\">www.inaturalist.org/taxa/363659-...</a></p><p class=\"card\"><a href=\"https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo\"><strong>Divariscintilla yoyo</strong></a><br>Divariscintilla yoyo is a species of mollusks with 3 observations</p>",
+   "content": "<p>A mantis shrimp burrow seems like the last place to look for a clam, but yoyo clams have live commensally in mantis shrimp burrows! They look like snails through convergent evolution. They're named for their foot they use to yank themselves away from danger (391) <a href=\"https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo\">www.inaturalist.org/taxa/363659-...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n3uhmodiyc2b",
@@ -235,6 +246,14 @@
    "replies": 2,
    "boosts": 4,
    "favs": 10,
+   "card": {
+    "url": "https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo",
+    "title": "Divariscintilla yoyo",
+    "description": "Divariscintilla yoyo is a species of mollusks with 3 observations",
+    "provider": "inaturalist.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidmy2ueqhm5wd7cnjzqijtzc4gowzdy6jyr2vz4dawqvqguxqhn5m",
+    "image_local": "media/3n3uk3t2xk22b_card.jpg"
+   },
    "media": [],
    "number": 391,
    "number_inferred": false
@@ -245,7 +264,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3uhmodiyc2b",
    "created_at": "2026-12-04T18:53:45.260Z",
    "edited_at": null,
-   "content": "<p>The \"dactyl clubs\" of certain species of mantis shrimp are effective at hammering open clam shells. They're covered in a nanoparticle coating that dissipates stresses, allowing them to smack on the tough calcium carbonate shell material without harming themselves! (390) <a href=\"https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt\">youtu.be/i-ahuZEvWH8?...</a></p><p class=\"card\"><a href=\"https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt\"><strong>Mantis Shrimp Destroys Clam</strong></a><br>YouTube video by Jon Bondy</p>",
+   "content": "<p>The \"dactyl clubs\" of certain species of mantis shrimp are effective at hammering open clam shells. They're covered in a nanoparticle coating that dissipates stresses, allowing them to smack on the tough calcium carbonate shell material without harming themselves! (390) <a href=\"https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt\">youtu.be/i-ahuZEvWH8?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n3mzdq3ym22f",
@@ -253,6 +272,14 @@
    "replies": 2,
    "boosts": 0,
    "favs": 5,
+   "card": {
+    "url": "https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt",
+    "title": "Mantis Shrimp Destroys Clam",
+    "description": "YouTube video by Jon Bondy",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreifdofrflanfy3m5bqq7f6u3c76s6zivb2biolmsueoa42kdhck3u4",
+    "image_local": "media/3n3uhmodiyc2b_card.jpg"
+   },
    "media": [],
    "number": 390,
    "number_inferred": false
@@ -263,7 +290,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3mzdq3ym22f",
    "created_at": "2026-12-01T19:49:34.568Z",
    "edited_at": null,
-   "content": "<p>The Galeommatoidea are a really weird group of clams with unusual lifestyles. No exception: Vaticinaria gulicola, just described for the first time, which lives in the esophagus of deep-sea sea urchins. I always want clams nearby, but not that close! (389) <a href=\"https://zookeys.pensoft.net/article/204489/\">zookeys.pensoft.net/article/2044...</a></p><p class=\"card\"><a href=\"https://zookeys.pensoft.net/article/204489/\"><strong>Life in a sea urchin esophagus: a new endosymbiotic bivalve (Galeommatida, Galeommatoidea) from abyssal depths off southern Australia</strong></a><br>During a large deep-sea survey off the southern coast of Australia, an unusual galeommatid bivalve was discovered living in the esophagus of the abyssal irregular urchin Carnarechinus clypeatus (Agass...</p>",
+   "content": "<p>The Galeommatoidea are a really weird group of clams with unusual lifestyles. No exception: Vaticinaria gulicola, just described for the first time, which lives in the esophagus of deep-sea sea urchins. I always want clams nearby, but not that close! (389) <a href=\"https://zookeys.pensoft.net/article/204489/\">zookeys.pensoft.net/article/2044...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n3kvggkuoc2a",
@@ -271,6 +298,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 6,
+   "card": {
+    "url": "https://zookeys.pensoft.net/article/204489/",
+    "title": "Life in a sea urchin esophagus: a new endosymbiotic bivalve (Galeommatida, Galeommatoidea) from abyssal depths off southern Australia",
+    "description": "During a large deep-sea survey off the southern coast of Australia, an unusual galeommatid bivalve was discovered living in the esophagus of the abyssal irregular urchin Carnarechinus clypeatus (Agass...",
+    "provider": "zookeys.pensoft.net",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiasb6k4kdyexcfz3p7r6z5eqmfd3tou52cirewgw44c4bsv2hgyaa",
+    "image_local": "media/3n3mzdq3ym22f_card.jpg"
+   },
    "media": [],
    "number": 389,
    "number_inferred": false
@@ -289,6 +324,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 388,
    "number_inferred": false
@@ -299,7 +335,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3kf76wbq22g",
    "created_at": "2026-11-30T18:43:48.024Z",
    "edited_at": null,
-   "content": "<p>Invasive freshwater bivalves caused $63 billion in losses between 1980 and 2020. Researchers including <a href=\"https://bsky.app/profile/did:plc:ikyx4nfohoiu27ay7ajxke5q\">@ecoinvasions.bsky.social</a> found that of the $1.7 billion spent managing invasive bivalves, investment in proactive prevention was in the low millions. (387) <a href=\"https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13501\">onlinelibrary.wiley.com/doi/full/10....</a></p><p class=\"card\"><a href=\"https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13501\"><strong>Economic costs of invasive bivalves in freshwater ecosystems</strong></a><br>Aim\nTo assess spatio-temporal and taxonomic patterns of available information on the costs of invasive freshwater bivalves, as well as to identify knowledge gaps.\n\nLocation\nGlobal.\n\nTime period\n1980.....</p>",
+   "content": "<p>Invasive freshwater bivalves caused $63 billion in losses between 1980 and 2020. Researchers including <a href=\"https://bsky.app/profile/did:plc:ikyx4nfohoiu27ay7ajxke5q\">@ecoinvasions.bsky.social</a> found that of the $1.7 billion spent managing invasive bivalves, investment in proactive prevention was in the low millions. (387) <a href=\"https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13501\">onlinelibrary.wiley.com/doi/full/10....</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n3e23qdzf22n",
@@ -307,6 +343,14 @@
    "replies": 1,
    "boosts": 2,
    "favs": 7,
+   "card": {
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13501",
+    "title": "Economic costs of invasive bivalves in freshwater ecosystems",
+    "description": "Aim\nTo assess spatio-temporal and taxonomic patterns of available information on the costs of invasive freshwater bivalves, as well as to identify knowledge gaps.\n\nLocation\nGlobal.\n\nTime period\n1980.....",
+    "provider": "onlinelibrary.wiley.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreid5lbxe6b3ozgxyu3jpxkrqtq5akyi5pxolcyybai6a4inonhounq",
+    "image_local": "media/3n3kf76wbq22g_card.jpg"
+   },
    "media": [],
    "number": 387,
    "number_inferred": false
@@ -317,7 +361,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n3e23qdzf22n",
    "created_at": "2026-11-28T06:09:02.492Z",
    "edited_at": null,
-   "content": "<p>Grizzly bears can eat a lot of clams! Sometimes hundreds a day! They sniff them out under the sand. (386) <a href=\"https://youtu.be/SAhB93qLDXU?is=5mfy7uRIgOicsEmR\">youtu.be/SAhB93qLDXU?...</a></p><p class=\"card\"><a href=\"https://youtu.be/SAhB93qLDXU?is=5mfy7uRIgOicsEmR\"><strong>Grizzly Bear Hunts For Clams | Wild Alaska | BBC Earth</strong></a><br>YouTube video by BBC Earth</p>",
+   "content": "<p>Grizzly bears can eat a lot of clams! Sometimes hundreds a day! They sniff them out under the sand. (386) <a href=\"https://youtu.be/SAhB93qLDXU?is=5mfy7uRIgOicsEmR\">youtu.be/SAhB93qLDXU?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n36hhh2cds2n",
@@ -325,6 +369,14 @@
    "replies": 1,
    "boosts": 5,
    "favs": 24,
+   "card": {
+    "url": "https://youtu.be/SAhB93qLDXU?is=5mfy7uRIgOicsEmR",
+    "title": "Grizzly Bear Hunts For Clams | Wild Alaska | BBC Earth",
+    "description": "YouTube video by BBC Earth",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigabemgvdofwqyroqsucpg2qfbdpg2jowizd2wfhg2xaqedvgoxi4",
+    "image_local": "media/3n3e23qdzf22n_card.jpg"
+   },
    "media": [],
    "number": 386,
    "number_inferred": false
@@ -335,7 +387,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3n36hhh2cds2n",
    "created_at": "2026-11-26T00:52:15.603Z",
    "edited_at": null,
-   "content": "<p>Clam gardens have been made by native peoples of the Pacific Northwest for thousands of years. They are designed to provide ideal substrate, food and predator exclusion for bivalves. Clams from the gardens are bigger and of higher nutritional quality! (385) <a href=\"https://nanwakolas.com/news/happy-as-a-clam-at-well-any-tide/\">nanwakolas.com/news/happy-a...</a></p><p class=\"card\"><a href=\"https://nanwakolas.com/news/happy-as-a-clam-at-well-any-tide/\"><strong>HAPPY AS A CLAM AT…. WELL, ANY TIDE - Nanwakolas</strong></a><br>“I’m very traditional with my clams. I like them boiled with lots of garlic butter,” jokes Wei Wai Kum archaeologist Christine Roberts. “Yes, garlic butter</p>",
+   "content": "<p>Clam gardens have been made by native peoples of the Pacific Northwest for thousands of years. They are designed to provide ideal substrate, food and predator exclusion for bivalves. Clams from the gardens are bigger and of higher nutritional quality! (385) <a href=\"https://nanwakolas.com/news/happy-as-a-clam-at-well-any-tide/\">nanwakolas.com/news/happy-a...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3n2yfnylfok2x",
@@ -343,6 +395,14 @@
    "replies": 2,
    "boosts": 4,
    "favs": 19,
+   "card": {
+    "url": "https://nanwakolas.com/news/happy-as-a-clam-at-well-any-tide/",
+    "title": "HAPPY AS A CLAM AT…. WELL, ANY TIDE - Nanwakolas",
+    "description": "“I’m very traditional with my clams. I like them boiled with lots of garlic butter,” jokes Wei Wai Kum archaeologist Christine Roberts. “Yes, garlic butter",
+    "provider": "nanwakolas.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihpifygok5z6pf52msid7yvn6xvlol7yipus5wvaqhxj7q5jpghim",
+    "image_local": "media/3n36hhh2cds2n_card.jpg"
+   },
    "media": [],
    "number": 385,
    "number_inferred": false
@@ -361,6 +421,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -394,6 +455,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -420,6 +482,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -446,6 +509,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 381,
    "number_inferred": false
@@ -464,6 +528,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -490,6 +555,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -508,7 +574,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3myiriu5xz22t",
    "created_at": "2026-10-22T23:03:02.828Z",
    "edited_at": null,
-   "content": "<p>The kelp scallop, as its name suggests, attaches to kelp with byssal threads! It can see, and if threatened detaches itself to swim away, clapping its valves to propel itself along! (378) <a href=\"https://www.inaturalist.org/observations/63144992\">www.inaturalist.org/observations...</a></p><p class=\"card\"><a href=\"https://www.inaturalist.org/observations/63144992\"><strong>Kelp Scallop (Leptopecten latiauratus)</strong></a><br>Kelp Scallop from San Diego County, CA, USA on October 18, 2020 at 08:50 AM by Siena McKim.  La Jolla Kelp Forest ~5ft.</p>",
+   "content": "<p>The kelp scallop, as its name suggests, attaches to kelp with byssal threads! It can see, and if threatened detaches itself to swim away, clapping its valves to propel itself along! (378) <a href=\"https://www.inaturalist.org/observations/63144992\">www.inaturalist.org/observations...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3myavp5vays22",
@@ -516,6 +582,14 @@
    "replies": 2,
    "boosts": 1,
    "favs": 13,
+   "card": {
+    "url": "https://www.inaturalist.org/observations/63144992",
+    "title": "Kelp Scallop (Leptopecten latiauratus)",
+    "description": "Kelp Scallop from San Diego County, CA, USA on October 18, 2020 at 08:50 AM by Siena McKim.  La Jolla Kelp Forest ~5ft.",
+    "provider": "inaturalist.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiex7pyoleibwn7m65jxupowefmw7ahn4fxw6z6pnzx7gnjn5ias5y",
+    "image_local": "media/3myiriu5xz22t_card.jpg"
+   },
    "media": [],
    "number": 378,
    "number_inferred": false
@@ -526,7 +600,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3myavp5vays22",
    "created_at": "2026-10-19T19:56:51.415Z",
    "edited_at": null,
-   "content": "<p>Many bivalves have a veliger stage, when they possess a wing-like organ called a velum, which I like to imagine making little helicopter noises. It is covered by cilia which beat from a few to hundreds of times per second, channeling food and helping it swim! (377) <a href=\"https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW\">youtu.be/J3urhZ8LJkA?...</a></p><p class=\"card\"><a href=\"https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW\"><strong>Bivalve Veliger, captioned</strong></a><br>YouTube video by George von Dassow</p>",
+   "content": "<p>Many bivalves have a veliger stage, when they possess a wing-like organ called a velum, which I like to imagine making little helicopter noises. It is covered by cilia which beat from a few to hundreds of times per second, channeling food and helping it swim! (377) <a href=\"https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW\">youtu.be/J3urhZ8LJkA?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mxs2d777ek23",
@@ -534,6 +608,14 @@
    "replies": 1,
    "boosts": 3,
    "favs": 10,
+   "card": {
+    "url": "https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW",
+    "title": "Bivalve Veliger, captioned",
+    "description": "YouTube video by George von Dassow",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreie6rw2of7bcnmxa7po6h37lhnzef6y7s4lzkseb46eok743dq4oaa",
+    "image_local": "media/3myavp5vays22_card.jpg"
+   },
    "media": [],
    "number": 377,
    "number_inferred": false
@@ -552,6 +634,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -570,7 +653,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mxrsvkylec2f",
    "created_at": "2026-10-13T19:56:49.181Z",
    "edited_at": null,
-   "content": "<p>Many bivalve species save up sperm and eggs for an annual synchronized spawning event, triggered by temperature, tide/lunar phase, and often timed for times of best food availability for their larvae. They signal each other via pheromones and let loose! (375) <a href=\"https://youtu.be/a1bSr7L696E?is=fW0NdNM8R9O7rREm\">youtu.be/a1bSr7L696E?...</a></p><p class=\"card\"><a href=\"https://youtu.be/a1bSr7L696E?is=fW0NdNM8R9O7rREm\"><strong>Mass spawning by the date mussel Lithophaga lithophaga</strong></a><br>YouTube video by ScienceVio</p>",
+   "content": "<p>Many bivalve species save up sperm and eggs for an annual synchronized spawning event, triggered by temperature, tide/lunar phase, and often timed for times of best food availability for their larvae. They signal each other via pheromones and let loose! (375) <a href=\"https://youtu.be/a1bSr7L696E?is=fW0NdNM8R9O7rREm\">youtu.be/a1bSr7L696E?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mxpk2h5uls2j",
@@ -578,6 +661,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 4,
+   "card": {
+    "url": "https://youtu.be/a1bSr7L696E?is=fW0NdNM8R9O7rREm",
+    "title": "Mass spawning by the date mussel Lithophaga lithophaga",
+    "description": "YouTube video by ScienceVio",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreig2xnnzmiaq6sets7gurcq56pc3fxha6widg4pkwfms7lvafnb3ii",
+    "image_local": "media/3mxrsvkylec2f_card.jpg"
+   },
    "media": [],
    "number": 375,
    "number_inferred": false
@@ -588,7 +679,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mxpk2h5uls2j",
    "created_at": "2026-10-12T22:13:09.780Z",
    "edited_at": null,
-   "content": "<p>Neanderthals also ate bivalves. Researchers measured the isotopes of the shells to figure out season of harvest, and determined much like people do today, Neanderthals timed their harvest for certain seasons. (374) <a href=\"https://doi.org/10.1073/pnas.2531880123\">doi.org/10.1073/pnas...</a></p><p class=\"card\"><a href=\"https://doi.org/10.1073/pnas.2531880123\"><strong>PNAS</strong></a><br>Proceedings of the National Academy of Sciences (PNAS), a peer reviewed journal of the National Academy of Sciences (NAS) - an authoritative source of high-impact, original research that broadly spans...</p>",
+   "content": "<p>Neanderthals also ate bivalves. Researchers measured the isotopes of the shells to figure out season of harvest, and determined much like people do today, Neanderthals timed their harvest for certain seasons. (374) <a href=\"https://doi.org/10.1073/pnas.2531880123\">doi.org/10.1073/pnas...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mxpfuykots24",
@@ -596,6 +687,13 @@
    "replies": 1,
    "boosts": 3,
    "favs": 12,
+   "card": {
+    "url": "https://doi.org/10.1073/pnas.2531880123",
+    "title": "PNAS",
+    "description": "Proceedings of the National Academy of Sciences (PNAS), a peer reviewed journal of the National Academy of Sciences (NAS) - an authoritative source of high-impact, original research that broadly spans...",
+    "provider": "doi.org",
+    "image": null
+   },
    "media": [],
    "number": 374,
    "number_inferred": false
@@ -614,6 +712,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -632,7 +731,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mxpfq4vhgk24",
    "created_at": "2026-10-12T20:55:48.507Z",
    "edited_at": null,
-   "content": "<p>Sea otters are another carnivorous mammal species that have adopted tool use to eat bivalves <a href=\"https://www.flickr.com/photos/fascinationwildlife/31934926304\">www.flickr.com/photos/fasci...</a> (372)</p><p class=\"card\"><a href=\"https://www.flickr.com/photos/fascinationwildlife/31934926304\"><strong>Feeding Sea Otter</strong></a><br>how to open a clam? put a rock on your belly and smash the clam against as hard as you can...this female otter was hunting for herself and her pup and was a very succesful hunter. within one hour i wa...</p>",
+   "content": "<p>Sea otters are another carnivorous mammal species that have adopted tool use to eat bivalves <a href=\"https://www.flickr.com/photos/fascinationwildlife/31934926304\">www.flickr.com/photos/fasci...</a> (372)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mxp7t6ssxc2m",
@@ -640,6 +739,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 7,
+   "card": {
+    "url": "https://www.flickr.com/photos/fascinationwildlife/31934926304",
+    "title": "Feeding Sea Otter",
+    "description": "how to open a clam? put a rock on your belly and smash the clam against as hard as you can...this female otter was hunting for herself and her pup and was a very succesful hunter. within one hour i wa...",
+    "provider": "flickr.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicrtb7v2flj44dfxc3lrhfnsmrwwavyusxven3fymhj5fsguqchfq",
+    "image_local": "media/3mxpfq4vhgk24_card.jpg"
+   },
    "media": [],
    "number": 372,
    "number_inferred": false
@@ -658,6 +765,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -684,6 +792,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 29,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -717,6 +826,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 369,
    "number_inferred": false
@@ -735,6 +845,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 46,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -760,7 +871,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mv6p7gkjxsxh",
    "created_at": "2026-09-10T18:39:46.820Z",
    "edited_at": null,
-   "content": "<p>The bivalve trade is growing almost 10% a year. Challenges include harmful algae, invasive predators, diseases, but overall, clams are a sustainable source of protein! (367) <a href=\"https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en\">https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en</a></p><p class=\"card\"><a href=\"https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en\"><strong>\n\tBivalve trade expands despite on-going challenges\n</strong></a><br>Global trade in mussels recorded solid growth in 2025, rising by approximately 8.8 percent during the first nine months compared with the same period in 2024. </p>",
+   "content": "<p>The bivalve trade is growing almost 10% a year. Challenges include harmful algae, invasive predators, diseases, but overall, clams are a sustainable source of protein! (367) <a href=\"https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en\">https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mus5dd76wkvh",
@@ -768,6 +879,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 11,
+   "card": {
+    "url": "https://www.fao.org/in-action/globefish/news-events/news/news-detail/bivalve-trade-expands-despite-on-going-challenges/en",
+    "title": "\n\tBivalve trade expands despite on-going challenges\n",
+    "description": "Global trade in mussels recorded solid growth in 2025, rising by approximately 8.8 percent during the first nine months compared with the same period in 2024. ",
+    "provider": "fao.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiczw3ghiymur57x5tfgazczthm5w7ls7jnrdwt7r2hzjrnjh5k7wy",
+    "image_local": "media/3mv6p7gkjxsxh_card.jpg"
+   },
    "media": [],
    "number": 367,
    "number_inferred": false
@@ -778,7 +897,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mus5dd76wkvh",
    "created_at": "2026-09-05T18:47:53.306Z",
    "edited_at": null,
-   "content": "<p>When they sense parasitic flatworms in their vicinity, mussels stop filtering to avoid infection. They also stop when they detect periwinkles that are an intermediate host for the worm. \"Those filthy periwinkles are back, everyone clam up!\" (366) <a href=\"https://www.eurekalert.org/news-releases/1140674\">https://www.eurekalert.org/news-releases/1140674</a></p><p class=\"card\"><a href=\"https://www.eurekalert.org/news-releases/1140674\"><strong>Mussels get scared too | EurekAlert!</strong></a><br>New research from Aarhus University shows that blue mussels reduce their filtration activity when they detect the risk of parasites &amp;ndash; a response linked to the &amp;ldquo;ecology of fear&amp;rdquo;. Because mussels filter large volumes of seawater and shape coastal ecosystems, this behaviour could have wider ecological consequences. The findings may become increasingly relevant as warming seas alter parasite distribution. The study has just been published in the scientific journal Journal of Helminthology.</p>",
+   "content": "<p>When they sense parasitic flatworms in their vicinity, mussels stop filtering to avoid infection. They also stop when they detect periwinkles that are an intermediate host for the worm. \"Those filthy periwinkles are back, everyone clam up!\" (366) <a href=\"https://www.eurekalert.org/news-releases/1140674\">https://www.eurekalert.org/news-releases/1140674</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mso67mpqxcko",
@@ -786,6 +905,14 @@
    "replies": 1,
    "boosts": 4,
    "favs": 19,
+   "card": {
+    "url": "https://www.eurekalert.org/news-releases/1140674",
+    "title": "Mussels get scared too | EurekAlert!",
+    "description": "New research from Aarhus University shows that blue mussels reduce their filtration activity when they detect the risk of parasites &ndash; a response linked to the &ldquo;ecology of fear&rdquo;. Because mussels filter large volumes of seawater and shape coastal ecosystems, this behaviour could have wider ecological consequences. The findings may become increasingly relevant as warming seas alter parasite distribution. The study has just been published in the scientific journal Journal of Helminthology.",
+    "provider": "eurekalert.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreibfjr7u37ucjlemuud7cfo5tg4xqkrpj4lyfk7lnbxemhpbrunl6m",
+    "image_local": "media/3mus5dd76wkvh_card.jpg"
+   },
    "media": [],
    "number": 366,
    "number_inferred": false
@@ -796,7 +923,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mso67mpqxcko",
    "created_at": "2026-08-09T18:02:40.602Z",
    "edited_at": null,
-   "content": "<p>The Po River Delta in Italy was a huge Manila clam fishery in the 20th century. Recently, harvests have declined 70% due to introduction of blue crabs (365) <a href=\"https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/\">https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/</a></p><p class=\"card\"><a href=\"https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/\"><strong>Invasive species: Italian fishers seek career change</strong></a><br>he crustacean — a prized seafood in Maryland, elsewhere along the US eastern seaboard and the Gulf of Mexico — had overrun the Po Delta, devouring the cultural staple that once provided a livelihood for generations of clammers.</p>",
+   "content": "<p>The Po River Delta in Italy was a huge Manila clam fishery in the 20th century. Recently, harvests have declined 70% due to introduction of blue crabs (365) <a href=\"https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/\">https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3msc24urkxklq",
@@ -804,6 +931,14 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": {
+    "url": "https://www.ctvnews.ca/climate-and-environment/article/an-american-blue-crab-took-over-italian-lagoons-now-fishers-are-looking-for-new-careers/",
+    "title": "Invasive species: Italian fishers seek career change",
+    "description": "he crustacean — a prized seafood in Maryland, elsewhere along the US eastern seaboard and the Gulf of Mexico — had overrun the Po Delta, devouring the cultural staple that once provided a livelihood for generations of clammers.",
+    "provider": "ctvnews.ca",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidntztf5k6c26xla7kexz63cucv27ofosroithriyhogmnlzudai4",
+    "image_local": "media/3mso67mpqxcko_card.jpg"
+   },
    "media": [],
    "number": 365,
    "number_inferred": false
@@ -822,6 +957,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": null,
    "number_inferred": false
@@ -832,7 +968,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3ms7t45nrmszt",
    "created_at": "2026-08-04T01:06:36.648Z",
    "edited_at": null,
-   "content": "<p>Giant clams love light. As a general rule, the more light they can get for their symbiotic algae, the better. Which makes the \"devil clam\", Tridacna mbalavuana from Tonga and Fiji so weird. It lives up to 100 ft down! <a href=\"https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana\">https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana</a> (364)</p><p class=\"card\"><a href=\"https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana\"><strong>Devil Clam (Tridacna mbalavuana)\n ·  iNaturalist</strong></a><br>Tridacna mbalavuana, the tevoro clam, is a species of bivalve in the family Tridacnidae. It is found in Fiji and Tonga. It is currently listed on the IUCN Red List of Threatened Species (Source: Wikipedia, &#x27;&#x27;, http://en.wikipedia.org/wiki/Tridacna_mbalavuana, CC BY-SA 3.0 . Photo: (c) James W. Fatherree, some rights reserved (CC BY-NC), uploaded by James W. Fatherree)</p>",
+   "content": "<p>Giant clams love light. As a general rule, the more light they can get for their symbiotic algae, the better. Which makes the \"devil clam\", Tridacna mbalavuana from Tonga and Fiji so weird. It lives up to 100 ft down! <a href=\"https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana\">https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana</a> (364)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": null,
@@ -840,6 +976,14 @@
    "replies": 1,
    "boosts": 9,
    "favs": 26,
+   "card": {
+    "url": "https://www.inaturalist.org/taxa/479982-Tridacna-mbalavuana",
+    "title": "Devil Clam (Tridacna mbalavuana)\n ·  iNaturalist",
+    "description": "Tridacna mbalavuana, the tevoro clam, is a species of bivalve in the family Tridacnidae. It is found in Fiji and Tonga. It is currently listed on the IUCN Red List of Threatened Species (Source: Wikipedia, '', http://en.wikipedia.org/wiki/Tridacna_mbalavuana, CC BY-SA 3.0 . Photo: (c) James W. Fatherree, some rights reserved (CC BY-NC), uploaded by James W. Fatherree)",
+    "provider": "inaturalist.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidkikwblw2i52knfykxt6uca6w4tceya3fdbqyp6qafcrmfrzh4ve",
+    "image_local": "media/3ms7t45nrmszt_card.jpg"
+   },
    "media": [],
    "number": 364,
    "number_inferred": false
@@ -858,6 +1002,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 363,
    "number_inferred": false
@@ -876,6 +1021,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 362,
    "number_inferred": false
@@ -894,6 +1040,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -920,6 +1067,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 360,
    "number_inferred": false
@@ -938,6 +1086,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 359,
    "number_inferred": false
@@ -948,7 +1097,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mpyoesl3fc4g",
    "created_at": "2026-07-06T18:02:56.881Z",
    "edited_at": null,
-   "content": "<p>Bivalve hinges have to be very resilient to a lifetime opening and closing. One team of researchers mechanically opened and closed a freshwater mussel shell 1.5 million times, finding no signs of cracking or deformation from the strain! (358) <a href=\"https://en.ustc.edu.cn/info/1150/5111.htm\">https://en.ustc.edu.cn/info/1150/5111.htm</a></p><p class=\"card\"><a href=\"https://en.ustc.edu.cn/info/1150/5111.htm\"><strong>https://en.ustc.edu.cn/info/1150/5111.htm</strong></a><br>The hinge of bivalve shells can remain intact even after opening and closing 1.5 million times. Now scientists are looking to them to create deformable, fatigue-resistant materials based on brittle compounds. Bivalves, such as freshwater mussels, open their shells to feed and reproduce, while closing them tightly to protect their soft bodies from threats from predators such as crabs. Connecting...</p>",
+   "content": "<p>Bivalve hinges have to be very resilient to a lifetime opening and closing. One team of researchers mechanically opened and closed a freshwater mussel shell 1.5 million times, finding no signs of cracking or deformation from the strain! (358) <a href=\"https://en.ustc.edu.cn/info/1150/5111.htm\">https://en.ustc.edu.cn/info/1150/5111.htm</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mpu5trblbc7b",
@@ -956,6 +1105,13 @@
    "replies": 1,
    "boosts": 3,
    "favs": 12,
+   "card": {
+    "url": "https://en.ustc.edu.cn/info/1150/5111.htm",
+    "title": "",
+    "description": "The hinge of bivalve shells can remain intact even after opening and closing 1.5 million times. Now scientists are looking to them to create deformable, fatigue-resistant materials based on brittle compounds. Bivalves, such as freshwater mussels, open their shells to feed and reproduce, while closing them tightly to protect their soft bodies from threats from predators such as crabs. Connecting...",
+    "provider": "en.ustc.edu.cn",
+    "image": null
+   },
    "media": [],
    "number": 358,
    "number_inferred": false
@@ -966,7 +1122,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mpu5trblbc7b",
    "created_at": "2026-07-04T22:56:26.273Z",
    "edited_at": null,
-   "content": "<p>John Adams wrote to his wife that when he had smallpox, he ate 30 oysters to get better. I can't find evidence that oysters have special value for smallpox, but they're rich in zinc, an essential mineral for the immune system! (357)<br><a href=\"https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja\">https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja</a></p><p class=\"card\"><a href=\"https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja\"><strong>Letter from  John Adams to  Abigail Smith,  4 May 1764</strong></a><br></p>",
+   "content": "<p>John Adams wrote to his wife that when he had smallpox, he ate 30 oysters to get better. I can't find evidence that oysters have special value for smallpox, but they're rich in zinc, an essential mineral for the immune system! (357)<br><a href=\"https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja\">https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mpqzqulbrsp7",
@@ -974,6 +1130,13 @@
    "replies": 1,
    "boosts": 1,
    "favs": 6,
+   "card": {
+    "url": "https://www.masshist.org/digitaladams/archive/doc?id=L17640504ja",
+    "title": "Letter from  John Adams to  Abigail Smith,  4 May 1764",
+    "description": "",
+    "provider": "masshist.org",
+    "image": null
+   },
    "media": [],
    "number": 357,
    "number_inferred": false
@@ -992,6 +1155,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1025,6 +1189,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 7,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1051,6 +1216,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 354,
    "number_inferred": false
@@ -1069,6 +1235,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1102,6 +1269,7 @@
    "replies": 3,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1128,6 +1296,7 @@
    "replies": 1,
    "boosts": 16,
    "favs": 48,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1161,6 +1330,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1201,6 +1371,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1226,7 +1397,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mlwqwosv4k2g",
    "created_at": "2026-05-16T02:02:38.418Z",
    "edited_at": null,
-   "content": "<p>Darwin was interested in pretty much everything, so of course he wrote about bivalves, such as in 1882 about a freshwater mussel which a colleague had observed stuck on the toe of a duck. He also wrote about a pea clam clamped on the leg of a diving beetle. (348) <a href=\"https://darwin-online.org.uk/content/frameset?viewtype=text&amp;itemID=F1802&amp;pageseq=1\">darwin-online.org.uk/content/fram...</a></p><p class=\"card\"><a href=\"https://darwin-online.org.uk/content/frameset?viewtype=text&amp;itemID=F1802&amp;pageseq=1\"><strong>https://darwin-online.org.uk/content/frameset?viewtype=text&amp;itemID=F1802&amp;pageseq=1</strong></a><br></p>",
+   "content": "<p>Darwin was interested in pretty much everything, so of course he wrote about bivalves, such as in 1882 about a freshwater mussel which a colleague had observed stuck on the toe of a duck. He also wrote about a pea clam clamped on the leg of a diving beetle. (348) <a href=\"https://darwin-online.org.uk/content/frameset?viewtype=text&amp;itemID=F1802&amp;pageseq=1\">darwin-online.org.uk/content/fram...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mlvp33qaws22",
@@ -1234,6 +1405,13 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": {
+    "url": "https://darwin-online.org.uk/content/frameset?viewtype=text&itemID=F1802&pageseq=1",
+    "title": "",
+    "description": "",
+    "provider": "darwin-online.org.uk",
+    "image": null
+   },
    "media": [],
    "number": 348,
    "number_inferred": false
@@ -1252,6 +1430,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 7,
+   "card": null,
    "media": [],
    "number": 347,
    "number_inferred": false
@@ -1262,7 +1441,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mleboztvh22c",
    "created_at": "2026-05-08T17:42:00.133Z",
    "edited_at": null,
-   "content": "<p>Some sponges specifically are adapted to live on scallops. As the scallop swims around, the sponge gains access to new food supplies! Couldn't find good data on the water-speed velocity of a well-laden scallop. (346) <a href=\"https://shellmuseum.org/blog/spongy-rough-scallops/\">shellmuseum.org/blog/spongy-...</a></p><p class=\"card\"><a href=\"https://shellmuseum.org/blog/spongy-rough-scallops/\"><strong>&quot;Spongy&quot; Rough Scallops - Bailey-Matthews National Shell Museum</strong></a><br>The Rough Scallop, Aequipecten muscosus (W. Wood, 1828), is one of three species of shallow-water scallops consistently found on the coast of Southwest Florida. Ten years ago, in February 2010, the be...</p>",
+   "content": "<p>Some sponges specifically are adapted to live on scallops. As the scallop swims around, the sponge gains access to new food supplies! Couldn't find good data on the water-speed velocity of a well-laden scallop. (346) <a href=\"https://shellmuseum.org/blog/spongy-rough-scallops/\">shellmuseum.org/blog/spongy-...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mlcbxvtivk2j",
@@ -1270,6 +1449,14 @@
    "replies": 1,
    "boosts": 4,
    "favs": 14,
+   "card": {
+    "url": "https://shellmuseum.org/blog/spongy-rough-scallops/",
+    "title": "\"Spongy\" Rough Scallops - Bailey-Matthews National Shell Museum",
+    "description": "The Rough Scallop, Aequipecten muscosus (W. Wood, 1828), is one of three species of shallow-water scallops consistently found on the coast of Southwest Florida. Ten years ago, in February 2010, the be...",
+    "provider": "shellmuseum.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicjfytoewzqmk3thxd4xzq4grdlhlzc74mawshqkcpqy3ygu57nve",
+    "image_local": "media/3mleboztvh22c_card.jpg"
+   },
    "media": [],
    "number": 346,
    "number_inferred": false
@@ -1288,6 +1475,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1314,6 +1502,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1332,7 +1521,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3ml4zkgzrrc2x",
    "created_at": "2026-05-05T20:27:38.082Z",
    "edited_at": null,
-   "content": "<p>Giant clams can survive and continue photosynthesis for hours out of water. But even they have limits, and last year the famous clam garden of Orpheus Island, where 100s of 40-year old specimens were thriving, was wiped out by low salinity from a storm event (343) <a href=\"https://www.jcu.edu.au/news/releases/2025/march/giant-clam-garden-a-victim-of-severe-weather\">www.jcu.edu.au/news/release...</a></p><p class=\"card\"><a href=\"https://www.jcu.edu.au/news/releases/2025/march/giant-clam-garden-a-victim-of-severe-weather\"><strong>Giant Clam Garden a victim of severe weather</strong></a><br>February’s monsoonal rainfall in northern Queensland has had a devastating effect on the Giant Clam Garden off James Cook University’s Orpheus Island Research Station, with the reduced salinity in the...</p>",
+   "content": "<p>Giant clams can survive and continue photosynthesis for hours out of water. But even they have limits, and last year the famous clam garden of Orpheus Island, where 100s of 40-year old specimens were thriving, was wiped out by low salinity from a storm event (343) <a href=\"https://www.jcu.edu.au/news/releases/2025/march/giant-clam-garden-a-victim-of-severe-weather\">www.jcu.edu.au/news/release...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3ml26mtgfc22c",
@@ -1340,6 +1529,14 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": {
+    "url": "https://www.jcu.edu.au/news/releases/2025/march/giant-clam-garden-a-victim-of-severe-weather",
+    "title": "Giant Clam Garden a victim of severe weather",
+    "description": "February’s monsoonal rainfall in northern Queensland has had a devastating effect on the Giant Clam Garden off James Cook University’s Orpheus Island Research Station, with the reduced salinity in the...",
+    "provider": "jcu.edu.au",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidwbnfdobrd6dwjmzmouinusfwp6f55vvh2ag3ip7np5mcgvfsltu",
+    "image_local": "media/3ml4zkgzrrc2x_card.jpg"
+   },
    "media": [],
    "number": 343,
    "number_inferred": false
@@ -1350,7 +1547,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3ml26mtgfc22c",
    "created_at": "2026-05-04T17:20:27.671Z",
    "edited_at": null,
-   "content": "<p>Lasaea rubra are fun intertidal clams. Like some other Galeommatoidea, they are very mobile with a snail-like foot. They brood their young in their shell, and can do parthenogensis, so neighbors are often a mother and her lil clones living alongside her (342) <a href=\"https://www.inaturalist.org/observations/348461217\">www.inaturalist.org/observations...</a></p><p class=\"card\"><a href=\"https://www.inaturalist.org/observations/348461217\"><strong>Lasaea rubra</strong></a><br>Lasaea rubra from Newry, Mourne and Down, UK on April 15, 2000 by Roy Anderson</p>",
+   "content": "<p>Lasaea rubra are fun intertidal clams. Like some other Galeommatoidea, they are very mobile with a snail-like foot. They brood their young in their shell, and can do parthenogensis, so neighbors are often a mother and her lil clones living alongside her (342) <a href=\"https://www.inaturalist.org/observations/348461217\">www.inaturalist.org/observations...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mkxoqrvaac2t",
@@ -1358,6 +1555,14 @@
    "replies": 2,
    "boosts": 3,
    "favs": 22,
+   "card": {
+    "url": "https://www.inaturalist.org/observations/348461217",
+    "title": "Lasaea rubra",
+    "description": "Lasaea rubra from Newry, Mourne and Down, UK on April 15, 2000 by Roy Anderson",
+    "provider": "inaturalist.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreifm76ogrryes3tj3tav2adypec5qokknyuabb4zanlizvgnl2oxfa",
+    "image_local": "media/3ml26mtgfc22c_card.jpg"
+   },
    "media": [],
    "number": 342,
    "number_inferred": false
@@ -1376,6 +1581,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1394,7 +1600,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mkvq24etjc2g",
    "created_at": "2026-05-02T22:48:48.193Z",
    "edited_at": null,
-   "content": "<p>Unionid mussels need to attach their larvae to fish to get them upstream. They have many strategies to lure fish, but Hamiota perovalis, the orangenacre mucket, literally puts out a fishing line by attaching its larvae to a long mucus thread and wiggling it around! (340) <a href=\"https://youtu.be/-8cCN3WV_qg?si=eX1-dEn1uRvPYr8F\">youtu.be/-8cCN3WV_qg?...</a></p><p class=\"card\"><a href=\"https://youtu.be/-8cCN3WV_qg?si=eX1-dEn1uRvPYr8F\"><strong>Lampsilis perovalis superconglutinate mimics a swimming fish</strong></a><br>YouTube video by SSAFT2</p>",
+   "content": "<p>Unionid mussels need to attach their larvae to fish to get them upstream. They have many strategies to lure fish, but Hamiota perovalis, the orangenacre mucket, literally puts out a fishing line by attaching its larvae to a long mucus thread and wiggling it around! (340) <a href=\"https://youtu.be/-8cCN3WV_qg?si=eX1-dEn1uRvPYr8F\">youtu.be/-8cCN3WV_qg?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mkvdju4jcs25",
@@ -1402,6 +1608,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": {
+    "url": "https://youtu.be/-8cCN3WV_qg?si=eX1-dEn1uRvPYr8F",
+    "title": "Lampsilis perovalis superconglutinate mimics a swimming fish",
+    "description": "YouTube video by SSAFT2",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicaqitfhlj7vf7y5x5lhmnimibyvtwpeb5ocufbswzyaxl5deb6ne",
+    "image_local": "media/3mkvq24etjc2g_card.jpg"
+   },
    "media": [],
    "number": 340,
    "number_inferred": false
@@ -1412,7 +1626,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mkvdju4jcs25",
    "created_at": "2026-05-02T19:04:57.759Z",
    "edited_at": null,
-   "content": "<p>When people ask what I would try to see I had a time machine, I have no hesitation: rudist bivalves. Give me a snorkel and send me to Cretaceous Puerto Rico. In the meantime, I want to know what producer to lobby to get them in a Jurassic Park movie (339) <a href=\"https://sams86.artstation.com/projects/5mqOw\">sams86.artstation.com/projects/5mqOw</a></p><p class=\"card\"><a href=\"https://sams86.artstation.com/projects/5mqOw\"><strong>Rudists (2017)</strong></a><br>I was commissioned these models of three variations of rudists (ancient marine heterodont bivalves) to be put in a pre-rendered animated aquarium filled with ancient fossil lifeforms brought back to l...</p>",
+   "content": "<p>When people ask what I would try to see I had a time machine, I have no hesitation: rudist bivalves. Give me a snorkel and send me to Cretaceous Puerto Rico. In the meantime, I want to know what producer to lobby to get them in a Jurassic Park movie (339) <a href=\"https://sams86.artstation.com/projects/5mqOw\">sams86.artstation.com/projects/5mqOw</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mktev6p6f22e",
@@ -1420,6 +1634,14 @@
    "replies": 3,
    "boosts": 6,
    "favs": 42,
+   "card": {
+    "url": "https://sams86.artstation.com/projects/5mqOw",
+    "title": "Rudists (2017)",
+    "description": "I was commissioned these models of three variations of rudists (ancient marine heterodont bivalves) to be put in a pre-rendered animated aquarium filled with ancient fossil lifeforms brought back to l...",
+    "provider": "sams86.artstation.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihprcj3jv6bf2mxhyrnizgxum2z7uybvm3sro6azdcwtcb33kvzhe",
+    "image_local": "media/3mkvdju4jcs25_card.jpg"
+   },
    "media": [],
    "number": 339,
    "number_inferred": false
@@ -1438,6 +1660,7 @@
    "replies": 1,
    "boosts": 10,
    "favs": 29,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1456,7 +1679,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mkowcahgfk2f",
    "created_at": "2026-04-30T05:52:05.191Z",
    "edited_at": null,
-   "content": "<p>Blunt gaper (Mya truncata) clams are an important food source in the Arctic. These clams are prolific from the intertidal to 70 m deep and are a favorite of walruses! Some Inuit communities time their harvest for the year's lowest tide when the greatest # are exposed (337) <a href=\"https://youtu.be/dFAI2Czj0Zs?si=Oh39QEdJBpayPgfE\">youtu.be/dFAI2Czj0Zs?...</a></p><p class=\"card\"><a href=\"https://youtu.be/dFAI2Czj0Zs?si=Oh39QEdJBpayPgfE\"><strong>A race against the tide for Iqaluit clammers</strong></a><br>YouTube video by The Globe and Mail</p>",
+   "content": "<p>Blunt gaper (Mya truncata) clams are an important food source in the Arctic. These clams are prolific from the intertidal to 70 m deep and are a favorite of walruses! Some Inuit communities time their harvest for the year's lowest tide when the greatest # are exposed (337) <a href=\"https://youtu.be/dFAI2Czj0Zs?si=Oh39QEdJBpayPgfE\">youtu.be/dFAI2Czj0Zs?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mkfwvkhzc22k",
@@ -1464,6 +1687,14 @@
    "replies": 1,
    "boosts": 0,
    "favs": 7,
+   "card": {
+    "url": "https://youtu.be/dFAI2Czj0Zs?si=Oh39QEdJBpayPgfE",
+    "title": "A race against the tide for Iqaluit clammers",
+    "description": "YouTube video by The Globe and Mail",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreibaaokelnd4q2yzx2jbkfvumzj5z2qn5prbft3bpheyqky66syn7i",
+    "image_local": "media/3mkowcahgfk2f_card.jpg"
+   },
    "media": [],
    "number": 337,
    "number_inferred": false
@@ -1482,6 +1713,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1500,7 +1732,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mkejzk7k5k24",
    "created_at": "2026-04-26T02:45:51.143Z",
    "edited_at": null,
-   "content": "<p>Moon clams are really, really weird. They live with their shell permanently open on their back like a snail, and move around on their foot. Their soft mantle extends over their shell, so they end up looking a lot like cowry snails. Just weird little guys! (335) <a href=\"https://www.colorado.edu/today/2026/04/10/moon-clam-vies-mollusk-year-thanks-cu-researcher\">www.colorado.edu/today/2026/0...</a></p><p class=\"card\"><a href=\"https://www.colorado.edu/today/2026/04/10/moon-clam-vies-mollusk-year-thanks-cu-researcher\"><strong>Moon clam vies for Mollusk of the Year, thanks to CU researcher</strong></a><br>A bizarre, perpetually-open clam from Australia is running for Mollusk of the Year, offering scientists a chance to study how unusual animal forms evolve.</p>",
+   "content": "<p>Moon clams are really, really weird. They live with their shell permanently open on their back like a snail, and move around on their foot. Their soft mantle extends over their shell, so they end up looking a lot like cowry snails. Just weird little guys! (335) <a href=\"https://www.colorado.edu/today/2026/04/10/moon-clam-vies-mollusk-year-thanks-cu-researcher\">www.colorado.edu/today/2026/0...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3miukfnig3k2h",
@@ -1508,6 +1740,14 @@
    "replies": 1,
    "boosts": 2,
    "favs": 26,
+   "card": {
+    "url": "https://www.colorado.edu/today/2026/04/10/moon-clam-vies-mollusk-year-thanks-cu-researcher",
+    "title": "Moon clam vies for Mollusk of the Year, thanks to CU researcher",
+    "description": "A bizarre, perpetually-open clam from Australia is running for Mollusk of the Year, offering scientists a chance to study how unusual animal forms evolve.",
+    "provider": "colorado.edu",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihrmhtqakd5n6a33e6ct3qc72zadawgud64isb36a5d5cplyqrrum",
+    "image_local": "media/3mkejzk7k5k24_card.jpg"
+   },
    "media": [],
    "number": 335,
    "number_inferred": false
@@ -1526,6 +1766,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1552,6 +1793,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 333,
    "number_inferred": false
@@ -1570,6 +1812,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 332,
    "number_inferred": false
@@ -1588,6 +1831,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "video",
@@ -1606,7 +1850,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mglqgvsrys24",
    "created_at": "2026-03-09T01:48:33.623Z",
    "edited_at": null,
-   "content": "<p>While oysters lack ears, they still can hear, using statocysts, their balance organ. Researchers have found playing the soundscape from a healthy oyster reef attracts larvae to settle! <a href=\"https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html\">phys.org/news/2022-10...</a><br>(330)</p><p class=\"card\"><a href=\"https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html\"><strong>Playing sea soundscapes can summon thousands of baby oysters, and help regrow oyster reefs</strong></a><br>Imagine you&#x27;re in a food court and spoilt for choice. How will you choose where to eat? It might be the look of the food, the smell, or even the chatter of satisfied customers.</p>",
+   "content": "<p>While oysters lack ears, they still can hear, using statocysts, their balance organ. Researchers have found playing the soundscape from a healthy oyster reef attracts larvae to settle! <a href=\"https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html\">phys.org/news/2022-10...</a><br>(330)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mf67luc7pk2q",
@@ -1614,6 +1858,14 @@
    "replies": 2,
    "boosts": 24,
    "favs": 49,
+   "card": {
+    "url": "https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html",
+    "title": "Playing sea soundscapes can summon thousands of baby oysters, and help regrow oyster reefs",
+    "description": "Imagine you're in a food court and spoilt for choice. How will you choose where to eat? It might be the look of the food, the smell, or even the chatter of satisfied customers.",
+    "provider": "phys.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreibfv72w6dayhbe5oup3doqnlyiy7w4mrau2sqipg4ogp5xb5xjkau",
+    "image_local": "media/3mglqgvsrys24_card.jpg"
+   },
    "media": [],
    "number": 330,
    "number_inferred": false
@@ -1632,6 +1884,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1658,6 +1911,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1691,6 +1945,7 @@
    "replies": 2,
    "boosts": 21,
    "favs": 66,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1709,7 +1964,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mehcs6xptk2w",
    "created_at": "2026-02-09T20:43:17.726Z",
    "edited_at": null,
-   "content": "<p>In many bivalve species, serotonin is an important neurotransmitter for triggering feeding, spawning and other processes. A growing field of research seeks to investigate whether SSRIs and other endocrine disrupting chemicals can harm bivalves! (326) <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8913902/pdf/fendo-13-792589.pdf\">pmc.ncbi.nlm.nih.gov/articles/PMC...</a></p><p class=\"card\"><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8913902/pdf/fendo-13-792589.pdf\"><strong>https://pmc.ncbi.nlm.nih.gov/articles/PMC8913902/pdf/fendo-13-792589.pdf</strong></a><br></p>",
+   "content": "<p>In many bivalve species, serotonin is an important neurotransmitter for triggering feeding, spawning and other processes. A growing field of research seeks to investigate whether SSRIs and other endocrine disrupting chemicals can harm bivalves! (326) <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8913902/pdf/fendo-13-792589.pdf\">pmc.ncbi.nlm.nih.gov/articles/PMC...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3mdob7bwvxk26",
@@ -1717,6 +1972,13 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8913902/pdf/fendo-13-792589.pdf",
+    "title": "",
+    "description": "",
+    "provider": "pmc.ncbi.nlm.nih.gov",
+    "image": null
+   },
    "media": [],
    "number": 326,
    "number_inferred": false
@@ -1735,6 +1997,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1761,6 +2024,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1779,7 +2043,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3mbptiwclwk2c",
    "created_at": "2026-01-06T01:48:03.291Z",
    "edited_at": null,
-   "content": "<p>Wines have terroir, and oysters have merroir: the flavor of oysters from a particular place. Because oysters even in the same species live in a huge variety of water chemistries and have highly variable diets, I believe it! (323) <a href=\"https://www.whitestoneoysters.com/blogs/an-oyster-life/mentioning-merroir-the-flavor-of-oysters\">www.whitestoneoysters.com/blogs/an-oys...</a></p><p class=\"card\"><a href=\"https://www.whitestoneoysters.com/blogs/an-oyster-life/mentioning-merroir-the-flavor-of-oysters\"><strong>Mentioning Merroir: The Flavor of Oysters</strong></a><br>The flavor of an oyster is determined by several factors like region, water, and farming method. Knowing how these things affect an oyster’s flavor can help you detect the subtle nuances between oyste...</p>",
+   "content": "<p>Wines have terroir, and oysters have merroir: the flavor of oysters from a particular place. Because oysters even in the same species live in a huge variety of water chemistries and have highly variable diets, I believe it! (323) <a href=\"https://www.whitestoneoysters.com/blogs/an-oyster-life/mentioning-merroir-the-flavor-of-oysters\">www.whitestoneoysters.com/blogs/an-oys...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3ma2whdxm7c2z",
@@ -1787,6 +2051,14 @@
    "replies": 2,
    "boosts": 4,
    "favs": 12,
+   "card": {
+    "url": "https://www.whitestoneoysters.com/blogs/an-oyster-life/mentioning-merroir-the-flavor-of-oysters",
+    "title": "Mentioning Merroir: The Flavor of Oysters",
+    "description": "The flavor of an oyster is determined by several factors like region, water, and farming method. Knowing how these things affect an oyster’s flavor can help you detect the subtle nuances between oyste...",
+    "provider": "whitestoneoysters.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreie6566tjbehyk66quq7ljguwzrtdblpkaemtlt2isyhd4zf44wbcu",
+    "image_local": "media/3mbptiwclwk2c_card.jpg"
+   },
    "media": [],
    "number": 323,
    "number_inferred": false
@@ -1805,6 +2077,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1831,6 +2104,7 @@
    "replies": 3,
    "boosts": 6,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1857,6 +2131,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1883,6 +2158,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1916,6 +2192,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 3,
+   "card": null,
    "media": [],
    "number": 318,
    "number_inferred": false
@@ -1934,6 +2211,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1960,6 +2238,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 4,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -1986,6 +2265,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 6,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2004,7 +2284,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m4hd33mboc22",
    "created_at": "2025-10-31T01:26:43.173Z",
    "edited_at": null,
-   "content": "<p>In the 1800s, oyster poaching in SF and Chesapeake Bays was big business, calling themselves \"oyster pirates\". They didn't like being told to apply for permits and fought a century of \"Oyster Wars\" against regulators, basically until oysters were extirpated (314) <a href=\"https://en.wikipedia.org/wiki/Oyster_Wars\">en.wikipedia.org/wiki/Oyster_...</a></p><p class=\"card\"><a href=\"https://en.wikipedia.org/wiki/Oyster_Wars\"><strong>Oyster Wars - Wikipedia</strong></a><br></p>",
+   "content": "<p>In the 1800s, oyster poaching in SF and Chesapeake Bays was big business, calling themselves \"oyster pirates\". They didn't like being told to apply for permits and fought a century of \"Oyster Wars\" against regulators, basically until oysters were extirpated (314) <a href=\"https://en.wikipedia.org/wiki/Oyster_Wars\">en.wikipedia.org/wiki/Oyster_...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m4gaqz235c2z",
@@ -2012,6 +2292,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 7,
+   "card": {
+    "url": "https://en.wikipedia.org/wiki/Oyster_Wars",
+    "title": "Oyster Wars - Wikipedia",
+    "description": "",
+    "provider": "en.wikipedia.org",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihibjyeq7qysajvhcqmik3qlmkglkmhwz37dcmgb57jeuisrvjznm",
+    "image_local": "media/3m4hd33mboc22_card.jpg"
+   },
    "media": [],
    "number": 314,
    "number_inferred": false
@@ -2030,6 +2318,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2056,6 +2345,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2082,6 +2372,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 40,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2108,6 +2399,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2134,6 +2426,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2167,6 +2460,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2193,6 +2487,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2219,6 +2514,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2245,6 +2541,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 6,
+   "card": null,
    "media": [],
    "number": 305,
    "number_inferred": false
@@ -2263,6 +2560,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 304,
    "number_inferred": false
@@ -2273,7 +2571,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m2zlztq5b22f",
    "created_at": "2025-10-12T21:04:37.068Z",
    "edited_at": null,
-   "content": "<p>\"Do the Clam\" is a song performed by Elvis in 1965's \"Girl Happy\", where he somewhat desperately tries to convince people to do a novelty dance called \"The Clam\". I have no idea why this didn't catch on. (303) <a href=\"https://youtu.be/dyx5JCK83H8?si=egbPnyEHa3NQHffh\">youtu.be/dyx5JCK83H8?...</a></p><p class=\"card\"><a href=\"https://youtu.be/dyx5JCK83H8?si=egbPnyEHa3NQHffh\"><strong>Elvis Presley - Do the Clam (1965) - HD</strong></a><br>YouTube video by the rockabillie</p>",
+   "content": "<p>\"Do the Clam\" is a song performed by Elvis in 1965's \"Girl Happy\", where he somewhat desperately tries to convince people to do a novelty dance called \"The Clam\". I have no idea why this didn't catch on. (303) <a href=\"https://youtu.be/dyx5JCK83H8?si=egbPnyEHa3NQHffh\">youtu.be/dyx5JCK83H8?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m2z3ew54fk2b",
@@ -2281,6 +2579,14 @@
    "replies": 2,
    "boosts": 1,
    "favs": 11,
+   "card": {
+    "url": "https://youtu.be/dyx5JCK83H8?si=egbPnyEHa3NQHffh",
+    "title": "Elvis Presley - Do the Clam (1965) - HD",
+    "description": "YouTube video by the rockabillie",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihtnpgvuivzjzw2tf57bezixf74daaqi6fce2zq2uonbmufbtwy3e",
+    "image_local": "media/3m2zlztq5b22f_card.jpg"
+   },
    "media": [],
    "number": 303,
    "number_inferred": false
@@ -2299,6 +2605,7 @@
    "replies": 3,
    "boosts": 6,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2325,6 +2632,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2351,6 +2659,7 @@
    "replies": 2,
    "boosts": 3,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2384,6 +2693,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2410,6 +2720,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 7,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2436,6 +2747,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 5,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2462,6 +2774,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2488,6 +2801,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 18,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2521,6 +2835,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2547,6 +2862,7 @@
    "replies": 4,
    "boosts": 14,
    "favs": 48,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2565,7 +2881,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m2kc6qrx7223",
    "created_at": "2025-10-06T18:58:28.260Z",
    "edited_at": null,
-   "content": "<p>A triploid oyster is generated by mating a tetraploid (4 sets of chromosomes) oyster with a normal diploid one. Making a tetraploid oyster is an *extremely* technical process involving interrupting the normal processes of mitosis/meiosis in the oyster larvae. (292) <a href=\"https://edis.ifas.ufl.edu/publication/FA215\">edis.ifas.ufl.edu/publication/...</a></p><p class=\"card\"><a href=\"https://edis.ifas.ufl.edu/publication/FA215\"><strong>FA215/FA215: Induction and Establishment of Tetraploid Oyster Breeding Stocks for Triploid Oyster Production</strong></a><br>University of Florida, Institute of Food and Agricultural Sciences Extension outreach is a partnership between state, federal, and county governments to provide scientific knowledge and expertise to t...</p>",
+   "content": "<p>A triploid oyster is generated by mating a tetraploid (4 sets of chromosomes) oyster with a normal diploid one. Making a tetraploid oyster is an *extremely* technical process involving interrupting the normal processes of mitosis/meiosis in the oyster larvae. (292) <a href=\"https://edis.ifas.ufl.edu/publication/FA215\">edis.ifas.ufl.edu/publication/...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m2kb4jkpi223",
@@ -2573,6 +2889,14 @@
    "replies": 1,
    "boosts": 0,
    "favs": 5,
+   "card": {
+    "url": "https://edis.ifas.ufl.edu/publication/FA215",
+    "title": "FA215/FA215: Induction and Establishment of Tetraploid Oyster Breeding Stocks for Triploid Oyster Production",
+    "description": "University of Florida, Institute of Food and Agricultural Sciences Extension outreach is a partnership between state, federal, and county governments to provide scientific knowledge and expertise to t...",
+    "provider": "edis.ifas.ufl.edu",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihx4twlzdo5q45iie6gpigl5p4vmeqcu3mf4v4hbmyn7yipl675uq",
+    "image_local": "media/3m2kc6qrx7223_card.jpg"
+   },
    "media": [],
    "number": 292,
    "number_inferred": false
@@ -2583,7 +2907,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m2kb4jkpi223",
    "created_at": "2025-10-06T18:39:19.833Z",
    "edited_at": null,
-   "content": "<p>It is common to for aquaculture to use triploid oysters as their stock! They have three sets of chromosomes, rather than the usual two, rendering them sterile. This means their body growth is faster, because they don't put energy into reproduction! (291) <a href=\"https://nwdistrict.ifas.ufl.edu/nat/2024/01/05/a-brief-explanation-about-triploid-oysters\">nwdistrict.ifas.ufl.edu/nat/2024/01/...</a></p><p class=\"card\"><a href=\"https://nwdistrict.ifas.ufl.edu/nat/2024/01/05/a-brief-explanation-about-triploid-oysters/#:~:text=Tetraploid%20organisms%20have%20four%20sets%20of%20chromosomes,oyster%2C%20the%20result%20is%20a%20triploid%20oyster\"><strong>A Brief Explanation About Triploid Oysters | Panhandle Outdoors</strong></a><br></p>",
+   "content": "<p>It is common to for aquaculture to use triploid oysters as their stock! They have three sets of chromosomes, rather than the usual two, rendering them sterile. This means their body growth is faster, because they don't put energy into reproduction! (291) <a href=\"https://nwdistrict.ifas.ufl.edu/nat/2024/01/05/a-brief-explanation-about-triploid-oysters\">nwdistrict.ifas.ufl.edu/nat/2024/01/...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m2k4gqeh2k23",
@@ -2591,6 +2915,13 @@
    "replies": 1,
    "boosts": 5,
    "favs": 17,
+   "card": {
+    "url": "https://nwdistrict.ifas.ufl.edu/nat/2024/01/05/a-brief-explanation-about-triploid-oysters/#:~:text=Tetraploid%20organisms%20have%20four%20sets%20of%20chromosomes,oyster%2C%20the%20result%20is%20a%20triploid%20oyster",
+    "title": "A Brief Explanation About Triploid Oysters | Panhandle Outdoors",
+    "description": "",
+    "provider": "nwdistrict.ifas.ufl.edu",
+    "image": null
+   },
    "media": [],
    "number": 291,
    "number_inferred": false
@@ -2609,6 +2940,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 290,
    "number_inferred": false
@@ -2627,6 +2959,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 7,
+   "card": null,
    "media": [
     {
      "type": "video",
@@ -2653,6 +2986,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 7,
+   "card": null,
    "media": [],
    "number": 288,
    "number_inferred": false
@@ -2671,6 +3005,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2697,6 +3032,7 @@
    "replies": 3,
    "boosts": 19,
    "favs": 92,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2715,7 +3051,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m2aabmo4i222",
    "created_at": "2025-10-02T18:57:39.736Z",
    "edited_at": null,
-   "content": "<p>Giant clams \"walk\" by pulling themselves along with a flexible foot, and opening/closing their valves to kind of wobble their way around! In this iconic talk from Mei Lin Neo, perhaps the world's foremost expert on their biology, she shows an awesome timelapse of it! (285) <a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\">youtu.be/vGX3FA_rQq4?...</a></p><p class=\"card\"><a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\"><strong>The fascinating secret lives of giant clams | Mei Lin Neo</strong></a><br>YouTube video by TED</p>",
+   "content": "<p>Giant clams \"walk\" by pulling themselves along with a flexible foot, and opening/closing their valves to kind of wobble their way around! In this iconic talk from Mei Lin Neo, perhaps the world's foremost expert on their biology, she shows an awesome timelapse of it! (285) <a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\">youtu.be/vGX3FA_rQq4?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m26owgkks22y",
@@ -2723,6 +3059,14 @@
    "replies": 2,
    "boosts": 13,
    "favs": 50,
+   "card": {
+    "url": "https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&t=174",
+    "title": "The fascinating secret lives of giant clams | Mei Lin Neo",
+    "description": "YouTube video by TED",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigc7ro2jio2kjiin3vfjg37fl7g7f6jqkq4oiuxolrvjirzyltcfa",
+    "image_local": "media/3m2aabmo4i222_card.jpg"
+   },
    "media": [],
    "number": 285,
    "number_inferred": false
@@ -2733,7 +3077,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3m2aa54qwbc22",
    "created_at": "2025-10-02T18:55:08.834Z",
    "edited_at": null,
-   "content": "<p>Giant clams \"walk\" by pulling themselves along with their flexible foot, and opening/closing their valves to kind of wobble their way around! In this iconic talk from Mei Lin Neo, perhaps the world's foremost expert on their biology, she shows an awesome timelapse of it! <a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\">youtu.be/vGX3FA_rQq4?...</a></p><p class=\"card\"><a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\"><strong>The fascinating secret lives of giant clams | Mei Lin Neo</strong></a><br>YouTube video by TED</p>",
+   "content": "<p>Giant clams \"walk\" by pulling themselves along with their flexible foot, and opening/closing their valves to kind of wobble their way around! In this iconic talk from Mei Lin Neo, perhaps the world's foremost expert on their biology, she shows an awesome timelapse of it! <a href=\"https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&amp;t=174\">youtu.be/vGX3FA_rQq4?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3m26owgkks22y",
@@ -2741,6 +3085,14 @@
    "replies": 0,
    "boosts": 0,
    "favs": 1,
+   "card": {
+    "url": "https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&t=174",
+    "title": "The fascinating secret lives of giant clams | Mei Lin Neo",
+    "description": "YouTube video by TED",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigc7ro2jio2kjiin3vfjg37fl7g7f6jqkq4oiuxolrvjirzyltcfa",
+    "image_local": "media/3m2aa54qwbc22_card.jpg"
+   },
    "media": [],
    "number": null,
    "number_inferred": false
@@ -2759,6 +3111,7 @@
    "replies": 4,
    "boosts": 6,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2785,6 +3138,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2811,6 +3165,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2837,6 +3192,7 @@
    "replies": 2,
    "boosts": 13,
    "favs": 49,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2863,6 +3219,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2896,6 +3253,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2922,6 +3280,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2948,6 +3307,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -2974,6 +3334,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3000,6 +3361,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 31,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3026,6 +3388,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 274,
    "number_inferred": false
@@ -3044,6 +3407,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 7,
+   "card": null,
    "media": [],
    "number": 273,
    "number_inferred": false
@@ -3062,6 +3426,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 6,
+   "card": null,
    "media": [],
    "number": 272,
    "number_inferred": false
@@ -3080,6 +3445,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 271,
    "number_inferred": false
@@ -3098,6 +3464,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3124,6 +3491,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3150,6 +3518,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3176,6 +3545,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3209,6 +3579,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3249,6 +3620,7 @@
    "replies": 1,
    "boosts": 13,
    "favs": 41,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3275,6 +3647,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3308,6 +3681,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3341,6 +3715,7 @@
    "replies": 3,
    "boosts": 3,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 262,
    "number_inferred": false
@@ -3359,6 +3734,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 47,
+   "card": null,
    "media": [],
    "number": 261,
    "number_inferred": false
@@ -3377,6 +3753,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3410,6 +3787,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 9,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3436,6 +3814,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3462,6 +3841,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 257,
    "number_inferred": false
@@ -3472,7 +3852,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lz2btsn6522o",
    "created_at": "2025-09-17T16:44:33.657Z",
    "edited_at": null,
-   "content": "<p>Razor clams are able to dig about a foot per minute (2-3 times their body length!) This helps them to stay buried in intertidal sandy environments, and evade birds and humans trying to dig them up! <a href=\"https://youtu.be/9DB8c3uIXU0?si=euWqjE2-aOhra4pI\">youtu.be/9DB8c3uIXU0?...</a> (256)</p><p class=\"card\"><a href=\"https://youtu.be/9DB8c3uIXU0?si=euWqjE2-aOhra4pI\"><strong>Best Razor Clam Video Ever!</strong></a><br>YouTube video by Kate Crump!</p>",
+   "content": "<p>Razor clams are able to dig about a foot per minute (2-3 times their body length!) This helps them to stay buried in intertidal sandy environments, and evade birds and humans trying to dig them up! <a href=\"https://youtu.be/9DB8c3uIXU0?si=euWqjE2-aOhra4pI\">youtu.be/9DB8c3uIXU0?...</a> (256)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lyvwktz3t22g",
@@ -3480,6 +3860,14 @@
    "replies": 1,
    "boosts": 2,
    "favs": 10,
+   "card": {
+    "url": "https://youtu.be/9DB8c3uIXU0?si=euWqjE2-aOhra4pI",
+    "title": "Best Razor Clam Video Ever!",
+    "description": "YouTube video by Kate Crump!",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreihg4zgqinyglplrgogrhanrilgxbtbww7kdtitkr6lnz657jczlba",
+    "image_local": "media/3lz2btsn6522o_card.jpg"
+   },
    "media": [],
    "number": 256,
    "number_inferred": false
@@ -3498,6 +3886,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3524,6 +3913,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 254,
    "number_inferred": false
@@ -3542,6 +3932,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3575,6 +3966,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 252,
    "number_inferred": false
@@ -3593,6 +3985,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 251,
    "number_inferred": false
@@ -3611,6 +4004,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 18,
+   "card": null,
    "media": [],
    "number": 250,
    "number_inferred": false
@@ -3629,6 +4023,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3655,6 +4050,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 33,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3681,6 +4077,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3714,6 +4111,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 246,
    "number_inferred": false
@@ -3732,6 +4130,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 40,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3758,6 +4157,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 32,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3784,6 +4184,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3802,7 +4203,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lyha4ifaq22z",
    "created_at": "2025-09-10T02:53:02.393Z",
    "edited_at": null,
-   "content": "<p>Freshwater mussels (Unionidae) are important to ensure water quality in rivers! Each mussel can clear up to 2-4 L per hour depending on species! These clearance rates can go up as flow levels increase. Unionids are champions at grabbing particles from moving water! (242) <a href=\"https://youtu.be/s_CaNfFtHhg?si=q7zOuVihWPuYqDiH\">youtu.be/s_CaNfFtHhg?...</a></p><p class=\"card\"><a href=\"https://youtu.be/s_CaNfFtHhg?si=q7zOuVihWPuYqDiH\"><strong>Freshwater Mussel Filtration Timelapse</strong></a><br>YouTube video by Minnesota Department of Natural Resources</p>",
+   "content": "<p>Freshwater mussels (Unionidae) are important to ensure water quality in rivers! Each mussel can clear up to 2-4 L per hour depending on species! These clearance rates can go up as flow levels increase. Unionids are champions at grabbing particles from moving water! (242) <a href=\"https://youtu.be/s_CaNfFtHhg?si=q7zOuVihWPuYqDiH\">youtu.be/s_CaNfFtHhg?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lygxdeomac2c",
@@ -3810,6 +4211,14 @@
    "replies": 1,
    "boosts": 7,
    "favs": 29,
+   "card": {
+    "url": "https://youtu.be/s_CaNfFtHhg?si=q7zOuVihWPuYqDiH",
+    "title": "Freshwater Mussel Filtration Timelapse",
+    "description": "YouTube video by Minnesota Department of Natural Resources",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreibjq2tshf3tcujysnxlrogyvdqvaugmy57m27beyzxd5exxas5khq",
+    "image_local": "media/3lyha4ifaq22z_card.jpg"
+   },
    "media": [],
    "number": 242,
    "number_inferred": false
@@ -3828,6 +4237,7 @@
    "replies": 5,
    "boosts": 26,
    "favs": 103,
+   "card": null,
    "media": [
     {
      "type": "video",
@@ -3854,6 +4264,7 @@
    "replies": 8,
    "boosts": 93,
    "favs": 299,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3887,6 +4298,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3913,6 +4325,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 7,
+   "card": null,
    "media": [],
    "number": 238,
    "number_inferred": false
@@ -3923,7 +4336,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lyedjbnndc2r",
    "created_at": "2025-09-08T23:15:53.545Z",
    "edited_at": null,
-   "content": "<p>I posted a fact about disco clams in this thread earlier. They reflect light in a flashing display by rapidly switching the direction of silica nanospheres in the lips of their mantle! Research suggests it's to psych out predators! (237) <a href=\"https://youtu.be/GRzeNlqnRxU?si=82yOFT6jOFGV4l66\">youtu.be/GRzeNlqnRxU?...</a></p><p class=\"card\"><a href=\"https://youtu.be/GRzeNlqnRxU?si=82yOFT6jOFGV4l66\"><strong>Electric Disco Clams Exist—Watch Them Light Up This Coral Reef | National Geographic</strong></a><br>YouTube video by National Geographic</p>",
+   "content": "<p>I posted a fact about disco clams in this thread earlier. They reflect light in a flashing display by rapidly switching the direction of silica nanospheres in the lips of their mantle! Research suggests it's to psych out predators! (237) <a href=\"https://youtu.be/GRzeNlqnRxU?si=82yOFT6jOFGV4l66\">youtu.be/GRzeNlqnRxU?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lydsnwgrrs2r",
@@ -3931,6 +4344,14 @@
    "replies": 1,
    "boosts": 3,
    "favs": 15,
+   "card": {
+    "url": "https://youtu.be/GRzeNlqnRxU?si=82yOFT6jOFGV4l66",
+    "title": "Electric Disco Clams Exist—Watch Them Light Up This Coral Reef | National Geographic",
+    "description": "YouTube video by National Geographic",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiepjoojryhmsnpar7ju7a4oc2pwyo3tem2nbibtszfv2unkq6hoo4",
+    "image_local": "media/3lyedjbnndc2r_card.jpg"
+   },
    "media": [],
    "number": 237,
    "number_inferred": false
@@ -3949,6 +4370,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -3975,6 +4397,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 29,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4001,6 +4424,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 234,
    "number_inferred": false
@@ -4019,6 +4443,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4044,7 +4469,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lxxuo4ypdc2i",
    "created_at": "2025-09-04T00:18:13.443Z",
    "edited_at": null,
-   "content": "<p>\"Clams\" being slang for money came from misunderstanding of Native shell-based goods like wampum, which were more for cultural exchange and memory. However, shells have literally been used as money, such as these Pismo clams during the Great Depression <a href=\"https://hakaimagazine.com/article-short/clamshell-currency/\">hakaimagazine.com/article-shor...</a> (232)</p><p class=\"card\"><a href=\"https://hakaimagazine.com/article-short/clamshell-currency/\"><strong>Clamshell Currency | Hakai Magazine</strong></a><br>For a time during the Great Depression, clamshells were golden in Pismo Beach, California.</p>",
+   "content": "<p>\"Clams\" being slang for money came from misunderstanding of Native shell-based goods like wampum, which were more for cultural exchange and memory. However, shells have literally been used as money, such as these Pismo clams during the Great Depression <a href=\"https://hakaimagazine.com/article-short/clamshell-currency/\">hakaimagazine.com/article-shor...</a> (232)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lxx452etu22i",
@@ -4052,6 +4477,14 @@
    "replies": 2,
    "boosts": 2,
    "favs": 24,
+   "card": {
+    "url": "https://hakaimagazine.com/article-short/clamshell-currency/",
+    "title": "Clamshell Currency | Hakai Magazine",
+    "description": "For a time during the Great Depression, clamshells were golden in Pismo Beach, California.",
+    "provider": "hakaimagazine.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreib2v3o7kkjywswndamkt7o5nfxdfgtc4exvkxgvd2dsl4mzuntqxm",
+    "image_local": "media/3lxxuo4ypdc2i_card.jpg"
+   },
    "media": [],
    "number": 232,
    "number_inferred": false
@@ -4070,6 +4503,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4103,6 +4537,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 230,
    "number_inferred": false
@@ -4121,6 +4556,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4147,6 +4583,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4173,6 +4610,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 227,
    "number_inferred": false
@@ -4191,6 +4629,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 12,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4217,6 +4656,7 @@
    "replies": 5,
    "boosts": 12,
    "favs": 74,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4243,6 +4683,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 31,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4276,6 +4717,7 @@
    "replies": 2,
    "boosts": 7,
    "favs": 32,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4316,6 +4758,7 @@
    "replies": 3,
    "boosts": 16,
    "favs": 104,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4349,6 +4792,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4375,6 +4819,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4401,6 +4846,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4434,6 +4880,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4460,6 +4907,7 @@
    "replies": 3,
    "boosts": 2,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4486,6 +4934,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4512,6 +4961,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 26,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4545,6 +4995,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 45,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4571,6 +5022,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 16,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4597,6 +5049,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 212,
    "number_inferred": false
@@ -4615,6 +5068,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 36,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4641,6 +5095,7 @@
    "replies": 3,
    "boosts": 3,
    "favs": 30,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4667,6 +5122,7 @@
    "replies": 4,
    "boosts": 25,
    "favs": 100,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4693,6 +5149,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 29,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4726,6 +5183,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4752,6 +5210,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 41,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4778,6 +5237,7 @@
    "replies": 2,
    "boosts": 8,
    "favs": 57,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4804,6 +5264,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 35,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4830,6 +5291,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 22,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4856,6 +5318,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4882,6 +5345,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 23,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4908,6 +5372,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4941,6 +5406,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4967,6 +5433,7 @@
    "replies": 2,
    "boosts": 20,
    "favs": 75,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -4993,6 +5460,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5033,6 +5501,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 21,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5059,6 +5528,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5085,6 +5555,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5111,6 +5582,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5137,6 +5609,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5163,6 +5636,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 191,
    "number_inferred": false
@@ -5181,6 +5655,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 190,
    "number_inferred": false
@@ -5199,6 +5674,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 27,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5225,6 +5701,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 14,
+   "card": null,
    "media": [],
    "number": 188,
    "number_inferred": false
@@ -5243,6 +5720,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 187,
    "number_inferred": false
@@ -5261,6 +5739,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5287,6 +5766,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5313,6 +5793,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 184,
    "number_inferred": false
@@ -5331,6 +5812,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 183,
    "number_inferred": false
@@ -5349,6 +5831,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 31,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5382,6 +5865,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 43,
+   "card": null,
    "media": [],
    "number": 181,
    "number_inferred": false
@@ -5400,6 +5884,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 49,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5426,6 +5911,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 179,
    "number_inferred": false
@@ -5444,6 +5930,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 178,
    "number_inferred": false
@@ -5462,6 +5949,7 @@
    "replies": 2,
    "boosts": 3,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 177,
    "number_inferred": false
@@ -5480,6 +5968,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 176,
    "number_inferred": false
@@ -5498,6 +5987,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 25,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5524,6 +6014,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 174,
    "number_inferred": false
@@ -5542,6 +6033,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 173,
    "number_inferred": false
@@ -5560,6 +6052,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5578,7 +6071,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lwfmjlhly22a",
    "created_at": "2025-08-15T00:39:23.992Z",
    "edited_at": null,
-   "content": "<p>This popular gif does NOT show a clam licking salt. The tongue-like appendage is its foot. It is feeling around (sped up) to see if it can dig to escape. The salt is of no interest to the clam. I've heard people add seasoning to clams this way, but it feels overly elaborate and less humane (171)</p><p class=\"card\"><a href=\"https://media.tenor.com/qhSZrNMtLrMAAAAC/clam-salt.gif?hh=240&amp;ww=320\"><strong>a live leak video of a clam on a kitchen table</strong></a><br>Alt: a video of a clam on a kitchen table extending its foot</p>",
+   "content": "<p>This popular gif does NOT show a clam licking salt. The tongue-like appendage is its foot. It is feeling around (sped up) to see if it can dig to escape. The salt is of no interest to the clam. I've heard people add seasoning to clams this way, but it feels overly elaborate and less humane (171)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lwcv3dafts26",
@@ -5586,6 +6079,14 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": {
+    "url": "https://media.tenor.com/qhSZrNMtLrMAAAAC/clam-salt.gif?hh=240&ww=320",
+    "title": "a live leak video of a clam on a kitchen table",
+    "description": "Alt: a video of a clam on a kitchen table extending its foot",
+    "provider": "media.tenor.com",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreig3fq7uqutgpcpt6h42mgfpjw3ve7eisrdcuxkfxyavgahlrp7mhi",
+    "image_local": "media/3lwfmjlhly22a_card.jpg"
+   },
    "media": [],
    "number": 171,
    "number_inferred": false
@@ -5604,6 +6105,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 170,
    "number_inferred": false
@@ -5622,6 +6124,7 @@
    "replies": 1,
    "boosts": 7,
    "favs": 55,
+   "card": null,
    "media": [],
    "number": 169,
    "number_inferred": false
@@ -5640,6 +6143,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 168,
    "number_inferred": false
@@ -5658,6 +6162,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 167,
    "number_inferred": false
@@ -5676,6 +6181,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 14,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5709,6 +6215,7 @@
    "replies": 2,
    "boosts": 8,
    "favs": 43,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5742,6 +6249,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5775,6 +6283,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 18,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5801,6 +6310,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 162,
    "number_inferred": false
@@ -5819,6 +6329,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5859,6 +6370,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5892,6 +6404,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5918,6 +6431,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 14,
+   "card": null,
    "media": [],
    "number": 158,
    "number_inferred": false
@@ -5936,6 +6450,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 157,
    "number_inferred": false
@@ -5954,6 +6469,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 19,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -5980,6 +6496,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 20,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6006,6 +6523,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 154,
    "number_inferred": false
@@ -6016,7 +6534,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lvqroyewy223",
    "created_at": "2025-08-06T17:45:59.512Z",
    "edited_at": null,
-   "content": "<p>Many freshwater mussels develop elaborate lures, such as this plain pocketbook, which has evolved a flap of mantle tissue w/ fake eyespot that it waves around like a fish in distress. A fish takes a bite and gets a gillful of glochidia, which get a free ride upstream! (153) <a href=\"https://youtu.be/ejDgrNAhC8Y?si=E3CR9kWr4WaBmcHD\">youtu.be/ejDgrNAhC8Y?...</a></p><p class=\"card\"><a href=\"https://youtu.be/ejDgrNAhC8Y?si=E3CR9kWr4WaBmcHD\"><strong>Plain Pocketbook Freshwater Mussel Displaying Lure - Manchester University Environmental Studies</strong></a><br>YouTube video by Manchester University</p>",
+   "content": "<p>Many freshwater mussels develop elaborate lures, such as this plain pocketbook, which has evolved a flap of mantle tissue w/ fake eyespot that it waves around like a fish in distress. A fish takes a bite and gets a gillful of glochidia, which get a free ride upstream! (153) <a href=\"https://youtu.be/ejDgrNAhC8Y?si=E3CR9kWr4WaBmcHD\">youtu.be/ejDgrNAhC8Y?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lvqqpaacqs23",
@@ -6024,6 +6542,14 @@
    "replies": 1,
    "boosts": 2,
    "favs": 12,
+   "card": {
+    "url": "https://youtu.be/ejDgrNAhC8Y?si=E3CR9kWr4WaBmcHD",
+    "title": "Plain Pocketbook Freshwater Mussel Displaying Lure - Manchester University Environmental Studies",
+    "description": "YouTube video by Manchester University",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigzeqlyyubx6i52gur27trilwtodqnhlsrvxbogb7cv7vujvg4l4e",
+    "image_local": "media/3lvqroyewy223_card.jpg"
+   },
    "media": [],
    "number": 153,
    "number_inferred": false
@@ -6042,6 +6568,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 152,
    "number_inferred": false
@@ -6052,7 +6579,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lvql5gfwuk23",
    "created_at": "2025-08-06T15:48:47.795Z",
    "edited_at": null,
-   "content": "<p>'Abraclam Lincoln' was claimed to be a 200 yr old ocean quahog. It was in fact the southern quahog, which grow faster, but was still ~40 yrs! This led to a series of events where Steven Colbert talked smack about clam scientists and I wrote a letter back. (151) <a href=\"https://dantheclamman.blog/2023/03/23/an-open-letter-to-stephen-colbert-from-a-clam-expert/\">dantheclamman.blog/2023/03/23/a...</a></p><p class=\"card\"><a href=\"https://dantheclamman.blog/2023/03/23/an-open-letter-to-stephen-colbert-from-a-clam-expert/\"><strong>An open letter to Stephen Colbert from a clam expert</strong></a><br>Abraclam Lincoln (photo source) next to a handful of Mercenaria mercenaria, a closely related kind of quahog (photo from Wikipedia), illustrating that Abraclam is indeed a chonker. To the right we …</p>",
+   "content": "<p>'Abraclam Lincoln' was claimed to be a 200 yr old ocean quahog. It was in fact the southern quahog, which grow faster, but was still ~40 yrs! This led to a series of events where Steven Colbert talked smack about clam scientists and I wrote a letter back. (151) <a href=\"https://dantheclamman.blog/2023/03/23/an-open-letter-to-stephen-colbert-from-a-clam-expert/\">dantheclamman.blog/2023/03/23/a...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lvpgqo7z3s2h",
@@ -6060,6 +6587,14 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": {
+    "url": "https://dantheclamman.blog/2023/03/23/an-open-letter-to-stephen-colbert-from-a-clam-expert/",
+    "title": "An open letter to Stephen Colbert from a clam expert",
+    "description": "Abraclam Lincoln (photo source) next to a handful of Mercenaria mercenaria, a closely related kind of quahog (photo from Wikipedia), illustrating that Abraclam is indeed a chonker. To the right we …",
+    "provider": "dantheclamman.blog",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreietshc4wrxdnj4viqezez3uobyvkbaveplzg67czyawy3lxqrsze4",
+    "image_local": "media/3lvql5gfwuk23_card.jpg"
+   },
    "media": [],
    "number": 151,
    "number_inferred": false
@@ -6070,7 +6605,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lvpgqo7z3s2h",
    "created_at": "2025-08-06T04:57:25.075Z",
    "edited_at": null,
-   "content": "<p>The giant clams of Orpheus Island, Great Barrier Reef, are a legacy of a pioneering aquaculture farm in the 80s. Dozens of foundational papers describing giant clam biology originated here! The farm is no more, but the clams remain, putting on a great show at low tide! <a href=\"https://youtu.be/J5FZGNWSlUQ?si=fxIXFFL7JWApg9Xg\">youtu.be/J5FZGNWSlUQ?...</a> (150)</p><p class=\"card\"><a href=\"https://youtu.be/J5FZGNWSlUQ?si=fxIXFFL7JWApg9Xg\"><strong>Giant clams closing at low tide.avi</strong></a><br>YouTube video by Brian Cook</p>",
+   "content": "<p>The giant clams of Orpheus Island, Great Barrier Reef, are a legacy of a pioneering aquaculture farm in the 80s. Dozens of foundational papers describing giant clam biology originated here! The farm is no more, but the clams remain, putting on a great show at low tide! <a href=\"https://youtu.be/J5FZGNWSlUQ?si=fxIXFFL7JWApg9Xg\">youtu.be/J5FZGNWSlUQ?...</a> (150)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lvpd3azxrc2h",
@@ -6078,6 +6613,14 @@
    "replies": 1,
    "boosts": 5,
    "favs": 34,
+   "card": {
+    "url": "https://youtu.be/J5FZGNWSlUQ?si=fxIXFFL7JWApg9Xg",
+    "title": "Giant clams closing at low tide.avi",
+    "description": "YouTube video by Brian Cook",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidu7nanledk6pwmsewxlns37wus3grvfl6ninqc3amqhejodtcaru",
+    "image_local": "media/3lvpgqo7z3s2h_card.jpg"
+   },
    "media": [],
    "number": 150,
    "number_inferred": false
@@ -6088,7 +6631,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3lvpd3azxrc2h",
    "created_at": "2025-08-06T03:51:45.378Z",
    "edited_at": null,
-   "content": "<p>The giant shipworm Kuphus polythamius does not eat wood, unlike its close relatives. It lives in anoxic mud, making a living from symbiotic bacteria that oxidize sulfide. It's a lucrative partnership, with exceptional specimens reaching 60 in. length! (149) <a href=\"https://youtu.be/FIf7vaRcybE?si=RH2aq-oPUDHSikYp\">youtu.be/FIf7vaRcybE?...</a></p><p class=\"card\"><a href=\"https://youtu.be/FIf7vaRcybE?si=RH2aq-oPUDHSikYp\"><strong>Scientists study their first giant shipworm</strong></a><br>YouTube video by Scripps News</p>",
+   "content": "<p>The giant shipworm Kuphus polythamius does not eat wood, unlike its close relatives. It lives in anoxic mud, making a living from symbiotic bacteria that oxidize sulfide. It's a lucrative partnership, with exceptional specimens reaching 60 in. length! (149) <a href=\"https://youtu.be/FIf7vaRcybE?si=RH2aq-oPUDHSikYp\">youtu.be/FIf7vaRcybE?...</a></p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3lvoahmycrs2f",
@@ -6096,6 +6639,14 @@
    "replies": 1,
    "boosts": 9,
    "favs": 33,
+   "card": {
+    "url": "https://youtu.be/FIf7vaRcybE?si=RH2aq-oPUDHSikYp",
+    "title": "Scientists study their first giant shipworm",
+    "description": "YouTube video by Scripps News",
+    "provider": "youtu.be",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreidf6pbuxuvd66hu4nghs32kqiszbj62hfxsbkhx5bf4nnc3zwbghy",
+    "image_local": "media/3lvpd3azxrc2h_card.jpg"
+   },
    "media": [],
    "number": 149,
    "number_inferred": false
@@ -6114,6 +6665,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6140,6 +6692,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 19,
+   "card": null,
    "media": [],
    "number": 147,
    "number_inferred": false
@@ -6158,6 +6711,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 146,
    "number_inferred": false
@@ -6176,6 +6730,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 145,
    "number_inferred": false
@@ -6194,6 +6749,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 18,
+   "card": null,
    "media": [],
    "number": 144,
    "number_inferred": false
@@ -6212,6 +6768,7 @@
    "replies": 1,
    "boosts": 11,
    "favs": 54,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6238,6 +6795,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 142,
    "number_inferred": false
@@ -6256,6 +6814,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 141,
    "number_inferred": false
@@ -6274,6 +6833,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 140,
    "number_inferred": false
@@ -6292,6 +6852,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 139,
    "number_inferred": false
@@ -6310,6 +6871,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 138,
    "number_inferred": false
@@ -6328,6 +6890,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 137,
    "number_inferred": false
@@ -6346,6 +6909,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 136,
    "number_inferred": false
@@ -6364,6 +6928,7 @@
    "replies": 3,
    "boosts": 3,
    "favs": 34,
+   "card": null,
    "media": [
     {
      "type": "image",
@@ -6397,6 +6962,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 134,
    "number_inferred": false
@@ -6415,6 +6981,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 14,
+   "card": null,
    "media": [],
    "number": 133,
    "number_inferred": false
@@ -6433,6 +7000,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 132,
    "number_inferred": false
@@ -6451,6 +7019,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 131,
    "number_inferred": false
@@ -6469,6 +7038,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 130,
    "number_inferred": false
@@ -6487,6 +7057,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 129,
    "number_inferred": false
@@ -6505,6 +7076,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 128,
    "number_inferred": false
@@ -6523,6 +7095,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 127,
    "number_inferred": false
@@ -6541,6 +7114,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 126,
    "number_inferred": false
@@ -6559,6 +7133,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 125,
    "number_inferred": false
@@ -6577,6 +7152,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 124,
    "number_inferred": false
@@ -6595,6 +7171,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 9,
+   "card": null,
    "media": [],
    "number": 123,
    "number_inferred": false
@@ -6613,6 +7190,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 122,
    "number_inferred": false
@@ -6631,6 +7209,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 121,
    "number_inferred": false
@@ -6649,6 +7228,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 120,
    "number_inferred": false
@@ -6667,6 +7247,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 119,
    "number_inferred": false
@@ -6685,6 +7266,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 118,
    "number_inferred": false
@@ -6703,6 +7285,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 11,
+   "card": null,
    "media": [],
    "number": 117,
    "number_inferred": false
@@ -6721,6 +7304,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 116,
    "number_inferred": false
@@ -6739,6 +7323,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 10,
+   "card": null,
    "media": [],
    "number": 115,
    "number_inferred": false
@@ -6757,6 +7342,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 8,
+   "card": null,
    "media": [],
    "number": 114,
    "number_inferred": false
@@ -6775,6 +7361,7 @@
    "replies": 0,
    "boosts": 0,
    "favs": 2,
+   "card": null,
    "media": [],
    "number": null,
    "number_inferred": false
@@ -6793,6 +7380,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 113,
    "number_inferred": false
@@ -6811,6 +7399,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 112,
    "number_inferred": false
@@ -6829,6 +7418,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 12,
+   "card": null,
    "media": [],
    "number": 111,
    "number_inferred": false
@@ -6847,6 +7437,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 14,
+   "card": null,
    "media": [],
    "number": 110,
    "number_inferred": false
@@ -6865,6 +7456,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 109,
    "number_inferred": false
@@ -6883,6 +7475,7 @@
    "replies": 1,
    "boosts": 9,
    "favs": 36,
+   "card": null,
    "media": [],
    "number": 108,
    "number_inferred": false
@@ -6901,6 +7494,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 18,
+   "card": null,
    "media": [],
    "number": 107,
    "number_inferred": false
@@ -6919,6 +7513,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 106,
    "number_inferred": false
@@ -6937,6 +7532,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 105,
    "number_inferred": false
@@ -6955,6 +7551,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 104,
    "number_inferred": false
@@ -6973,6 +7570,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 23,
+   "card": null,
    "media": [],
    "number": 103,
    "number_inferred": false
@@ -6991,6 +7589,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 13,
+   "card": null,
    "media": [],
    "number": 102,
    "number_inferred": false
@@ -7009,6 +7608,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 24,
+   "card": null,
    "media": [],
    "number": 101,
    "number_inferred": false
@@ -7027,6 +7627,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 100,
    "number_inferred": false
@@ -7045,6 +7646,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 16,
+   "card": null,
    "media": [],
    "number": 99,
    "number_inferred": false
@@ -7063,6 +7665,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 98,
    "number_inferred": false
@@ -7081,6 +7684,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 19,
+   "card": null,
    "media": [],
    "number": 97,
    "number_inferred": false
@@ -7099,6 +7703,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 96,
    "number_inferred": false
@@ -7117,6 +7722,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 95,
    "number_inferred": false
@@ -7135,6 +7741,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 18,
+   "card": null,
    "media": [],
    "number": 94,
    "number_inferred": false
@@ -7153,6 +7760,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 24,
+   "card": null,
    "media": [],
    "number": 93,
    "number_inferred": false
@@ -7171,6 +7779,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 92,
    "number_inferred": false
@@ -7189,6 +7798,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 91,
    "number_inferred": false
@@ -7207,6 +7817,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 15,
+   "card": null,
    "media": [],
    "number": 90,
    "number_inferred": false
@@ -7225,6 +7836,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 89,
    "number_inferred": false
@@ -7243,6 +7855,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 17,
+   "card": null,
    "media": [],
    "number": 88,
    "number_inferred": false
@@ -7261,6 +7874,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 87,
    "number_inferred": false
@@ -7279,6 +7893,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 86,
    "number_inferred": false
@@ -7289,7 +7904,7 @@
    "url": "https://bsky.app/profile/dantheclamman.blog/post/3luzx4irgvc2j",
    "created_at": "2025-07-28T15:51:47.633Z",
    "edited_at": null,
-   "content": "<p>Clam-o-naise was a novelty clam/mayo condiment made by <a href=\"https://bsky.app/profile/did:plc:lxptwamdy2calh3fs7ukibui\">@cardsagainsthumanity.com</a>. I did not try it, but they sent me a few really cool t-shirts unprompted. I'd become a clamfluencer without realizing <a href=\"https://www.clams.lol/products/clam-o-naise\">www.clams.lol/products/cla...</a> (85)</p><p class=\"card\"><a href=\"https://www.clams.lol/products/clam-o-naise\"><strong>Clam-O-Naise®</strong></a><br>Real clams. Real mayo. Real good.</p>",
+   "content": "<p>Clam-o-naise was a novelty clam/mayo condiment made by <a href=\"https://bsky.app/profile/did:plc:lxptwamdy2calh3fs7ukibui\">@cardsagainsthumanity.com</a>. I did not try it, but they sent me a few really cool t-shirts unprompted. I'd become a clamfluencer without realizing <a href=\"https://www.clams.lol/products/clam-o-naise\">www.clams.lol/products/cla...</a> (85)</p>",
    "spoiler_text": "",
    "visibility": "public",
    "in_reply_to_id": "3luynupbjdc2j",
@@ -7297,6 +7912,14 @@
    "replies": 2,
    "boosts": 0,
    "favs": 22,
+   "card": {
+    "url": "https://www.clams.lol/products/clam-o-naise",
+    "title": "Clam-O-Naise®",
+    "description": "Real clams. Real mayo. Real good.",
+    "provider": "clams.lol",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreieteddn5sbf73mqvhia27f2kbuefiac5vr5jhsjaoj6tit2rz7f5m",
+    "image_local": "media/3luzx4irgvc2j_card.jpg"
+   },
    "media": [],
    "number": 85,
    "number_inferred": false
@@ -7315,6 +7938,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 21,
+   "card": null,
    "media": [],
    "number": 84,
    "number_inferred": false
@@ -7333,6 +7957,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 83,
    "number_inferred": false
@@ -7351,6 +7976,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 21,
+   "card": null,
    "media": [],
    "number": 82,
    "number_inferred": false
@@ -7369,6 +7995,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 81,
    "number_inferred": false
@@ -7387,6 +8014,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 34,
+   "card": null,
    "media": [],
    "number": 80,
    "number_inferred": false
@@ -7405,6 +8033,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 21,
+   "card": null,
    "media": [],
    "number": 79,
    "number_inferred": false
@@ -7423,6 +8052,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 32,
+   "card": null,
    "media": [],
    "number": 78,
    "number_inferred": false
@@ -7441,6 +8071,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 77,
    "number_inferred": false
@@ -7459,6 +8090,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 76,
    "number_inferred": false
@@ -7477,6 +8109,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 26,
+   "card": null,
    "media": [],
    "number": 75,
    "number_inferred": false
@@ -7495,6 +8128,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 74,
    "number_inferred": false
@@ -7513,6 +8147,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 73,
    "number_inferred": false
@@ -7531,6 +8166,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 35,
+   "card": null,
    "media": [],
    "number": 72,
    "number_inferred": false
@@ -7549,6 +8185,7 @@
    "replies": 2,
    "boosts": 4,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 71,
    "number_inferred": false
@@ -7567,6 +8204,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 23,
+   "card": null,
    "media": [],
    "number": 70,
    "number_inferred": false
@@ -7585,6 +8223,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 69,
    "number_inferred": false
@@ -7603,6 +8242,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 35,
+   "card": null,
    "media": [],
    "number": 68,
    "number_inferred": false
@@ -7621,6 +8261,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 20,
+   "card": null,
    "media": [],
    "number": 67,
    "number_inferred": false
@@ -7639,6 +8280,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 66,
    "number_inferred": false
@@ -7657,6 +8299,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 24,
+   "card": null,
    "media": [],
    "number": 65,
    "number_inferred": false
@@ -7675,6 +8318,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 64,
    "number_inferred": false
@@ -7693,6 +8337,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 23,
+   "card": null,
    "media": [],
    "number": 63,
    "number_inferred": false
@@ -7711,6 +8356,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 44,
+   "card": null,
    "media": [],
    "number": 62,
    "number_inferred": false
@@ -7729,6 +8375,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 24,
+   "card": null,
    "media": [],
    "number": 61,
    "number_inferred": false
@@ -7747,6 +8394,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 60,
    "number_inferred": false
@@ -7765,6 +8413,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 24,
+   "card": null,
    "media": [],
    "number": 59,
    "number_inferred": false
@@ -7783,6 +8432,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 31,
+   "card": null,
    "media": [],
    "number": 58,
    "number_inferred": false
@@ -7801,6 +8451,7 @@
    "replies": 2,
    "boosts": 1,
    "favs": 28,
+   "card": null,
    "media": [],
    "number": 57,
    "number_inferred": false
@@ -7819,6 +8470,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 56,
    "number_inferred": false
@@ -7837,6 +8489,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 55,
    "number_inferred": false
@@ -7855,6 +8508,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 23,
+   "card": null,
    "media": [],
    "number": 54,
    "number_inferred": false
@@ -7873,6 +8527,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 22,
+   "card": null,
    "media": [],
    "number": 53,
    "number_inferred": false
@@ -7891,6 +8546,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 26,
+   "card": null,
    "media": [],
    "number": 52,
    "number_inferred": false
@@ -7909,6 +8565,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 51,
    "number_inferred": false
@@ -7927,6 +8584,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 50,
    "number_inferred": false
@@ -7945,6 +8603,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 49,
    "number_inferred": false
@@ -7963,6 +8622,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 48,
    "number_inferred": false
@@ -7981,6 +8641,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 30,
+   "card": null,
    "media": [],
    "number": 47,
    "number_inferred": false
@@ -7999,6 +8660,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 27,
+   "card": null,
    "media": [],
    "number": 46,
    "number_inferred": false
@@ -8017,6 +8679,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 25,
+   "card": null,
    "media": [],
    "number": 45,
    "number_inferred": false
@@ -8035,6 +8698,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 45,
+   "card": null,
    "media": [],
    "number": 44,
    "number_inferred": false
@@ -8053,6 +8717,7 @@
    "replies": 1,
    "boosts": 4,
    "favs": 38,
+   "card": null,
    "media": [],
    "number": 44,
    "number_inferred": false
@@ -8071,6 +8736,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 45,
+   "card": null,
    "media": [],
    "number": 43,
    "number_inferred": false
@@ -8089,6 +8755,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 37,
+   "card": null,
    "media": [],
    "number": 42,
    "number_inferred": false
@@ -8107,6 +8774,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 43,
+   "card": null,
    "media": [],
    "number": 41,
    "number_inferred": false
@@ -8125,6 +8793,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 47,
+   "card": null,
    "media": [],
    "number": 40,
    "number_inferred": false
@@ -8143,6 +8812,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 41,
+   "card": null,
    "media": [],
    "number": 39,
    "number_inferred": false
@@ -8161,6 +8831,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 52,
+   "card": null,
    "media": [],
    "number": 38,
    "number_inferred": false
@@ -8179,6 +8850,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 45,
+   "card": null,
    "media": [],
    "number": 37,
    "number_inferred": false
@@ -8197,6 +8869,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 47,
+   "card": null,
    "media": [],
    "number": 36,
    "number_inferred": false
@@ -8215,6 +8888,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 57,
+   "card": null,
    "media": [],
    "number": 35,
    "number_inferred": false
@@ -8233,6 +8907,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 49,
+   "card": null,
    "media": [],
    "number": 34,
    "number_inferred": false
@@ -8251,6 +8926,7 @@
    "replies": 2,
    "boosts": 11,
    "favs": 70,
+   "card": null,
    "media": [],
    "number": 33,
    "number_inferred": false
@@ -8269,6 +8945,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 49,
+   "card": null,
    "media": [],
    "number": 32,
    "number_inferred": false
@@ -8287,6 +8964,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 55,
+   "card": null,
    "media": [],
    "number": 31,
    "number_inferred": false
@@ -8305,6 +8983,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 53,
+   "card": null,
    "media": [],
    "number": 30,
    "number_inferred": false
@@ -8323,6 +9002,7 @@
    "replies": 2,
    "boosts": 6,
    "favs": 67,
+   "card": null,
    "media": [],
    "number": 29,
    "number_inferred": false
@@ -8341,6 +9021,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 65,
+   "card": null,
    "media": [],
    "number": 28,
    "number_inferred": false
@@ -8359,6 +9040,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 74,
+   "card": null,
    "media": [],
    "number": 27,
    "number_inferred": false
@@ -8377,6 +9059,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 71,
+   "card": null,
    "media": [],
    "number": 26,
    "number_inferred": false
@@ -8395,6 +9078,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 55,
+   "card": null,
    "media": [],
    "number": 25,
    "number_inferred": false
@@ -8413,6 +9097,7 @@
    "replies": 2,
    "boosts": 2,
    "favs": 55,
+   "card": null,
    "media": [],
    "number": 24,
    "number_inferred": false
@@ -8431,6 +9116,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 58,
+   "card": null,
    "media": [],
    "number": 23,
    "number_inferred": false
@@ -8449,6 +9135,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 62,
+   "card": null,
    "media": [],
    "number": 22,
    "number_inferred": false
@@ -8467,6 +9154,7 @@
    "replies": 2,
    "boosts": 6,
    "favs": 78,
+   "card": null,
    "media": [],
    "number": 21,
    "number_inferred": false
@@ -8485,6 +9173,7 @@
    "replies": 2,
    "boosts": 5,
    "favs": 68,
+   "card": null,
    "media": [],
    "number": 20,
    "number_inferred": false
@@ -8503,6 +9192,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 66,
+   "card": null,
    "media": [],
    "number": 19,
    "number_inferred": false
@@ -8521,6 +9211,7 @@
    "replies": 2,
    "boosts": 0,
    "favs": 68,
+   "card": null,
    "media": [],
    "number": 18,
    "number_inferred": false
@@ -8539,6 +9230,7 @@
    "replies": 1,
    "boosts": 0,
    "favs": 75,
+   "card": null,
    "media": [],
    "number": 17,
    "number_inferred": true
@@ -8557,6 +9249,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 75,
+   "card": null,
    "media": [],
    "number": 16,
    "number_inferred": false
@@ -8575,6 +9268,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 81,
+   "card": null,
    "media": [],
    "number": 15,
    "number_inferred": false
@@ -8593,6 +9287,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 67,
+   "card": null,
    "media": [],
    "number": 14,
    "number_inferred": false
@@ -8611,6 +9306,7 @@
    "replies": 1,
    "boosts": 1,
    "favs": 72,
+   "card": null,
    "media": [],
    "number": 13,
    "number_inferred": false
@@ -8629,6 +9325,7 @@
    "replies": 1,
    "boosts": 2,
    "favs": 69,
+   "card": null,
    "media": [],
    "number": 12,
    "number_inferred": false
@@ -8647,6 +9344,7 @@
    "replies": 1,
    "boosts": 6,
    "favs": 91,
+   "card": null,
    "media": [],
    "number": 11,
    "number_inferred": false
@@ -8665,6 +9363,7 @@
    "replies": 3,
    "boosts": 7,
    "favs": 94,
+   "card": null,
    "media": [],
    "number": 10,
    "number_inferred": false
@@ -8683,6 +9382,7 @@
    "replies": 1,
    "boosts": 5,
    "favs": 91,
+   "card": null,
    "media": [],
    "number": 9,
    "number_inferred": false
@@ -8701,6 +9401,7 @@
    "replies": 1,
    "boosts": 8,
    "favs": 109,
+   "card": null,
    "media": [],
    "number": 8,
    "number_inferred": false
@@ -8719,6 +9420,7 @@
    "replies": 2,
    "boosts": 6,
    "favs": 117,
+   "card": null,
    "media": [],
    "number": 7,
    "number_inferred": false
@@ -8737,6 +9439,7 @@
    "replies": 1,
    "boosts": 3,
    "favs": 108,
+   "card": null,
    "media": [],
    "number": 6,
    "number_inferred": false
@@ -8755,6 +9458,7 @@
    "replies": 2,
    "boosts": 12,
    "favs": 149,
+   "card": null,
    "media": [],
    "number": 5,
    "number_inferred": false
@@ -8773,6 +9477,7 @@
    "replies": 2,
    "boosts": 8,
    "favs": 126,
+   "card": null,
    "media": [],
    "number": 4,
    "number_inferred": false
@@ -8791,6 +9496,7 @@
    "replies": 4,
    "boosts": 21,
    "favs": 159,
+   "card": null,
    "media": [],
    "number": 3,
    "number_inferred": true
@@ -8809,6 +9515,7 @@
    "replies": 3,
    "boosts": 14,
    "favs": 165,
+   "card": null,
    "media": [],
    "number": 2,
    "number_inferred": true
@@ -8827,6 +9534,7 @@
    "replies": 4,
    "boosts": 15,
    "favs": 185,
+   "card": null,
    "media": [],
    "number": 1,
    "number_inferred": true
@@ -8845,6 +9553,7 @@
    "replies": 17,
    "boosts": 217,
    "favs": 1009,
+   "card": null,
    "media": [],
    "number": null,
    "number_inferred": false

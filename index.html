@@ -105,6 +105,22 @@
   .media a.video::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center;
                           font-size: 40px; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 
+  /* ---------- Link previews ---------- */
+  .lcard { display: flex; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+           color: var(--ink); text-decoration: none; background: var(--surface); }
+  .lcard:hover { background: var(--surface-2); }
+  .lcard img { flex: 0 0 auto; width: 112px; min-height: 112px; object-fit: cover; background: var(--line); display: block; }
+  .lc-text { padding: 10px 12px; min-width: 0; display: flex; flex-direction: column; gap: 2px; justify-content: center; }
+  .lc-provider { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lc-title { font-weight: 700; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .lc-desc { font-size: 14px; color: var(--muted); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  /* Bluesky: big picture on top, then title, description and a ruled-off domain */
+  body[data-theme=bluesky] .lcard { flex-direction: column; border-radius: 12px; }
+  body[data-theme=bluesky] .lcard img { width: 100%; min-height: 0; aspect-ratio: 1.91 / 1; }
+  body[data-theme=bluesky] .lc-text { padding: 10px 12px 0; }
+  body[data-theme=bluesky] .lc-provider { order: 3; border-top: 1px solid var(--line); margin: 8px -12px 0; padding: 8px 12px; }
+  @media (max-width: 520px) { .lcard img { width: 88px; min-height: 88px; } }
+
   .actions { display: flex; gap: 28px; margin-top: 10px; color: var(--muted); font-size: 13px; }
   .actions span { display: inline-flex; gap: 6px; align-items: center; }
   .actions svg { width: 17px; height: 17px; }
@@ -220,7 +236,6 @@
   <input type="search" id="q" placeholder="Search, or #123 for a fact number…" autocomplete="off">
   <select id="year" autocomplete="off"><option value="">All years</option></select>
   <select id="sort" autocomplete="off"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
-  <label class="chk"><input type="checkbox" id="hasMedia" autocomplete="off"> With images</label>
   <label class="chk" id="repliesOpt"><input type="checkbox" id="showReplies" autocomplete="off"> Show replies</label>
   <button class="btn primary" id="random" title="Show a random post (shortcut: r)">🎲 Random fact</button>
   <div id="count"></div>
@@ -352,6 +367,22 @@ function render(p, terms) {
     b.append(grid);
   }
 
+  let card = null;
+  if (p.card && /^https?:\/\//.test(p.card.url)) {
+    const c = p.card;
+    card = el("a", "lcard" + (c.image ? "" : " noimg")); card.href = c.url; card.target = "_blank"; card.rel = "noopener";
+    if (c.image) {
+      const im = el("img"); im.loading = "lazy"; im.alt = ""; im.src = c.image_local ? "data/" + c.image_local : c.image;
+      if (c.image_local) im.onerror = () => { im.onerror = null; im.src = c.image; };
+      card.append(im);
+    }
+    const tx = el("div", "lc-text");
+    tx.append(el("div", "lc-provider", c.provider || new URL(c.url).hostname));
+    if (c.title) tx.append(el("div", "lc-title", c.title));
+    if (c.description) tx.append(el("div", "lc-desc", c.description));
+    card.append(tx); b.append(card);
+  }
+
   const acts = el("div", "actions");
   const stat = (cls, icon, n, label) => {
     const s = el("span", cls); s.title = `${n} ${label}`;
@@ -363,6 +394,7 @@ function render(p, terms) {
   b.append(acts);
   a.append(b);
   highlight(body, terms);
+  if (card) highlight(card, terms);
   return a;
 }
 
@@ -388,8 +420,8 @@ const isReply = (p, meta = META) => !!p.in_reply_to_id && meta.platform !== "blu
 const tabCount = k => DATA[k].meta.platform === "bluesky" ? DATA[k].posts.filter(p => p.number).length : DATA[k].posts.length;
 
 function apply() {
-  const t = terms(), y = $("#year").value, withMedia = $("#hasMedia").checked, replies = $("#showReplies").checked;
-  view = ALL.filter(p => (!y || p.created_at.startsWith(y)) && (!withMedia || p.media.length) && (replies || !isReply(p)) && matches(p, t));
+  const t = terms(), y = $("#year").value, replies = $("#showReplies").checked;
+  view = ALL.filter(p => (!y || p.created_at.startsWith(y)) && (replies || !isReply(p)) && matches(p, t));
   if ($("#sort").value === "old") view.reverse();
   $("#list").replaceChildren(); shown = 0; more();
   $("#count").textContent = `${view.length} of ${ALL.length} posts`;
@@ -453,7 +485,7 @@ function renderIntro() {
   const box = $("#intro");
   box.hidden = META.platform !== "mastodon" || !ALL.length;
   if (box.hidden) return;
-  const facts = ALL.filter(p => !isReply(p));            // replies to other people aren't facts
+  const facts = ALL;                                     // every post, replies included
   const first = Math.min(...facts.map(p => +new Date(p.created_at)));
   const days = (Date.now() - first) / DAY;              // first post to today
   $("#everyDays").textContent = (days / facts.length).toLocaleString(undefined, { maximumFractionDigits: 1 });
@@ -574,7 +606,7 @@ window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTi
 
 let deb;
 $("#q").oninput = () => { clearTimeout(deb); deb = setTimeout(apply, 150); };
-$("#year").onchange = $("#sort").onchange = $("#hasMedia").onchange = $("#showReplies").onchange = apply;
+$("#year").onchange = $("#sort").onchange = $("#showReplies").onchange = apply;
 $("#more").onclick = more;
 $("#random").onclick = random;
 document.addEventListener("keydown", e => {
@@ -586,14 +618,15 @@ new IntersectionObserver(es => { if (es[0].isIntersecting && !$("#more").hidden 
 
 function prep(d) {
   for (const p of d.posts)
-    p._text = (textOf(p.content) + " " + p.spoiler_text + " " + p.media.map(m => m.description).join(" ")).toLowerCase();
+    p._text = (textOf(p.content) + " " + p.spoiler_text + " " + p.media.map(m => m.description).join(" ") +
+              (p.card ? " " + p.card.title + " " + p.card.description : "")).toLowerCase();
   return d;
 }
 
 function show(src, keepFilters) {
   CUR = src; META = DATA[src].meta; ALL = DATA[src].posts;
   $("#sort").value = DEFAULT_SORT[src] || "new";
-  if (!keepFilters) $("#hasMedia").checked = $("#showReplies").checked = false;  // Firefox restores form state on reload
+  if (!keepFilters) $("#showReplies").checked = false;  // Firefox restores form state on reload
   document.body.dataset.theme = src;
   $("#repliesOpt").hidden = !ALL.some(isReply);
   for (const b of document.querySelectorAll("#tabs button")) b.setAttribute("aria-selected", b.dataset.src === src);
