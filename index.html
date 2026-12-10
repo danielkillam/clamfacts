@@ -435,8 +435,9 @@ function debtModel() {
   const undated = Math.max(0, P.likes - dated);
   likes[0] += undated;                                // likes with no date: count them on day one
   for (const [k, v] of Object.entries(P.likes_daily || {})) likes[idx(parseDay(k))] += v;
-  for (const p of ALL) if (p.number) { const i = idx(midnight(new Date(p.created_at))); facts[i] = Math.max(facts[i], p.number); }
-  for (let i = 1; i < n; i++) { likes[i] += likes[i - 1]; facts[i] = Math.max(facts[i], facts[i - 1]); }
+  // count fact posts (any post with a number), not the highest number: labels sometimes repeat
+  for (const p of ALL) if (p.number) facts[idx(midnight(new Date(p.created_at)))]++;
+  for (let i = 1; i < n; i++) { likes[i] += likes[i - 1]; facts[i] += facts[i - 1]; }
   const w = Math.min(RATE_WINDOW_DAYS, n - 1) || 1;
   const likeRate = (likes[n - 1] - likes[Math.max(0, n - 1 - w)]) / w;
   const factRate = (facts[n - 1] - facts[Math.max(0, n - 1 - w)]) / w;
@@ -604,7 +605,7 @@ function show(src, keepFilters) {
   const sub = $("#sub"); sub.replaceChildren();
   const prof = el("a", null, handle()); prof.href = META.profile_url || "#"; prof.target = "_blank"; prof.rel = "noopener";
   if (META.platform === "bluesky") {
-    const top = Math.max(0, ...ALL.map(p => p.number || 0));
+    const top = ALL.filter(p => p.number).length;   // facts shared, counted (written labels repeat a few times)
     const th = el("a", null, `#${META.tag} thread`); th.href = META.thread_url; th.target = "_blank"; th.rel = "noopener";
     sub.append(prof, ` · ${top} facts in one `, th);
   } else {
