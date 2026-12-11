@@ -7,7 +7,7 @@
   "pledge": {
    "post_id": "3lujk75aaqc2f",
    "created_at": "2025-07-22T03:18:01.742Z",
-   "likes": 1009,
+   "likes": 1010,
    "likes_daily": {
     "2025-07-22": 39,
     "2025-07-23": 45,
@@ -106,7 +106,8 @@
     "2026-10-23": 1,
     "2026-11-30": 1,
     "2026-12-04": 2,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-10": 1
    }
   },
   "platform": "bluesky",
@@ -115,9 +116,28 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-10T14:17:02Z"
+  "synced_at": "2026-12-11T14:17:02Z"
  },
  "posts": [
+  {
+   "id": "3n4dmclq4pc26",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4dmclq4pc26",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n4dmclq4pc26",
+   "created_at": "2026-12-10T19:27:31.769Z",
+   "edited_at": null,
+   "content": "<p>You might know that shipworms eat wood, like termites of the sea. But they also will happily eat many cellulose-based substances, like the sheathing used in early transatlantic cables, which was discovered the hard way! (397) <a href=\"https://atlantic-cable.com/Article/Clifford/teredo.htm\">atlantic-cable.com/Article/Clif...</a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n46cnvosc22b",
+   "tags": [],
+   "replies": 0,
+   "boosts": 3,
+   "favs": 6,
+   "card": null,
+   "media": [],
+   "number": 397,
+   "number_inferred": false
+  },
   {
    "id": "3n46cnvosc22b",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n46cnvosc22b",
@@ -129,9 +149,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n44fcwkss22b",
    "tags": [],
-   "replies": 0,
+   "replies": 1,
    "boosts": 1,
-   "favs": 5,
+   "favs": 7,
    "card": null,
    "media": [
     {
@@ -9552,7 +9572,7 @@
    "tags": [],
    "replies": 17,
    "boosts": 217,
-   "favs": 1009,
+   "favs": 1010,
    "card": null,
    "media": [],
    "number": null,
