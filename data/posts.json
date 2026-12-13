@@ -10,7 +10,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-12T14:17:02Z"
+  "synced_at": "2026-12-13T14:17:01Z"
  },
  "posts": [
   {
@@ -539,7 +539,7 @@
     "clamfacts"
    ],
    "replies": 0,
-   "boosts": 13,
+   "boosts": 12,
    "favs": 15,
    "card": null,
    "media": []
@@ -552,12 +552,12 @@
    "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@GPJohnston\" class=\"u-url mention\">@<span>GPJohnston</span></a></span> yes, a very interesting behavior, since they seem to learn from other gulls how to do it, and also get better at it through time because they have to balance dropping it from a high enough height to break the shell while also reducing the risk of another gull stealing the clam! <a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a></p>",
    "spoiler_text": "",
    "visibility": "public",
-   "in_reply_to_id": "117429615279928886",
+   "in_reply_to_id": null,
    "in_reply_to_account_id": "109501458490006651",
    "tags": [
     "clamfacts"
    ],
-   "replies": 1,
+   "replies": 0,
    "boosts": 2,
    "favs": 6,
    "card": null,
@@ -576,7 +576,7 @@
    "tags": [
     "clamfacts"
    ],
-   "replies": 6,
+   "replies": 5,
    "boosts": 50,
    "favs": 84,
    "card": null,
