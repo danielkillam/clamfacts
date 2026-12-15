@@ -116,9 +116,36 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-14T14:17:01Z"
+  "synced_at": "2026-12-15T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n4necoj3cc2c",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4necoj3cc2c",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n4necoj3cc2c",
+   "created_at": "2026-12-14T16:31:02.131Z",
+   "edited_at": null,
+   "content": "<p>Warning: snail fact incoming!</p><p>Carrier snails cement bits of debris to their shells. The Caribbean species Onustus caribaeus selects only bivalve shells it finds to attach to itself. Same, carrier snail, same. (399)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n4j5zpamjk2x",
+   "tags": [],
+   "replies": 1,
+   "boosts": 2,
+   "favs": 11,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicxb7yrqkvjth233j2uhnjax3itreulczf3qharweshpr7sgovwyu",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicxb7yrqkvjth233j2uhnjax3itreulczf3qharweshpr7sgovwyu",
+     "description": "Onustus caribaeus from the top down. A bunch of small bivalve shells are attached to its margins",
+     "local": "media/3n4necoj3cc2c_0.bin"
+    }
+   ],
+   "number": 399,
+   "number_inferred": false
+  },
   {
    "id": "3n4j5zpamjk2x",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4j5zpamjk2x",
@@ -130,9 +157,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n4dmclq4pc26",
    "tags": [],
-   "replies": 1,
-   "boosts": 4,
-   "favs": 7,
+   "replies": 2,
+   "boosts": 6,
+   "favs": 15,
    "card": null,
    "media": [
     {
@@ -159,7 +186,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 3,
-   "favs": 7,
+   "favs": 8,
    "card": null,
    "media": [],
    "number": 397,
@@ -178,7 +205,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 1,
-   "favs": 7,
+   "favs": 8,
    "card": null,
    "media": [
     {
@@ -205,7 +232,7 @@
    "tags": [],
    "replies": 2,
    "boosts": 2,
-   "favs": 10,
+   "favs": 11,
    "card": null,
    "media": [
     {
@@ -292,7 +319,7 @@
    "tags": [],
    "replies": 2,
    "boosts": 4,
-   "favs": 10,
+   "favs": 11,
    "card": {
     "url": "https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo",
     "title": "Divariscintilla yoyo",
@@ -318,7 +345,7 @@
    "tags": [],
    "replies": 2,
    "boosts": 0,
-   "favs": 6,
+   "favs": 7,
    "card": {
     "url": "https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt",
     "title": "Mantis Shrimp Destroys Clam",
@@ -344,7 +371,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 1,
-   "favs": 6,
+   "favs": 7,
    "card": {
     "url": "https://zookeys.pensoft.net/article/204489/",
     "title": "Life in a sea urchin esophagus: a new endosymbiotic bivalve (Galeommatida, Galeommatoidea) from abyssal depths off southern Australia",
@@ -370,7 +397,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 1,
-   "favs": 9,
+   "favs": 10,
    "card": null,
    "media": [],
    "number": 388,
@@ -389,7 +416,7 @@
    "tags": [],
    "replies": 1,
    "boosts": 2,
-   "favs": 7,
+   "favs": 8,
    "card": {
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ddi.13501",
     "title": "Economic costs of invasive bivalves in freshwater ecosystems",
@@ -3665,7 +3692,7 @@
    "in_reply_to_id": "3lzf5omyge22r",
    "tags": [],
    "replies": 1,
-   "boosts": 13,
+   "boosts": 14,
    "favs": 41,
    "card": null,
    "media": [

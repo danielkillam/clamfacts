@@ -10,9 +10,37 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-14T14:17:01Z"
+  "synced_at": "2026-12-15T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "117785649020319812",
+   "url": "https://scicomm.xyz/@dantheclamman/117785649020319812",
+   "created_at": "2026-12-14T16:39:32.993Z",
+   "edited_at": null,
+   "content": "<p>Warning: <a href=\"https://scicomm.xyz/tags/snailFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>snailFacts</span></a> incoming!</p><p>Carrier snails cement bits of debris to their shells. A new study discusses the Caribbean species Onustus caribaeus, which selects only bivalve shells it finds to attach to itself. Same, carrier snail, same.</p><p><a href=\"https://royalsocietypublishing.org/rsbl/article/22/12/20260637/484531/Carrier-snails-actively-select-objects-to-modify\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">royalsocietypublishing.org/rsb</span><span class=\"invisible\">l/article/22/12/20260637/484531/Carrier-snails-actively-select-objects-to-modify</span></a></p><p><a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "tags": [
+    "snailfacts",
+    "clamfacts"
+   ],
+   "replies": 6,
+   "boosts": 33,
+   "favs": 63,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/785/638/830/789/653/original/e434ef78b3d75a47.png",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/785/638/830/789/653/small/e434ef78b3d75a47.png",
+     "description": "Onustus caribaeus from the top down. It is a chalky white pointed spired snail shell. A bunch of small bivalve shells are attached to its margins",
+     "local": "media/117785649020319812_0.png"
+    }
+   ]
+  },
   {
    "id": "117747449269847718",
    "url": "https://scicomm.xyz/@dantheclamman/117747449269847718",
@@ -54,7 +82,7 @@
     "clamfacts"
    ],
    "replies": 2,
-   "boosts": 13,
+   "boosts": 12,
    "favs": 24,
    "card": null,
    "media": [
@@ -80,9 +108,9 @@
    "tags": [
     "clamfacts"
    ],
-   "replies": 13,
+   "replies": 12,
    "boosts": 53,
-   "favs": 93,
+   "favs": 94,
    "card": null,
    "media": [
     {
@@ -212,7 +240,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 14,
+   "boosts": 13,
    "favs": 35,
    "card": null,
    "media": []
@@ -2689,7 +2717,7 @@
     "clamfacts"
    ],
    "replies": 21,
-   "boosts": 166,
+   "boosts": 165,
    "favs": 328,
    "card": null,
    "media": []
@@ -2870,7 +2898,7 @@
    ],
    "replies": 2,
    "boosts": 59,
-   "favs": 139,
+   "favs": 138,
    "card": null,
    "media": []
   },
