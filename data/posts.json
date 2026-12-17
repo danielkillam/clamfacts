@@ -10,9 +10,36 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-16T14:17:01Z"
+  "synced_at": "2026-12-17T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "117796931305089876",
+   "url": "https://scicomm.xyz/@dantheclamman/117796931305089876",
+   "created_at": "2026-12-16T16:28:46.998Z",
+   "edited_at": "2026-12-16T16:32:11.672Z",
+   "content": "<p>The ocean quahog, Arctica islandica, can live for over 500 years. This has made them a model species in studies of aging. A classic study showed the membrane lipids of mitochondria and cells in their gills are less vulnerable to oxidation! This oxidative process is one of the factors associated with aging across animals. <a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "tags": [
+    "clamfacts"
+   ],
+   "replies": 1,
+   "boosts": 15,
+   "favs": 26,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/796/927/125/033/540/original/e3d53e369fdc3998.jpg",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/796/927/125/033/540/small/e3d53e369fdc3998.jpg",
+     "description": "Photo of my hand at a beach in Maine holding an A. islandica shell I found. This one was not 500 years but was likely decades old when it died. It has a shaggy brown periostracum, peeling near the hinge, and pure white shell material. Some growth lines are visible on the shell surface",
+     "local": "media/117796931305089876_0.jpg"
+    }
+   ]
+  },
   {
    "id": "117785649020319812",
    "url": "https://scicomm.xyz/@dantheclamman/117785649020319812",
@@ -28,8 +55,8 @@
     "clamfacts"
    ],
    "replies": 6,
-   "boosts": 37,
-   "favs": 72,
+   "boosts": 38,
+   "favs": 73,
    "card": null,
    "media": [
     {

@@ -16,7 +16,7 @@
     "2025-07-26": 2,
     "2025-07-27": 1,
     "2025-07-28": 58,
-    "2025-07-29": 33,
+    "2025-07-29": 32,
     "2025-07-31": 18,
     "2025-08-01": 1,
     "2025-08-03": 2,
@@ -116,9 +116,36 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-16T14:17:01Z"
+  "synced_at": "2026-12-17T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n4sewsintk2i",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4sewsintk2i",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n4sewsintk2i",
+   "created_at": "2026-12-16T16:25:36.089Z",
+   "edited_at": null,
+   "content": "<p>FACT #400! </p><p>The ocean quahog, Arctica islandica, can live for over 500 years. This has made them a model species in studies of aging. A classic study showed the membrane lipids of the mitochondria and other cells in their gills are less vulnerable to oxidation! (400)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n4necoj3cc2c",
+   "tags": [],
+   "replies": 2,
+   "boosts": 1,
+   "favs": 8,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigyjeded2dthlls624yfqsqy6cx6uxzsavlizvwfjbnp2igziuj3e",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreigyjeded2dthlls624yfqsqy6cx6uxzsavlizvwfjbnp2igziuj3e",
+     "description": "Photo of me at a beach in Maine holding an A. islandica shell. This one was not likely 500 years but was likely decades old when it died. It has a shaggy brown periostracum, peeling near the hinge, and pure white shell material. Some growth lines are visible on the shell surface ",
+     "local": "media/3n4sewsintk2i_0.bin"
+    }
+   ],
+   "number": 400,
+   "number_inferred": false
+  },
   {
    "id": "3n4necoj3cc2c",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4necoj3cc2c",
@@ -130,9 +157,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n4j5zpamjk2x",
    "tags": [],
-   "replies": 1,
+   "replies": 2,
    "boosts": 2,
-   "favs": 11,
+   "favs": 14,
    "card": null,
    "media": [
     {
