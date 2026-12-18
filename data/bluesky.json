@@ -16,7 +16,7 @@
     "2025-07-26": 2,
     "2025-07-27": 1,
     "2025-07-28": 58,
-    "2025-07-29": 32,
+    "2025-07-29": 33,
     "2025-07-31": 18,
     "2025-08-01": 1,
     "2025-08-03": 2,
@@ -116,9 +116,43 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-17T14:17:01Z"
+  "synced_at": "2026-12-18T14:17:02Z"
  },
  "posts": [
+  {
+   "id": "3n4velumw2s2v",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4velumw2s2v",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n4velumw2s2v",
+   "created_at": "2026-12-17T20:57:28.443Z",
+   "edited_at": null,
+   "content": "<p>Walruses are relentless predators of clams like Mya truncata, eating 6-9 clams per minute. They sometimes don't eat the whole clam, but just the siphons and feet. Sadly, a study confirmed most clams die afterwards and can't regenerate their siphons. <a href=\"https://doi.org/10.1016/j.jembe.2005.12.043\">doi.org/10.1016/j.je...</a> (401)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n4sewsintk2i",
+   "tags": [],
+   "replies": 1,
+   "boosts": 1,
+   "favs": 3,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreif3odhss3h2bzy24ugzanshfnx7hs4mpoa6zi5t54gambrsk5geei",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreif3odhss3h2bzy24ugzanshfnx7hs4mpoa6zi5t54gambrsk5geei",
+     "description": "Photo of the stomach contents of a walrus. It's a bunch of dismembered clam siphons and feet. There is a debate about whether this is a result of the other tissues just being digested faster, I am not a walrologist and can't comment!",
+     "local": "media/3n4velumw2s2v_0.bin"
+    },
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreifrlicuk7kqptfystqyapibkhid44wl7yk65gd65hr3lxpi2qsu2m",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreifrlicuk7kqptfystqyapibkhid44wl7yk65gd65hr3lxpi2qsu2m",
+     "description": "Painting by Robert Hynes of walruses diving and rooting around for clams",
+     "local": "media/3n4velumw2s2v_1.bin"
+    }
+   ],
+   "number": 401,
+   "number_inferred": false
+  },
   {
    "id": "3n4sewsintk2i",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n4sewsintk2i",
@@ -130,9 +164,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n4necoj3cc2c",
    "tags": [],
-   "replies": 2,
+   "replies": 3,
    "boosts": 1,
-   "favs": 8,
+   "favs": 11,
    "card": null,
    "media": [
     {
@@ -185,8 +219,8 @@
    "in_reply_to_id": "3n4dmclq4pc26",
    "tags": [],
    "replies": 2,
-   "boosts": 6,
-   "favs": 15,
+   "boosts": 7,
+   "favs": 18,
    "card": null,
    "media": [
     {
@@ -4210,8 +4244,8 @@
    "in_reply_to_id": "3lylcp3cmvk2o",
    "tags": [],
    "replies": 1,
-   "boosts": 1,
-   "favs": 14,
+   "boosts": 2,
+   "favs": 16,
    "card": null,
    "media": [],
    "number": 246,

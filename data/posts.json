@@ -10,9 +10,69 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-17T14:17:01Z"
+  "synced_at": "2026-12-18T14:17:02Z"
  },
  "posts": [
+  {
+   "id": "117803678961675040",
+   "url": "https://scicomm.xyz/@dantheclamman/117803678961675040",
+   "created_at": "2026-12-17T21:04:48.065Z",
+   "edited_at": null,
+   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://cosocial.ca/@johnefrancis\" class=\"u-url mention\">@<span>johnefrancis</span></a></span> they hold the clam in their lips and suck it out! <a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a> <a href=\"https://youtu.be/y0WZSBlCcVA?is=iMCNgLi2LYquxjzq\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">youtu.be/y0WZSBlCcVA?is=iMCNgL</span><span class=\"invisible\">i2LYquxjzq</span></a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "117803671304815280",
+   "in_reply_to_account_id": "113561732387627797",
+   "tags": [
+    "clamfacts"
+   ],
+   "replies": 0,
+   "boosts": 1,
+   "favs": 3,
+   "card": {
+    "url": "https://youtu.be/y0WZSBlCcVA?is=iMCNgLi2LYquxjzq",
+    "title": "How Walruses Really Eat Clams",
+    "description": "",
+    "provider": "YouTube",
+    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/361/838/original/64df35e98cafd46c.jpg",
+    "image_local": "media/117803678961675040_card.jpg"
+   },
+   "media": []
+  },
+  {
+   "id": "117803666300992116",
+   "url": "https://scicomm.xyz/@dantheclamman/117803666300992116",
+   "created_at": "2026-12-17T21:01:34.879Z",
+   "edited_at": null,
+   "content": "<p>Walruses are relentless predators of clams like Mya truncata, eating 6-9 clams per minute. They sometimes don&#39;t eat the whole clam, but just the siphons and feet, as indicated by their stomach contents. There is a debate in the walrology (?) community about whether this is just a function of them digesting the rest of the clams more quickly. Sadly, a study confirmed most clams die afterwards and can&#39;t regenerate their siphons. <a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "tags": [
+    "clamfacts"
+   ],
+   "replies": 5,
+   "boosts": 16,
+   "favs": 21,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/803/663/470/975/250/original/cf48146b12859c22.jpg",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/803/663/470/975/250/small/cf48146b12859c22.jpg",
+     "description": "Photo of the stomach contents of a walrus. It's a bunch of dismembered clam siphons and feet. There is a debate about whether this is a result of the other tissues just being digested faster, I am not a walrologist and can't comment!",
+     "local": "media/117803666300992116_0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/803/663/578/684/384/original/ab4e9d112f92f0a6.jpg",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/803/663/578/684/384/small/ab4e9d112f92f0a6.jpg",
+     "description": "Painting by Robert Hynes of walruses diving and rooting around for clams",
+     "local": "media/117803666300992116_1.jpg"
+    }
+   ]
+  },
   {
    "id": "117796931305089876",
    "url": "https://scicomm.xyz/@dantheclamman/117796931305089876",
@@ -27,8 +87,8 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 15,
-   "favs": 26,
+   "boosts": 16,
+   "favs": 30,
    "card": null,
    "media": [
     {
@@ -136,8 +196,8 @@
     "clamfacts"
    ],
    "replies": 12,
-   "boosts": 53,
-   "favs": 94,
+   "boosts": 54,
+   "favs": 96,
    "card": null,
    "media": [
     {
@@ -164,7 +224,7 @@
    ],
    "replies": 3,
    "boosts": 10,
-   "favs": 21,
+   "favs": 22,
    "card": {
     "url": "https://youtu.be/T4HDA-Xecuk?is=0-pOqpDNk50oth8y",
     "title": "Jack Nicholson Tells Mike Nichols That... \"Even Oysters Have Enemies\"",
@@ -190,7 +250,7 @@
    ],
    "replies": 1,
    "boosts": 16,
-   "favs": 30,
+   "favs": 31,
    "card": {
     "url": "https://www.inaturalist.org/taxa/363659-Divariscintilla-yoyo",
     "title": "Divariscintilla yoyo",
@@ -216,7 +276,7 @@
    ],
    "replies": 3,
    "boosts": 53,
-   "favs": 62,
+   "favs": 63,
    "card": {
     "url": "https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt",
     "title": "Mantis Shrimp Destroys Clam",
@@ -267,7 +327,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 13,
+   "boosts": 14,
    "favs": 35,
    "card": null,
    "media": []
@@ -351,7 +411,7 @@
    ],
    "replies": 1,
    "boosts": 3,
-   "favs": 5,
+   "favs": 6,
    "card": null,
    "media": []
   },
@@ -5479,7 +5539,7 @@
    ],
    "replies": 2,
    "boosts": 37,
-   "favs": 68,
+   "favs": 69,
    "card": null,
    "media": []
   },
@@ -5628,7 +5688,7 @@
     "clamfacts"
    ],
    "replies": 12,
-   "boosts": 165,
+   "boosts": 164,
    "favs": 279,
    "card": null,
    "media": [
