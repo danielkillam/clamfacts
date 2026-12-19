@@ -10,7 +10,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-18T14:17:02Z"
+  "synced_at": "2026-12-19T14:17:02Z"
  },
  "posts": [
   {
@@ -26,9 +26,9 @@
    "tags": [
     "clamfacts"
    ],
-   "replies": 0,
-   "boosts": 1,
-   "favs": 3,
+   "replies": 1,
+   "boosts": 2,
+   "favs": 5,
    "card": {
     "url": "https://youtu.be/y0WZSBlCcVA?is=iMCNgLi2LYquxjzq",
     "title": "How Walruses Really Eat Clams",
@@ -53,7 +53,7 @@
     "clamfacts"
    ],
    "replies": 5,
-   "boosts": 16,
+   "boosts": 17,
    "favs": 21,
    "card": null,
    "media": [
@@ -87,8 +87,8 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 16,
-   "favs": 30,
+   "boosts": 19,
+   "favs": 32,
    "card": null,
    "media": [
     {
@@ -275,7 +275,7 @@
     "clamfacts"
    ],
    "replies": 3,
-   "boosts": 53,
+   "boosts": 50,
    "favs": 63,
    "card": {
     "url": "https://youtu.be/i-ahuZEvWH8?is=W15ATrOTzA3OUCJt",
@@ -629,7 +629,7 @@
     "clamfacts"
    ],
    "replies": 2,
-   "boosts": 13,
+   "boosts": 12,
    "favs": 36,
    "card": {
     "url": "https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW",
@@ -844,7 +844,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 10,
+   "boosts": 9,
    "favs": 19,
    "card": null,
    "media": []
@@ -863,8 +863,8 @@
     "clamfacts"
    ],
    "replies": 0,
-   "boosts": 81,
-   "favs": 168,
+   "boosts": 80,
+   "favs": 167,
    "card": null,
    "media": []
   },
@@ -1361,7 +1361,7 @@
    ],
    "replies": 7,
    "boosts": 107,
-   "favs": 173,
+   "favs": 172,
    "card": null,
    "media": [
     {
@@ -1827,7 +1827,7 @@
    ],
    "replies": 6,
    "boosts": 188,
-   "favs": 266,
+   "favs": 265,
    "card": {
     "url": "https://phys.org/news/2022-10-sea-soundscapes-summon-thousands-baby.html",
     "title": "Playing sea soundscapes can summon thousands of baby oysters, and help regrow oyster reefs",
@@ -3813,7 +3813,7 @@
    ],
    "replies": 4,
    "boosts": 28,
-   "favs": 83,
+   "favs": 82,
    "card": null,
    "media": []
   },
@@ -4112,7 +4112,7 @@
    ],
    "replies": 2,
    "boosts": 85,
-   "favs": 131,
+   "favs": 130,
    "card": null,
    "media": [
     {
