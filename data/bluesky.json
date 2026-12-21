@@ -16,7 +16,7 @@
     "2025-07-26": 2,
     "2025-07-27": 1,
     "2025-07-28": 58,
-    "2025-07-29": 33,
+    "2025-07-29": 32,
     "2025-07-31": 18,
     "2025-08-01": 1,
     "2025-08-03": 2,
@@ -117,9 +117,43 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-20T14:17:01Z"
+  "synced_at": "2026-12-21T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n54l45avoc2h",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n54l45avoc2h",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n54l45avoc2h",
+   "created_at": "2026-12-20T17:42:34.979Z",
+   "edited_at": null,
+   "content": "<p>🎵See a hole in a rock<br>At the beach on a walk<br>That's a pholad🎶</p><p>Pholad clam borings, from modern rock and from the Pennsylvanian period, ~320 million years ago. Gastrochaenolites is a trace fossil associated with boring bivalves. Clams have been drilling into rocks for a long time! (403)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n52knwxf7s2h",
+   "tags": [],
+   "replies": 2,
+   "boosts": 3,
+   "favs": 11,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreididvtaxbo2zifisqp3rjf2xi4xd5mxh4cyom6iyustiatnqhkdaq",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreididvtaxbo2zifisqp3rjf2xi4xd5mxh4cyom6iyustiatnqhkdaq",
+     "description": "Pic of modern pholad borings in a boulder, from Wikipedia",
+     "local": "media/3n54l45avoc2h_0.bin"
+    },
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiguhzinw6l5yeldowq2cgnvvhjoztktvq6oi2mvqafaf5i5lr2hhm",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiguhzinw6l5yeldowq2cgnvvhjoztktvq6oi2mvqafaf5i5lr2hhm",
+     "description": "Pic from Wilson and Palmer 2015 of a boulder from the Morrowan (Early Pennsylvanian period) full of round boreholes deposited ~320 million years ago",
+     "local": "media/3n54l45avoc2h_1.bin"
+    }
+   ],
+   "number": 403,
+   "number_inferred": false
+  },
   {
    "id": "3n52knwxf7s2h",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n52knwxf7s2h",
@@ -131,7 +165,7 @@
    "visibility": "public",
    "in_reply_to_id": "3n4velumw2s2v",
    "tags": [],
-   "replies": 0,
+   "replies": 1,
    "boosts": 0,
    "favs": 3,
    "card": null,

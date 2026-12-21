@@ -10,9 +10,43 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-20T14:17:01Z"
+  "synced_at": "2026-12-21T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "117819858285501494",
+   "url": "https://scicomm.xyz/@dantheclamman/117819858285501494",
+   "created_at": "2026-12-20T17:39:24.956Z",
+   "edited_at": null,
+   "content": "<p>🎵See a round hole in a rock<br />At the beach on a walk<br />That&#39;s a pholad🎶</p><p>Pholad clam borings, from a modern rock and from the Pennsylvanian period, ~320 million years ago. Gastrochaenolites is a common type of trace fossil associated with bivalves boring into rocks. Clams have been drilling into rocks for a long time! <a href=\"https://scicomm.xyz/tags/clamFacts\" class=\"mention hashtag\" rel=\"tag\">#<span>clamFacts</span></a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "tags": [
+    "clamfacts"
+   ],
+   "replies": 3,
+   "boosts": 32,
+   "favs": 46,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/819/838/058/241/223/original/772a97977006921c.jpg",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/819/838/058/241/223/small/772a97977006921c.jpg",
+     "description": "Pic of modern pholad borings in a boulder, from Wikipedia",
+     "local": "media/117819858285501494_0.jpg"
+    },
+    {
+     "type": "image",
+     "url": "https://media.scicomm.xyz/media_attachments/files/117/819/843/499/591/815/original/47dee34cd18ef03b.jpg",
+     "preview": "https://media.scicomm.xyz/media_attachments/files/117/819/843/499/591/815/small/47dee34cd18ef03b.jpg",
+     "description": "Pic from Wilson and Palmer 2015 of a boulder from the Morrowan (Early Pennsylvanian period) full of round boreholes deposited ~320 million years ago",
+     "local": "media/117819858285501494_1.jpg"
+    }
+   ]
+  },
   {
    "id": "117803678961675040",
    "url": "https://scicomm.xyz/@dantheclamman/117803678961675040",
@@ -88,7 +122,7 @@
    ],
    "replies": 1,
    "boosts": 19,
-   "favs": 32,
+   "favs": 33,
    "card": null,
    "media": [
     {
