@@ -16,7 +16,7 @@
     "2025-07-26": 2,
     "2025-07-27": 1,
     "2025-07-28": 58,
-    "2025-07-29": 32,
+    "2025-07-29": 33,
     "2025-07-31": 18,
     "2025-08-01": 1,
     "2025-08-03": 2,
@@ -117,7 +117,7 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-21T14:17:01Z"
+  "synced_at": "2026-12-22T14:17:01Z"
  },
  "posts": [
   {
@@ -133,7 +133,7 @@
    "tags": [],
    "replies": 2,
    "boosts": 3,
-   "favs": 11,
+   "favs": 12,
    "card": null,
    "media": [
     {
