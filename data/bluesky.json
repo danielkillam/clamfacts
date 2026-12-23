@@ -7,7 +7,7 @@
   "pledge": {
    "post_id": "3lujk75aaqc2f",
    "created_at": "2025-07-22T03:18:01.742Z",
-   "likes": 1010,
+   "likes": 1009,
    "likes_daily": {
     "2025-07-22": 38,
     "2025-07-23": 45,
@@ -117,9 +117,50 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-22T14:17:01Z"
+  "synced_at": "2026-12-23T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n5c4fznyqs2h",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n5c4fznyqs2h",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n5c4fznyqs2h",
+   "created_at": "2026-12-22T22:35:39.062Z",
+   "edited_at": null,
+   "content": "<p>Ho ho ho! What clams live at the North Pole? There are blunt gaper clams, wrinkled rock-borers, boreal astartes, and more! Many of these species are long lived like old St. Nick himself! They give the gift of nutrient cycling, but they honestly don't give a damn if you've been naughty or nice! (404)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n54l45avoc2h",
+   "tags": [],
+   "replies": 0,
+   "boosts": 2,
+   "favs": 8,
+   "card": null,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicbi3464t4httrjcpgqaacud5j2dwsawqq2qbcnztoruvmyqroydu",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicbi3464t4httrjcpgqaacud5j2dwsawqq2qbcnztoruvmyqroydu",
+     "description": "blunt gaper clam, Mya truncata. Its shell looks clipped at one end and it has a long siphon coming\n\nout",
+     "local": "media/3n5c4fznyqs2h_0.bin"
+    },
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreig7hqehdnyjpr5ppkzurb7a7kcizyuc2menbe7bkkm6rqucwpxkba",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreig7hqehdnyjpr5ppkzurb7a7kcizyuc2menbe7bkkm6rqucwpxkba",
+     "description": "Astarte borealis. It is a small brown clam with notable ridges aligning with growth lines",
+     "local": "media/3n5c4fznyqs2h_1.bin"
+    },
+    {
+     "type": "image",
+     "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicbhdscooljfjmsy62kgr2krmz6fxsi3vjoantukvbjerbyqtvmb4",
+     "preview": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreicbhdscooljfjmsy62kgr2krmz6fxsi3vjoantukvbjerbyqtvmb4",
+     "description": "A wrinkled rock borer, Hiatella arctica. It is small, the size of a pinky finger, with a reddish siphon and a peanut shaped shell",
+     "local": "media/3n5c4fznyqs2h_2.bin"
+    }
+   ],
+   "number": 404,
+   "number_inferred": false
+  },
   {
    "id": "3n54l45avoc2h",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n54l45avoc2h",
@@ -131,9 +172,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n52knwxf7s2h",
    "tags": [],
-   "replies": 2,
-   "boosts": 3,
-   "favs": 12,
+   "replies": 3,
+   "boosts": 5,
+   "favs": 17,
    "card": null,
    "media": [
     {
@@ -9740,8 +9781,8 @@
    "in_reply_to_id": null,
    "tags": [],
    "replies": 17,
-   "boosts": 218,
-   "favs": 1010,
+   "boosts": 217,
+   "favs": 1009,
    "card": null,
    "media": [],
    "number": null,
