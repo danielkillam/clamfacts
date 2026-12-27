@@ -7,10 +7,10 @@
   "pledge": {
    "post_id": "3lujk75aaqc2f",
    "created_at": "2025-07-22T03:18:01.742Z",
-   "likes": 1009,
+   "likes": 1008,
    "likes_daily": {
     "2025-07-22": 38,
-    "2025-07-23": 45,
+    "2025-07-23": 44,
     "2025-07-24": 334,
     "2025-07-25": 21,
     "2025-07-26": 2,
@@ -117,7 +117,7 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-26T14:17:01Z"
+  "synced_at": "2026-12-27T14:17:01Z"
  },
  "posts": [
   {
@@ -3288,7 +3288,7 @@
    "tags": [],
    "replies": 2,
    "boosts": 13,
-   "favs": 50,
+   "favs": 49,
    "card": {
     "url": "https://youtu.be/vGX3FA_rQq4?si=u0tkcF8HkAxhNy6a&t=174",
     "title": "The fascinating secret lives of giant clams | Mei Lin Neo",
@@ -9782,7 +9782,7 @@
    "tags": [],
    "replies": 17,
    "boosts": 217,
-   "favs": 1009,
+   "favs": 1008,
    "card": null,
    "media": [],
    "number": null,
