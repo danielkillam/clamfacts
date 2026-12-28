@@ -117,9 +117,28 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-27T14:17:01Z"
+  "synced_at": "2026-12-28T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n5o3ppixhs2t",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n5o3ppixhs2t",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n5o3ppixhs2t",
+   "created_at": "2026-12-27T16:55:07.075Z",
+   "edited_at": null,
+   "content": "<p>The study of growth lines in shells is called sclerochronology (\"hard time\"). Clams often make a dark line when they shut down growth, which for most species happens in the winter. So clams are literally ringing in the new year as we speak! (405)</p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n5c4fznyqs2h",
+   "tags": [],
+   "replies": 0,
+   "boosts": 3,
+   "favs": 7,
+   "card": null,
+   "media": [],
+   "number": 405,
+   "number_inferred": false
+  },
   {
    "id": "3n5c4fznyqs2h",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n5c4fznyqs2h",
@@ -131,9 +150,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n54l45avoc2h",
    "tags": [],
-   "replies": 0,
-   "boosts": 2,
-   "favs": 8,
+   "replies": 2,
+   "boosts": 6,
+   "favs": 17,
    "card": null,
    "media": [
     {
