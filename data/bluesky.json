@@ -7,7 +7,7 @@
   "pledge": {
    "post_id": "3lujk75aaqc2f",
    "created_at": "2025-07-22T03:18:01.742Z",
-   "likes": 1008,
+   "likes": 1009,
    "likes_daily": {
     "2025-07-22": 38,
     "2025-07-23": 44,
@@ -108,7 +108,8 @@
     "2026-12-04": 2,
     "2026-12-07": 1,
     "2026-12-10": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-30": 1
    }
   },
   "platform": "bluesky",
@@ -117,9 +118,35 @@
   "tag": "clamFacts",
   "thread_url": "https://bsky.app/profile/dantheclamman.blog/post/3lujk75aaqc2f",
   "title": "clamFacts thread",
-  "synced_at": "2026-12-29T14:17:01Z"
+  "synced_at": "2026-12-30T14:17:01Z"
  },
  "posts": [
+  {
+   "id": "3n5ucsc26zk2t",
+   "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n5ucsc26zk2t",
+   "url": "https://bsky.app/profile/dantheclamman.blog/post/3n5ucsc26zk2t",
+   "created_at": "2026-12-30T04:17:48.247Z",
+   "edited_at": null,
+   "content": "<p>We now have a new GENUS of North American freshwater mussel! The solstice creekmussel, Ligodonta obscura, is only found in a tiny 7 km stretch of one river in North Carolina. It's named for its reproductive time around the winter solstice (406) <a href=\"https://zookeys.pensoft.net/article/152952/\">zookeys.pensoft.net/article/1529...</a></p>",
+   "spoiler_text": "",
+   "visibility": "public",
+   "in_reply_to_id": "3n5o3ppixhs2t",
+   "tags": [],
+   "replies": 0,
+   "boosts": 1,
+   "favs": 5,
+   "card": {
+    "url": "https://zookeys.pensoft.net/article/152952/",
+    "title": "A new endemic freshwater mussel (Bivalvia, Unionidae) genus and species, Ligodonta obscura, from the Yadkin-Pee Dee River drainage in North Carolina, USA",
+    "description": "We describe a new genus and species of freshwater mussel, Ligodonta obscura gen. et sp. nov., using an integrative taxonomic approach consisting of morphological, genetic, biogeographic, and life hist...",
+    "provider": "zookeys.pensoft.net",
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdhzxsm3u6wbst5ayfrtxr2x/bafkreiedzcfsnp5idgc7h2nnpfwkslp2nexqnig5roqknzlkippeitltk4",
+    "image_local": "media/3n5ucsc26zk2t_card.jpg"
+   },
+   "media": [],
+   "number": 406,
+   "number_inferred": false
+  },
   {
    "id": "3n5o3ppixhs2t",
    "uri": "at://did:plc:cdhzxsm3u6wbst5ayfrtxr2x/app.bsky.feed.post/3n5o3ppixhs2t",
@@ -131,9 +158,9 @@
    "visibility": "public",
    "in_reply_to_id": "3n5c4fznyqs2h",
    "tags": [],
-   "replies": 0,
+   "replies": 2,
    "boosts": 3,
-   "favs": 7,
+   "favs": 10,
    "card": null,
    "media": [],
    "number": 405,
@@ -9800,8 +9827,8 @@
    "in_reply_to_id": null,
    "tags": [],
    "replies": 17,
-   "boosts": 217,
-   "favs": 1008,
+   "boosts": 216,
+   "favs": 1009,
    "card": null,
    "media": [],
    "number": null,
