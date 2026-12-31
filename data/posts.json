@@ -10,7 +10,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-30T14:17:01Z"
+  "synced_at": "2026-12-31T14:17:02Z"
  },
  "posts": [
   {
@@ -26,9 +26,9 @@
    "tags": [
     "clamfacts"
    ],
-   "replies": 0,
-   "boosts": 26,
-   "favs": 52,
+   "replies": 1,
+   "boosts": 32,
+   "favs": 62,
    "card": {
     "url": "https://zookeys.pensoft.net/article/152952/",
     "title": "A new endemic freshwater mussel (Bivalvia, Unionidae) genus and species, Ligodonta obscura, from the Yadkin-Pee Dee River drainage in North Carolina, USA",
@@ -54,7 +54,7 @@
    ],
    "replies": 1,
    "boosts": 88,
-   "favs": 119,
+   "favs": 120,
    "card": null,
    "media": []
   },
@@ -133,7 +133,7 @@
    ],
    "replies": 3,
    "boosts": 31,
-   "favs": 47,
+   "favs": 48,
    "card": null,
    "media": [
     {
@@ -226,7 +226,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 19,
+   "boosts": 16,
    "favs": 33,
    "card": null,
    "media": [
@@ -466,7 +466,7 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 14,
+   "boosts": 13,
    "favs": 35,
    "card": null,
    "media": []
@@ -485,7 +485,7 @@
     "clamfacts"
    ],
    "replies": 0,
-   "boosts": 15,
+   "boosts": 14,
    "favs": 22,
    "card": null,
    "media": []
