@@ -10,7 +10,7 @@
   "user": "dantheclamman",
   "tag": "clamFacts",
   "title": "#clamFacts",
-  "synced_at": "2026-12-31T14:17:02Z"
+  "synced_at": "2027-01-01T14:17:01Z"
  },
  "posts": [
   {
@@ -27,8 +27,8 @@
     "clamfacts"
    ],
    "replies": 1,
-   "boosts": 32,
-   "favs": 62,
+   "boosts": 37,
+   "favs": 72,
    "card": {
     "url": "https://zookeys.pensoft.net/article/152952/",
     "title": "A new endemic freshwater mussel (Bivalvia, Unionidae) genus and species, Ligodonta obscura, from the Yadkin-Pee Dee River drainage in North Carolina, USA",
@@ -54,7 +54,7 @@
    ],
    "replies": 1,
    "boosts": 88,
-   "favs": 120,
+   "favs": 121,
    "card": null,
    "media": []
   },
@@ -91,7 +91,7 @@
     "clamfacts"
    ],
    "replies": 5,
-   "boosts": 58,
+   "boosts": 57,
    "favs": 73,
    "card": null,
    "media": [
@@ -173,8 +173,7 @@
     "title": "How Walruses Really Eat Clams",
     "description": "",
     "provider": "YouTube",
-    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/361/838/original/64df35e98cafd46c.jpg",
-    "image_local": "media/117803678961675040_card.jpg"
+    "image": null
    },
    "media": []
   },
@@ -192,7 +191,7 @@
     "clamfacts"
    ],
    "replies": 5,
-   "boosts": 17,
+   "boosts": 16,
    "favs": 22,
    "card": null,
    "media": [
@@ -369,8 +368,7 @@
     "title": "Jack Nicholson Tells Mike Nichols That... \"Even Oysters Have Enemies\"",
     "description": "",
     "provider": "YouTube",
-    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/258/634/original/0f773d7439e1cc49.jpg",
-    "image_local": "media/117735664260722893_card.jpg"
+    "image": null
    },
    "media": []
   },
@@ -395,8 +393,7 @@
     "title": "Divariscintilla yoyo",
     "description": "Divariscintilla yoyo is a species of mollusks with 3 observations",
     "provider": "iNaturalist",
-    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/251/370/original/092a59a787df34fa.jpg",
-    "image_local": "media/117729751441859781_card.jpg"
+    "image": null
    },
    "media": []
   },
@@ -421,8 +418,7 @@
     "title": "Mantis Shrimp Destroys Clam",
     "description": "",
     "provider": "YouTube",
-    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/251/028/original/d2abf81ddbe3320d.jpg",
-    "image_local": "media/117729557118609792_card.jpg"
+    "image": null
    },
    "media": []
   },
@@ -440,15 +436,14 @@
     "clamfacts"
    ],
    "replies": 5,
-   "boosts": 34,
+   "boosts": 33,
    "favs": 46,
    "card": {
     "url": "https://zookeys.pensoft.net/article/204489/",
     "title": "Life in a sea urchin esophagus: a new endosymbiotic bivalve (Galeommatida, Galeommatoidea) from abyssal depths off southern Australia",
     "description": "During a large deep-sea survey off the southern coast of Australia, an unusual galeommatid bivalve was discovered living in the esophagus of the abyssal irregular urchin Carnarechinus clypeatus (Agassiz, 1879). We have determined that the bivalve, found from approximately 4000–5000 m depth, is a new species in the poorly documented genus Vaticinaria Dall, 1901. We reinstate the genus Vaticinaria and compare it with other genera that have been associated with it in the literature. We herein describe Vaticinaria gulicola sp. nov., as well as document its anatomy and unusual commensal relationship with its host. We further place the new species in a reconstructed phylogenetic tree of Galeommatoidea.",
     "provider": "ZooKeys",
-    "image": "https://media.scicomm.xyz/cache/preview_cards/images/017/037/875/original/075ebb6d1a7b2a9a.png",
-    "image_local": "media/117712763413145578_card.png"
+    "image": null
    },
    "media": []
   },
@@ -769,7 +764,7 @@
    ],
    "replies": 2,
    "boosts": 12,
-   "favs": 36,
+   "favs": 35,
    "card": {
     "url": "https://youtu.be/J3urhZ8LJkA?is=R73I_RXQNqwdbqlW",
     "title": "Bivalve Veliger, captioned",
@@ -4410,7 +4405,7 @@
     "clamfacts"
    ],
    "replies": 11,
-   "boosts": 235,
+   "boosts": 234,
    "favs": 325,
    "card": null,
    "media": [
